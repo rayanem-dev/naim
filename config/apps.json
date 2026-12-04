@@ -1,0 +1,13 @@
+{
+  "_note": "Applications connues de Naïm. 'vitrine' = mode conseiller commercial ; les autres = mode application. E-mails : voir assets/data.js de la vitrine (mahd → contact@).",
+  "vitrine": { "nom": "JawlaDev", "mode": "vitrine", "email": "contact@jawladev.com", "url": "https://jawladev.com/", "formulaire": "https://jawladev.com/#contact" },
+  "siraj":   { "nom": "Siraj",   "mode": "application", "email": "siraj@jawladev.com",   "url": "https://siraj.jawladev.com/" },
+  "sijil":   { "nom": "Sijil",   "mode": "application", "email": "sijil@jawladev.com",   "url": "https://sijil.jawladev.com/" },
+  "darsy":   { "nom": "Darsy+",  "mode": "application", "email": "darsy@jawladev.com",   "url": "https://darsy.jawladev.com/" },
+  "horeca":  { "nom": "Horeca",  "mode": "application", "email": "horeca@jawladev.com",  "url": "https://horeca.jawladev.com/" },
+  "boutika": { "nom": "Boutika", "mode": "application", "email": "boutika@jawladev.com", "url": "https://boutika.jawladev.com/" },
+  "pompa":   { "nom": "Pompa",   "mode": "application", "email": "pompa@jawladev.com",   "url": "https://pompa.jawladev.com/" },
+  "insaat":  { "nom": "Insaat",  "mode": "application", "email": "insaat@jawladev.com",  "url": "https://insaat.jawladev.com/" },
+  "mahd":    { "nom": "Mahd",    "mode": "application", "email": "contact@jawladev.com", "url": "https://mahd.jawladev.com/" },
+  "domino":  { "nom": "Domino",  "mode": "application", "email": "domino@jawladev.com",  "url": "https://domino.jawladev.com/" }
+}

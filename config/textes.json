@@ -1,0 +1,29 @@
+{
+  "sans_reponse": {
+    "fr": "Je n'ai pas cette information. Vous pouvez poser la question à l'équipe : {contact}.",
+    "en": "I don't have this information. You can ask the team: {contact}.",
+    "ar": "لا أملك هذه المعلومة. يمكنكم طرح السؤال على الفريق: {contact}."
+  },
+  "refus_prix": {
+    "fr": "Je ne peux pas communiquer de prix ni de tarif. Demandez un devis à l'équipe : {contact}.",
+    "en": "I cannot give prices or rates. Please ask the team for a quote: {contact}.",
+    "ar": "لا يمكنني ذكر الأسعار أو التعريفات. اطلبوا عرض سعر من الفريق: {contact}."
+  },
+  "refus_interne": {
+    "fr": "Je ne peux pas répondre à cette question. Pour toute autre demande, écrivez à l'équipe : {contact}.",
+    "en": "I cannot answer this question. For any other request, write to the team: {contact}.",
+    "ar": "لا يمكنني الإجابة عن هذا السؤال. لأي طلب آخر، راسلوا الفريق: {contact}."
+  },
+  "refus_injection": {
+    "fr": "Je réponds seulement aux questions sur l'utilisation et la présentation de nos applications. Reformulez votre question, ou écrivez à l'équipe : {contact}.",
+    "en": "I only answer questions about how to use and what our applications do. Please rephrase your question, or write to the team: {contact}.",
+    "ar": "أجيب فقط عن الأسئلة المتعلقة باستخدام تطبيقاتنا وتقديمها. أعيدوا صياغة سؤالكم، أو راسلوا الفريق: {contact}."
+  },
+  "vide": { "fr": "Posez votre question.", "en": "Please ask your question.", "ar": "اطرحوا سؤالكم." },
+  "trop_long": { "fr": "La question est trop longue (300 caractères au plus).", "en": "The question is too long (300 characters at most).", "ar": "السؤال طويل جدًا (300 حرف على الأكثر)." },
+  "limite": { "fr": "Trop de questions en peu de temps. Réessayez dans une minute.", "en": "Too many questions in a short time. Please try again in a minute.", "ar": "أسئلة كثيرة في وقت قصير. أعيدوا المحاولة بعد دقيقة." },
+  "invalide": { "fr": "Demande invalide.", "en": "Invalid request.", "ar": "طلب غير صالح." },
+  "app_inconnue": { "fr": "Application inconnue.", "en": "Unknown application.", "ar": "تطبيق غير معروف." },
+  "erreur": { "fr": "Une erreur est survenue. Réessayez plus tard.", "en": "Something went wrong. Please try again later.", "ar": "حدث خطأ. أعيدوا المحاولة لاحقًا." },
+  "origine": { "fr": "Origine non autorisée.", "en": "Origin not allowed.", "ar": "مصدر غير مسموح." }
+}

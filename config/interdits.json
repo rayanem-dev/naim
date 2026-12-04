@@ -1,0 +1,21 @@
+{
+  "_note": "Liste des contenus INTERNES qui ne doivent jamais entrer dans une base de Naïm. À valider avec le propriétaire. Utilisée par l'ingestion, le chargement des bases et tests/ingestion.test.php.",
+  "chapitres": ["editeur", "éditeur", "editor", "publisher", "console", "supreme", "suprême", "interne", "internal", "owner", "superadmin", "المحرر", "الناشر", "داخلي"],
+  "phrases": [
+    "console de l'éditeur", "console éditeur", "console editeur", "console de l'editeur", "compte suprême", "compte supreme", "compte éditeur", "compte editeur",
+    "pour l'éditeur", "pour l'editeur", "espace éditeur", "espace editeur", "chapitre éditeur", "côté éditeur", "cote editeur", "panneau de l'éditeur",
+    "publisher console", "editor console", "editor account", "supreme account", "for the publisher", "publisher account", "owner console",
+    "super admin", "super-admin", "superadmin", "support à la place", "se connecter à la place d'un utilisateur", "impersonat",
+    "حساب المحرر", "حساب الناشر", "الحساب الأعلى", "الحساب الاعلى", "لوحة المحرر", "لوحة الناشر", "وحدة تحكم المحرر", "للناشر", "للمحرر",
+    "github", "raw.githubusercontent", "rayanem-dev", "rayane", "madani", "ftp_password", "ftp_username", "admin_password", "anthropic_api_key", "sk-ant-"
+  ],
+  "regex": [
+    "(?:\\+|00)\\s?\\d[\\d\\s.\\-]{7,}\\d",
+    "\\b0[5-7](?:[\\s.\\-]?\\d{2}){4}\\b",
+    "(?:prix|tarifs?|abonnement|licence|forfait|price|pricing|subscription|licen[sc]e|سعر|اشتراك|ترخيص)\\D{0,40}\\d[\\d\\s.,]*\\s?(?:da|dzd|dinars?|€|eur(?:os?)?|usd|\\$|دج|دينار)",
+    "-----BEGIN [A-Z ]*PRIVATE KEY-----",
+    "\\b(?:ghp|gho|ghs|github_pat)_[A-Za-z0-9_]{20,}",
+    "\\bAKIA[0-9A-Z]{16}\\b"
+  ],
+  "emails_autorises": ["jawladev.com"]
+}

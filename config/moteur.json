@@ -1,0 +1,26 @@
+{
+  "_note": "Réglages du moteur. 'redaction' peut être forcé par la variable NAIM_REDACTION (ou _naim/local.php). Phase 1 = 'off'.",
+  "redaction": "off",
+  "question_max": 300,
+  "historique_max": 4,
+  "seuil_couverture": 0.5,
+  "seuil_relatif": 0.45,
+  "max_reponses": 3,
+  "extrait_max": 300,
+  "cache_ttl": 86400,
+  "cache_max_fichiers": 3000,
+  "limite_minute": 12,
+  "limite_jour": 150,
+  "journal_jours": 90,
+  "claude": {
+    "modele": "claude-haiku-5-5",
+    "url": "https://api.anthropic.com/v1/messages",
+    "version_api": "2023-06-01",
+    "max_tokens": 450,
+    "delai_s": 12,
+    "plafond_jour_usd": 0.5,
+    "plafond_mois_usd": 5.0,
+    "tarif_entree_usd_par_mtok": 0.10,
+    "tarif_sortie_usd_par_mtok": 0.50
+  }
+}

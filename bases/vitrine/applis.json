@@ -1,0 +1,74 @@
+{
+    "darsy": {
+        "id": "darsy",
+        "nom": "Darsy+",
+        "url": "https:\/\/darsy.jawladev.com\/",
+        "demo_url": "",
+        "gratuit": true,
+        "nodemo": false
+    },
+    "horeca": {
+        "id": "horeca",
+        "nom": "Horeca",
+        "url": "https:\/\/horeca.jawladev.com\/",
+        "demo_url": "https:\/\/horeca.jawladev.com\/",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "sijil": {
+        "id": "sijil",
+        "nom": "Sijil",
+        "url": "https:\/\/sijil.jawladev.com\/",
+        "demo_url": "https:\/\/sijil.jawladev.com\/?c=DEMO",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "boutika": {
+        "id": "boutika",
+        "nom": "Boutika",
+        "url": "https:\/\/boutika.jawladev.com\/",
+        "demo_url": "",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "insaat": {
+        "id": "insaat",
+        "nom": "Insaat",
+        "url": "https:\/\/insaat.jawladev.com\/",
+        "demo_url": "",
+        "gratuit": false,
+        "nodemo": true
+    },
+    "pompa": {
+        "id": "pompa",
+        "nom": "Pompa",
+        "url": "https:\/\/pompa.jawladev.com\/",
+        "demo_url": "",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "siraj": {
+        "id": "siraj",
+        "nom": "Siraj",
+        "url": "https:\/\/siraj.jawladev.com\/",
+        "demo_url": "https:\/\/siraj.jawladev.com\/essai.html",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "mahd": {
+        "id": "mahd",
+        "nom": "Mahd",
+        "url": "https:\/\/mahd.jawladev.com\/",
+        "demo_url": "",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "domino": {
+        "id": "domino",
+        "nom": "Domino",
+        "url": "https:\/\/domino.jawladev.com\/",
+        "demo_url": "",
+        "gratuit": true,
+        "nodemo": true
+    }
+}

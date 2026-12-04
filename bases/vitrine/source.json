@@ -1,0 +1,13 @@
+{
+    "appli": "vitrine",
+    "version": "2026.12.03.3",
+    "ingere_le": "2026-12-04",
+    "nb": 338,
+    "par_langue": {
+        "ar": 111,
+        "en": 113,
+        "fr": 114
+    },
+    "hash": "320e7db29a1bf56c9c3a29654a3afcd1d015ccb2",
+    "rejets": []
+}
