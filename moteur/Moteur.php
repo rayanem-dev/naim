@@ -16,6 +16,7 @@ class Moteur
         if (($r = $get('NAIM_REDACTION')) !== null && $r !== '') { $cfg['redaction'] = strtolower((string)$r); }
         if (($u = $get('NAIM_ANTHROPIC_URL')) !== null && $u !== '') { $cfg['claude']['url'] = $u; }
         foreach (['plafond_jour_usd', 'plafond_mois_usd'] as $k) { if (($v = $get('NAIM_' . strtoupper($k))) !== null && $v !== '') { $cfg['claude'][$k] = (float)$v; } }
+        foreach (['limite_minute', 'limite_jour'] as $k) { if (($v = $get('NAIM_' . strtoupper($k))) !== null && $v !== '') { $cfg[$k] = (int)$v; } } // essais
         $m->cfg = $cfg;
         $m->apps = json_decode((string)file_get_contents($m->racine . '/config/apps.json'), true) ?: [];
         unset($m->apps['_note']);
@@ -134,12 +135,12 @@ class Moteur
             if ($cacheable) { $this->cache->ecrire($cle, $base); }
             return $this->fin($base, 200, $app, $lang, 'sans_reponse', $t0, 0, $question);
         }
-        $passages = [];
+        $passages = []; $dejaVu = [];
         foreach ($gardes as $r) {
             $p = $r['passage'];
             list($ext, $complet) = Bm25::extrait($p['texte'], $termes, $lang, (int)$this->cfg['extrait_max']);
             $item = ['id' => $p['id'], 'titre' => $p['titre'], 'extrait' => $ext, 'complet' => $complet, 'url_source' => $p['url_source']];
-            if ($mode === 'vitrine' && !empty($p['cible'])) { $item['cible'] = $p['cible']; $item['actions'] = $this->actions($p['cible']); }
+            if ($mode === 'vitrine' && !empty($p['cible'])) { $item['cible'] = $p['cible']; if (!isset($dejaVu[$p['cible']])) { $item['actions'] = $this->actions($p['cible']); $dejaVu[$p['cible']] = true; } } // actions une seule fois par application
             $base['reponses'][] = $item;
             $passages[] = $p;
         }

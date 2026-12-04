@@ -64,12 +64,16 @@ function construire(P) {
     const lignes = P.apps.map((a) => nomCourt(a, l) + ' : ' + t(a.tagline, l) + '.');
     for (let i = 0, k = 1; i < lignes.length; i += 4, k++) add('orientation-' + k, l, TEXTES.orient[l], lignes.slice(i, i + 4).join(' '), RACINE, null);
     (P.services || []).forEach((s, i) => add('service-' + (i + 1), l, t(s.name, l), t(s.desc, l), RACINE + '#services', null));
-    (P.why || []).forEach((s, i) => add('pourquoi-' + (i + 1), l, t(s.name, l), t(s.desc, l), RACINE, null));
-    (P.process || []).forEach((s, i) => add('methode-' + (i + 1), l, t(s.name, l), t(s.desc, l), RACINE, null));
+    const ligne = (s) => t(s.name, l) + ' : ' + point(t(s.desc, l));
+    if ((P.why || []).length) add('pourquoi', l, { fr: 'Pourquoi choisir JawlaDev ?', en: 'Why choose JawlaDev?', ar: 'لماذا تختار JawlaDev؟' }[l], P.why.map(ligne).join(' '), RACINE, null);
+    if ((P.process || []).length) add('methode', l, { fr: 'Comment travaillons-nous ?', en: 'How do we work?', ar: 'كيف نعمل؟' }[l], P.process.map(ligne).join(' '), RACINE, null);
     add('demo-ou-evaluation', l, { fr: 'Démo ou évaluation ?', en: 'Demo or trial?', ar: 'عرض تجريبي أم تقييم؟' }[l], t(P.i18n[l] && P.i18n[l].evalNote, l) || t(P.i18n.fr.evalNote, 'fr'), RACINE + '#contact', null);
     add('contact', l, TEXTES.contact.titre[l], TEXTES.contact.texte[l], RACINE + '#contact', null);
   }
-  return { schema: 1, appli: 'vitrine', version: String(P.version), passages, applis };
+  // chaque passage doit exister dans les trois langues (sinon il est écarté, avec un avertissement)
+  const par = {}; passages.forEach((p) => { (par[p.id] = par[p.id] || {})[p.langue] = true; });
+  const complets = passages.filter((p) => { const ok = LANGUES.every((l) => par[p.id][l]); if (!ok && p.langue === 'fr') console.error('avertissement : ' + p.id + ' écarté (traduction manquante)'); return ok; });
+  return { schema: 1, appli: 'vitrine', version: String(P.version), passages: complets, applis };
 }
 
 if (require.main === module) {

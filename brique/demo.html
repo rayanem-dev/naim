@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Démo — brique Naïm</title>
+<style>body{margin:0;font:16px/1.5 system-ui,sans-serif}main{max-width:48rem;margin:0 auto;padding:24px 16px 120px}html[data-theme=dark] body{background:#0f1720;color:#e8eef4}</style></head>
+<body><main><h1>Démo de la brique Naïm</h1><p>Servir ce dossier avec un serveur statique. Le moteur de production n'accepte que les domaines <code>*.jawladev.com</code> : en local, passer <code>?api=…</code> vers un moteur d'essai (voir le dépôt <code>naim</code>, <code>tests/routeur.php</code>).</p></main>
+<script src="../basdepage/basdepage.js"></script><script src="naim.js"></script>
+<script>
+var p = new URLSearchParams(location.search);
+BasDePage.monter({ nom: 'Démo', version: '1.0.0', copyright: '© 2026 JawlaDev — Tous droits réservés', copyrightLien: { texte: 'JawlaDev', href: 'https://jawladev.com' } });
+Naim.monter({ app: p.get('app') || 'vitrine', api: p.get('api') || undefined, ouvert: true });
+</script></body></html>

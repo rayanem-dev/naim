@@ -608,6 +608,15 @@
         "cible": "mahd"
     },
     {
+        "id": "methode",
+        "appli": "vitrine",
+        "langue": "ar",
+        "titre": "كيف نعمل؟",
+        "texte": "نتحاور : حاجتك ومستخدموك وأولوياتك. نموذج أولي : ترى النتيجة قبل التطوير الكامل. التطوير : تسليم على مراحل مع عرض في كل مرحلة. الإطلاق : التثبيت والتدريب والمتابعة.",
+        "url_source": "https://jawladev.com/",
+        "version": "2026.12.03.3"
+    },
+    {
         "id": "orientation-1",
         "appli": "vitrine",
         "langue": "ar",
@@ -715,29 +724,11 @@
         "cible": "pompa"
     },
     {
-        "id": "pourquoi-1",
+        "id": "pourquoi",
         "appli": "vitrine",
         "langue": "ar",
-        "titre": "سريع",
-        "texte": "نسخة أولى للتجربة بسرعة ثم نطوّرها معًا. بلا دفاتر شروط طويلة.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "pourquoi-2",
-        "appli": "vitrine",
-        "langue": "ar",
-        "titre": "احترافي",
-        "texte": "واجهة أنيقة وبيانات محمية بصلاحيات وصول ووثائق نظيفة بصيغتي PDF وExcel.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "pourquoi-3",
-        "appli": "vitrine",
-        "langue": "ar",
-        "titre": "مُرافَق",
-        "texte": "نبقى متاحين بعد التسليم: دليل وتدريب وتحديثات منتظمة.",
+        "titre": "لماذا تختار JawlaDev؟",
+        "texte": "سريع : نسخة أولى للتجربة بسرعة ثم نطوّرها معًا. بلا دفاتر شروط طويلة. احترافي : واجهة أنيقة وبيانات محمية بصلاحيات وصول ووثائق نظيفة بصيغتي PDF وExcel. مُرافَق : نبقى متاحين بعد التسليم: دليل وتدريب وتحديثات منتظمة.",
         "url_source": "https://jawladev.com/",
         "version": "2026.12.03.3"
     },
@@ -1699,20 +1690,11 @@
         "cible": "mahd"
     },
     {
-        "id": "methode-2",
+        "id": "methode",
         "appli": "vitrine",
         "langue": "en",
-        "titre": "Mockup",
-        "texte": "You see the result before full development.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "methode-3",
-        "appli": "vitrine",
-        "langue": "en",
-        "titre": "Development",
-        "texte": "Delivered in stages, with a demo at each stage.",
+        "titre": "How do we work?",
+        "texte": "We talk : Your need, your users, your priorities. Mockup : You see the result before full development. Development : Delivered in stages, with a demo at each stage. Go live : Installation, training and follow-up.",
         "url_source": "https://jawladev.com/",
         "version": "2026.12.03.3"
     },
@@ -1824,29 +1806,11 @@
         "cible": "pompa"
     },
     {
-        "id": "pourquoi-1",
+        "id": "pourquoi",
         "appli": "vitrine",
         "langue": "en",
-        "titre": "Fast",
-        "texte": "A first version to test quickly, then we improve together. No lengthy specifications.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "pourquoi-2",
-        "appli": "vitrine",
-        "langue": "en",
-        "titre": "Professional",
-        "texte": "Polished interface, data protected by access rights, clean PDF and Excel documents.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "pourquoi-3",
-        "appli": "vitrine",
-        "langue": "en",
-        "titre": "Supported",
-        "texte": "We stay available after delivery: manual, training and regular updates.",
+        "titre": "Why choose JawlaDev?",
+        "texte": "Fast : A first version to test quickly, then we improve together. No lengthy specifications. Professional : Polished interface, data protected by access rights, clean PDF and Excel documents. Supported : We stay available after delivery: manual, training and regular updates.",
         "url_source": "https://jawladev.com/",
         "version": "2026.12.03.3"
     },
@@ -2808,29 +2772,11 @@
         "cible": "mahd"
     },
     {
-        "id": "methode-1",
+        "id": "methode",
         "appli": "vitrine",
         "langue": "fr",
-        "titre": "On discute",
-        "texte": "Votre besoin, vos utilisateurs, vos priorités.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "methode-2",
-        "appli": "vitrine",
-        "langue": "fr",
-        "titre": "Maquette",
-        "texte": "Vous voyez le résultat avant le développement complet.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "methode-3",
-        "appli": "vitrine",
-        "langue": "fr",
-        "titre": "Développement",
-        "texte": "Livraison par étapes, avec démonstration à chaque étape.",
+        "titre": "Comment travaillons-nous ?",
+        "texte": "On discute : Votre besoin, vos utilisateurs, vos priorités. Maquette : Vous voyez le résultat avant le développement complet. Développement : Livraison par étapes, avec démonstration à chaque étape. Mise en service : Installation, formation et suivi.",
         "url_source": "https://jawladev.com/",
         "version": "2026.12.03.3"
     },
@@ -2942,29 +2888,11 @@
         "cible": "pompa"
     },
     {
-        "id": "pourquoi-1",
+        "id": "pourquoi",
         "appli": "vitrine",
         "langue": "fr",
-        "titre": "Rapide",
-        "texte": "Une première version à tester vite, puis on améliore ensemble. Pas de longs cahiers des charges.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "pourquoi-2",
-        "appli": "vitrine",
-        "langue": "fr",
-        "titre": "Professionnel",
-        "texte": "Interface soignée, données protégées par des droits d'accès, documents propres en PDF et Excel.",
-        "url_source": "https://jawladev.com/",
-        "version": "2026.12.03.3"
-    },
-    {
-        "id": "pourquoi-3",
-        "appli": "vitrine",
-        "langue": "fr",
-        "titre": "Accompagné",
-        "texte": "Nous restons disponibles après la livraison : manuel, formation et mises à jour suivies.",
+        "titre": "Pourquoi choisir JawlaDev ?",
+        "texte": "Rapide : Une première version à tester vite, puis on améliore ensemble. Pas de longs cahiers des charges. Professionnel : Interface soignée, données protégées par des droits d'accès, documents propres en PDF et Excel. Accompagné : Nous restons disponibles après la livraison : manuel, formation et mises à jour suivies.",
         "url_source": "https://jawladev.com/",
         "version": "2026.12.03.3"
     },

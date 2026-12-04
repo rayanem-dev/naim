@@ -1,0 +1,7 @@
+{
+  "name": "naim",
+  "private": true,
+  "description": "Naïm (نعيم) : assistant de JawlaDev — moteur PHP, bases de connaissances, brique d'interface",
+  "scripts": { "test": "sh tests/lancer.sh" },
+  "devDependencies": { "playwright": "^1.50.0" }
+}

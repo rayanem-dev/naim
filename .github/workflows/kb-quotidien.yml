@@ -1,0 +1,59 @@
+name: Relecture quotidienne des bases de connaissances
+# Chaque jour : relit version.json de chaque application ; si la version a changé, relit naim-kb.json, filtre, met la base à jour,
+# rejoue les tests, committe sur main et republie. Un passage supprimé de la source disparaît de la base.
+# (Les tâches planifiées ne tournent que sur la branche par défaut.)
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+    inputs:
+      forcer:
+        description: 'Réingérer même si la version n''a pas changé'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: kb-quotidien
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.pousser.outputs.sha }}
+      change: ${{ steps.pousser.outputs.change }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Relire les applications
+        run: php tools/synchroniser.php ${{ inputs.forcer && '--forcer' || '' }} | tee sync.log
+      - name: Tests (aucun passage interdit, jeu de questions)
+        run: |
+          sh tools/assembler.sh >/dev/null
+          php tests/moteur.test.php
+          php tests/rejouer.php
+          node tests/traductions.test.js
+      - name: Enregistrer les changements
+        id: pousser
+        run: |
+          rm -f sync.log
+          if git status --porcelain bases | grep -q .; then
+            git config user.name "naim-sync"; git config user.email "naim-sync@users.noreply.github.com"
+            git add bases
+            git commit -m "Bases de connaissances : mise à jour quotidienne"
+            git push origin HEAD:main
+            echo "change=true" >> "$GITHUB_OUTPUT"; echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          else
+            echo "change=false" >> "$GITHUB_OUTPUT"; echo "Aucun changement"
+          fi
+  publier:
+    needs: sync
+    if: needs.sync.outputs.change == 'true'
+    uses: ./.github/workflows/hebergement.yml
+    with:
+      ref: ${{ needs.sync.outputs.sha }}
+    secrets: inherit

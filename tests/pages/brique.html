@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Essai de la brique Naïm</title>
+<style>body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bdp-bg,#f6f8fb);color:#1b2733}html[data-theme=dark] body{background:#0f1720;color:#e8eef4}main{max-width:48rem;margin:0 auto;padding:24px 16px 120px}</style></head>
+<body><main><h1>Page d'essai</h1><p>Contenu de la page hôte. Le pied de page vient de <code>basdepage</code> (copié tel quel) ; Naïm se place en bas à gauche pour ne pas gêner les sélecteurs de langue et de thème.</p></main>
+<script src="basdepage.js"></script>
+<script src="/naim.js"></script>
+<script>
+var q = new URLSearchParams(location.search);
+BasDePage.monter({ nom: 'Essai', version: '1.0.0', copyright: '© 2026 JawlaDev — Tous droits réservés', copyrightLien: { texte: 'JawlaDev', href: 'https://jawladev.com' } });
+Naim.monter({ app: q.get('app') || 'vitrine', api: '/api/ask', position: q.get('position') || 'gauche' });
+</script></body></html>

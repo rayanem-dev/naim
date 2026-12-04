@@ -2,12 +2,12 @@
     "appli": "vitrine",
     "version": "2026.12.03.3",
     "ingere_le": "2026-12-04",
-    "nb": 338,
+    "nb": 330,
     "par_langue": {
-        "ar": 111,
-        "en": 113,
-        "fr": 114
+        "ar": 110,
+        "en": 110,
+        "fr": 110
     },
-    "hash": "320e7db29a1bf56c9c3a29654a3afcd1d015ccb2",
+    "hash": "05fcd15b2df5d59a56d74d9b5c10adcf3a3c7d25",
     "rejets": []
 }
