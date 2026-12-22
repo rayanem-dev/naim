@@ -78,9 +78,15 @@
   "attendu": {
    "ids": [
     "boutika-pour-qui",
-    "boutika-presentation"
+    "boutika-presentation",
+    "jana-pour-qui",
+    "jana-presentation",
+    "jana-fonction-7"
    ],
-   "source": "https://jawladev.com/#boutika",
+   "source": [
+    "https://jawladev.com/#boutika",
+    "https://jawladev.com/#jana"
+   ],
    "rang": 3
   }
  },
@@ -262,9 +268,15 @@
    "ids": [
     "boutika-pour-qui",
     "boutika-presentation",
-    "boutika-points"
+    "boutika-points",
+    "jana-pour-qui",
+    "jana-presentation",
+    "jana-fonction-7"
    ],
-   "source": "https://jawladev.com/#boutika",
+   "source": [
+    "https://jawladev.com/#boutika",
+    "https://jawladev.com/#jana"
+   ],
    "rang": 3
   }
  },

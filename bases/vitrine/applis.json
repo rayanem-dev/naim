@@ -11,7 +11,7 @@
         "id": "horeca",
         "nom": "Horeca",
         "url": "https:\/\/horeca.jawladev.com\/",
-        "demo_url": "https:\/\/horeca.jawladev.com\/",
+        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -19,7 +19,7 @@
         "id": "sijil",
         "nom": "Sijil",
         "url": "https:\/\/sijil.jawladev.com\/",
-        "demo_url": "https:\/\/sijil.jawladev.com\/?c=DEMO",
+        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -51,7 +51,7 @@
         "id": "siraj",
         "nom": "Siraj",
         "url": "https:\/\/siraj.jawladev.com\/",
-        "demo_url": "https:\/\/siraj.jawladev.com\/essai.html",
+        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -59,6 +59,14 @@
         "id": "mahd",
         "nom": "Mahd",
         "url": "https:\/\/mahd.jawladev.com\/",
+        "demo_url": "",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "jana": {
+        "id": "jana",
+        "nom": "Jana",
+        "url": "",
         "demo_url": "",
         "gratuit": false,
         "nodemo": false
