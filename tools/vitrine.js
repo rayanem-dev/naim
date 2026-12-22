@@ -68,7 +68,7 @@ function construire(P) {
   }
   for (const l of LANGUES) {
     // orientation : une ligne par application (accroche publiée)
-    const lignes = P.apps.map((a) => nomCourt(a, l) + ' : ' + t(a.tagline, l) + '.');
+    const lignes = P.apps.map((a) => nomCourt(a, l) + ' : ' + point(t(a.tagline, l)));
     for (let i = 0, k = 1; i < lignes.length; i += 4, k++) add('orientation-' + k, l, TEXTES.orient[l], lignes.slice(i, i + 4).join(' '), RACINE, null);
     (P.services || []).forEach((s, i) => add('service-' + (i + 1), l, t(s.name, l), t(s.desc, l), RACINE + '#services', null));
     const ligne = (s) => t(s.name, l) + ' : ' + point(t(s.desc, l));

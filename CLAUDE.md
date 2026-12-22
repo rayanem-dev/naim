@@ -33,7 +33,7 @@ bases/<appli>/        passages.json, synonymes.json, source.json (version ingér
 brique/               naim.js (source de la brique ; copie dans rayanem-dev/lib/naim/), démo
 tools/                synchroniser.js (relecture quotidienne), ingerer.js, vitrine.js, assembler.sh (→ _site)
 tests/                questions/<appli>.json (jeu de tests), moteur.test.php, ingestion.test.js, traductions.test.js, navigateur.js
-public/               .htaccess, version.json, index.html
+public/               .htaccess, version.json, index.html + accueil.css/js (page d'accueil naim.jawladev.com : sphère interactive, voix et écriture), favicon.svg
 ```
 Publication : `tools/assembler.sh` construit `_site/` (même arbre testé et publié) ; `_naim/` (moteur, config, bases) et `_data/` (cache, limites, journal : créé à l'exécution) sont fermés par `.htaccess`.
 

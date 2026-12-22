@@ -6,6 +6,7 @@ const { chromium } = require('playwright');
 const { spawn } = require('child_process'); const fs = require('fs'); const os = require('os'); const path = require('path');
 const racine = path.join(__dirname, '..');
 const T = require(path.join(racine, 'brique/naim.js'))._textes;
+const A = require(path.join(racine, 'public/accueil.js'))._textes;
 const CAPTURES = process.argv.includes('--captures');
 const PORT = 8900 + (process.pid % 90); const BASE = `http://127.0.0.1:${PORT}`;
 const data = fs.mkdtempSync(path.join(os.tmpdir(), 'naim-nav-'));
@@ -95,6 +96,44 @@ async function main() {
     await page.fill('#naim-champ', 'panne'); await page.press('#naim-champ', 'Enter'); await page.waitForFunction((t) => document.querySelector('#naim-journal').textContent.includes(t), T.fr.erreurReseau);
     verif(erreurs.length === 0, 'clavier / injection : zéro erreur JavaScript (' + erreurs.join('|') + ')');
     await ctx.close();
+    // ---------- page d'accueil (naim.jawladev.com) : sphère, écriture, voix, langues, téléphone ----------
+    for (const [vue, taille, mob] of [['bureau', { width: 1280, height: 800 }, false], ['telephone', { width: 390, height: 844 }, true]]) {
+      const ctx = await browser.newContext({ viewport: taille, isMobile: mob, hasTouch: mob, deviceScaleFactor: CAPTURES ? 2 : 1 });
+      // dictée simulée : « parle » 80 ms après le démarrage, comme le navigateur le ferait
+      await ctx.addInitScript(() => { window.SpeechRecognition = window.webkitSpeechRecognition = function () { const me = this; this.start = function () { setTimeout(() => me.onstart && me.onstart(), 5); setTimeout(() => { me.onresult && me.onresult({ results: [Object.assign([{ transcript: 'Comment contacter l\'équipe ?' }], { isFinal: true })] }); me.onend && me.onend(); }, 80); }; this.stop = function () {}; this.abort = function () {}; }; });
+      const page = await ctx.newPage(); const erreurs = [];
+      page.on('pageerror', (e) => erreurs.push('pageerror ' + e.message)); page.on('console', (m) => { if (m.type() === 'error') erreurs.push('console ' + m.text()); }); page.on('dialog', (d) => { erreurs.push('dialog'); d.dismiss(); });
+      const nom = 'accueil-' + vue;
+      await page.goto(`${BASE}/?lang=fr`); await page.waitForSelector('body.pret'); await page.waitForTimeout(400);
+      verif(await page.evaluate(() => window.NaimAccueil.orbe.pixelsNonVides()) > 30, `${nom} : la sphère est dessinée`);
+      verif((await page.textContent('h1')).includes('Naïm') && (await page.getAttribute('#champ', 'placeholder')) === A.fr.placeholder, `${nom} : titre et champ en français`);
+      for (const l of ['en', 'ar', 'fr']) {
+        await page.click(`.langue[data-l="${l}"]`);
+        const h = await page.evaluate(() => ({ lang: document.documentElement.lang, dir: document.documentElement.dir, ph: document.getElementById('champ').placeholder, note: document.getElementById('note').textContent, etat: document.getElementById('etat').textContent }));
+        verif(h.lang === l && h.dir === (l === 'ar' ? 'rtl' : 'ltr') && h.ph === A[l].placeholder && h.note.startsWith(A[l].note) && h.etat === A[l].repos, `${nom} : langue ${l} (lang, dir, champ, mentions, état)`);
+      }
+      verif(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth && document.body.scrollWidth <= window.innerWidth), `${nom} : aucun défilement horizontal`);
+      if (CAPTURES && vue === 'bureau') await page.screenshot({ path: path.join(racine, 'docs/captures/accueil-fr-bureau.png') });
+      if (CAPTURES && vue === 'telephone') await page.screenshot({ path: path.join(racine, 'docs/captures/accueil-fr-telephone.png') });
+      // écriture
+      await page.fill('#champ', 'Quelles applications proposez-vous ?'); await page.press('#champ', 'Enter'); await page.waitForSelector('#fil .carte');
+      verif(await page.evaluate(() => document.body.classList.contains('avec-fil') && document.querySelectorAll('#fil .msg.vous').length === 1), `${nom} : la conversation s'affiche, la sphère se réduit`);
+      verif(await page.evaluate(() => [].every.call(document.querySelectorAll('#fil .carte a.lien'), (a) => a.href.startsWith('https://jawladev.com/')) && document.documentElement.scrollWidth <= window.innerWidth), `${nom} : liens sources sur jawladev.com, pas de débordement`);
+      // voix : un toucher sur la sphère, la dictée simulée envoie la question
+      await page.click('#orbe'); await page.waitForFunction(() => document.querySelectorAll('#fil .msg.vous').length === 2); await page.waitForFunction(() => document.querySelectorAll('#fil .msg.naim').length === 2);
+      verif((await page.$$eval('#fil .msg.vous', (m) => m[1].textContent)) === 'Comment contacter l\'équipe ?', `${nom} : la question dictée est envoyée`);
+      // échange simple
+      await page.fill('#champ', 'Salut !'); await page.press('#champ', 'Enter'); await page.waitForFunction(() => document.querySelectorAll('#fil .msg.naim').length === 3);
+      verif((await page.$$eval('#fil .msg.naim', (m) => m[2].textContent)).includes('Naïm') && (await page.$$eval('#fil .msg.naim', (m) => m[2].querySelectorAll('.carte').length)) === 0, `${nom} : « Salut ! » reçoit une réponse de politesse, sans carte`);
+      // réponse hostile : jamais du HTML
+      await page.route('**/api/ask', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ ok: true, statut: 'reponse', reponses: [{ id: 'x', titre: '<img src=x onerror=alert(1)>Titre', extrait: '<script>alert(1)</script>', url_source: 'javascript:alert(1)', actions: [{ type: 'essai', url: 'https://evil.example.org/' }] }] }) }));
+      await page.fill('#champ', 'test'); await page.press('#champ', 'Enter'); await page.waitForFunction(() => document.querySelectorAll('#fil .msg.naim').length === 4);
+      const dom = await page.evaluate(() => ({ nodes: document.querySelectorAll('#fil img, #fil script, #fil iframe').length, liens: document.querySelectorAll('#fil .msg.naim:last-child a').length, texte: document.querySelector('#fil .msg.naim:last-child').textContent }));
+      verif(dom.nodes === 0 && dom.liens === 0 && dom.texte.includes('<img'), `${nom} : réponse hostile neutralisée (${JSON.stringify(dom)})`);
+      await page.unroute('**/api/ask');
+      verif(erreurs.length === 0, `${nom} : zéro erreur JavaScript (${erreurs.join('|')})`);
+      await ctx.close();
+    }
   } finally { await browser.close(); srv.kill(); }
   console.log(`${n} vérifications navigateur, ${echecs} échec(s)`);
   process.exit(echecs ? 1 : 0);

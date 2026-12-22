@@ -9,7 +9,7 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteRule ^api/(ask|stats|sante)/?$ api/index.php [L,QSA]
 
 <IfModule mod_headers.c>
-  <FilesMatch "^(index\.html|version\.json)$">
+  <FilesMatch "^(index\.html|version\.json|accueil\.js|accueil\.css|favicon\.svg)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
   # La vitrine lit la version : cette seule origine est autorisée.
@@ -26,7 +26,7 @@ Options -Indexes
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  Header always set Permissions-Policy "camera=(), microphone=(self), geolocation=(), payment=()"
   Header always set Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
 </IfModule>
 

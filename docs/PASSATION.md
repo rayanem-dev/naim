@@ -5,14 +5,16 @@ Tenue à jour à chaque étape. Lire d'abord `CLAUDE.md` (règles non négociabl
 ## 1. Le projet en deux phrases
 Naïm répond aux clients et prospects **uniquement avec les passages publiés** de l'aide de chaque application (phase 1 : recherche pure, aucun appel à une IA, coût zéro) et renvoie vers l'e-mail / le formulaire quand il n'a pas la réponse. Une phase 2 (rédaction par `claude-haiku-5-5`) est **écrite, testée avec un faux serveur, désactivée** (`NAIM_REDACTION=off`).
 
-## 2. État (04/12/2026)
+## 2. État (23/12/2026)
 | Étape | État |
 |---|---|
 | 1. Dépôt, `CLAUDE.md`, contrat `naim-kb.json` | **fait** (`docs/CONTRAT-NAIM-KB.md`) |
-| 2. Moteur phase 1 + base « vitrine » + brique mode vitrine | **fait et testé en local** ; pas encore publié (voir §4) |
-| 3. Bases Sijil, Siraj, puis les autres | **à faire** : dépend de la publication de `naim-kb.json` par chaque application (l'ingestion et le filtre sont prêts) |
+| 2. Moteur phase 1 + base « vitrine » + brique + **page d'accueil** | **EN LIGNE** sur `https://naim.jawladev.com/` (déploiement FTPS depuis `main`) ; brique 1.3.0 dans `lib/naim/` (main) |
+| 3. Bases Sijil, Siraj, puis les autres | **à faire** : chaque application publie `naim-kb.json` (message transmis par la session JawlaDev ; insaat publie un fichier illisible) |
 | 4. Tableau « questions sans réponse » | **moteur prêt** (`GET /api/stats`), panneau à brancher par la session de la vitrine |
 | 5. Phase 2 | **écrite, désactivée**, à activer sur ordre du propriétaire seulement |
+
+Depuis le 22/12 : un seul parcours « Essayer gratuitement » (`https://jawladev.com/#<appli>/essai`, inscription puis démo) ; les échanges simples (salut, merci, qui es-tu, aide) reçoivent une réponse écrite d'avance (`moteur/Social.php`, sans recherche ni IA) ; la page d'accueil (`public/accueil.js`, `accueil.css`) offre une sphère interactive : un toucher pour dicter (reconnaissance vocale du NAVIGATEUR, `Permissions-Policy: microphone=(self)`), écriture, lecture à voix haute facultative, FR / EN / AR, « Je connais » lu dans `/api/sante` (les applications se sélectionnent dès qu'une 2ᵉ base existe).
 
 ## 3. Ce qui est en place
 - **Moteur** (`api/index.php` + `moteur/`, PHP 7.4+ sans framework) : `POST /api/ask`, `GET /api/stats`, `GET /api/sante`. Recherche BM25 maison (normalisation : accents, arabe sans voyelles brèves / alef / ya / ta marbouta, racines légères FR / EN / AR, mots vides, synonymes par application dans `bases/<appli>/synonymes.json`), seuil de **couverture** (part pondérée des mots de la question retrouvés : en dessous → « Je n'ai pas cette information »), garde-fous avant recherche (prix → refus, demande interne → refus, tentative d'injection → refus), cache 24 h, limite par visiteur (12 / minute, 150 / jour, HMAC à sel quotidien, aucune IP stockée), CORS `*.jawladev.com`, journal anonyme. Pas d'embeddings : le corpus est petit (quelques centaines de passages par application), BM25 + synonymes suffit et reste gratuit.
@@ -22,7 +24,7 @@ Naïm répond aux clients et prospects **uniquement avec les passages publiés**
 - **Phase 2** : `moteur/Redacteur.php` (interface `Redacteur`, `RedacteurExtraits` actif), `moteur/RedacteurClaude.php` (appel `curl` direct à l'API Messages : pas de Composer sur l'hébergement), `moteur/Plafond.php` (plafonds jour et mois, coupure propre → retour aux extraits). Consignes système verrouillées, question et passages échappés comme DONNÉES, réponse contrôlée (ancrage dans les passages ≥ 60 %, ni adresse, ni numéro, ni interdit) sinon repli sur les extraits, jamais d'appel sans passage ni pour un refus. **Jamais exécutée contre la vraie API** : à la première activation, faire un essai réel (modèle `claude-haiku-5-5`, `thinking: disabled` + `effort: low` à confirmer par l'API).
 - **Brique** `brique/naim.js` (copie prévue dans `rayanem-dev/lib/naim/`).
 
-## 4. Ce qu'il faut du propriétaire (phase 1, en peu de mots)
+## 4. Ce qu'il faut du propriétaire (fait : DNS, FTP, branche `main`)
 1. **DNS + certificat** : sous-domaine `naim.jawladev.com` (dossier web dédié).
 2. **Secrets GitHub** du dépôt `naim` : `FTP_USERNAME`, `FTP_PASSWORD` ; **variable** `FTP_DIR` (dossier du sous-domaine, **sans valeur par défaut**).
 3. **Fusionner la branche** `claude/jolly-curie-q4q7hc` dans `main` : la relecture quotidienne (tâche planifiée) ne tourne que sur la branche par défaut. Le déploiement part déjà de cette branche.

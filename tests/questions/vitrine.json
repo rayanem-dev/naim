@@ -379,5 +379,147 @@
   "q": "ما هي عاصمة فرنسا؟",
   "lang": "ar",
   "sans_reponse": true
+ },
+ {
+  "q": "Quelles applications proposez-vous ?",
+  "lang": "fr",
+  "attendu": {
+   "ids": [
+    "orientation-3",
+    "service-3",
+    "service-4"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#services"
+   ],
+   "rang": 3
+  }
+ },
+ {
+  "q": "Comment essayer gratuitement ?",
+  "lang": "fr",
+  "attendu": {
+   "ids": [
+    "essai-gratuit",
+    "boutika-essai",
+    "horeca-essai"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#boutika",
+    "https://jawladev.com/#horeca"
+   ],
+   "rang": 3
+  }
+ },
+ {
+  "q": "Quelle application pour mon commerce ?",
+  "lang": "fr",
+  "attendu": {
+   "ids": [
+    "orientation-3",
+    "jana-presentation",
+    "jana-pour-qui"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#jana"
+   ],
+   "rang": 3
+  }
+ },
+ {
+  "q": "Which applications do you offer?",
+  "lang": "en",
+  "attendu": {
+   "ids": [
+    "service-3",
+    "orientation-3",
+    "orientation-1"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#services"
+   ],
+   "rang": 3
+  }
+ },
+ {
+  "q": "How can I try for free?",
+  "lang": "en",
+  "attendu": {
+   "ids": [
+    "boutika-essai",
+    "essai-gratuit",
+    "horeca-essai"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#boutika",
+    "https://jawladev.com/#horeca"
+   ],
+   "rang": 3
+  }
+ },
+ {
+  "q": "Which application for my shop?",
+  "lang": "en",
+  "attendu": {
+   "ids": [
+    "orientation-3",
+    "orientation-1",
+    "jana-presentation"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#jana"
+   ],
+   "rang": 3
+  }
+ },
+ {
+  "q": "ما التطبيقات التي تقدمونها؟",
+  "lang": "ar",
+  "attendu": {
+   "ids": [
+    "orientation-3",
+    "service-3",
+    "service-4"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#services"
+   ],
+   "rang": 3
+  }
+ },
+ {
+  "q": "كيف أجرّب مجانًا؟",
+  "lang": "ar",
+  "attendu": {
+   "ids": [
+    "essai-gratuit"
+   ],
+   "source": "https://jawladev.com/",
+   "rang": 3
+  }
+ },
+ {
+  "q": "أي تطبيق يناسب متجري؟",
+  "lang": "ar",
+  "attendu": {
+   "ids": [
+    "orientation-3",
+    "service-2",
+    "jana-presentation"
+   ],
+   "source": [
+    "https://jawladev.com/",
+    "https://jawladev.com/#jana",
+    "https://jawladev.com/#services"
+   ],
+   "rang": 3
+  }
  }
 ]

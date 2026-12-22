@@ -1,8 +1,63 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Naïm — assistant JawlaDev</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:34rem;margin:12vh auto;padding:0 1rem;color:#1d4e89}a{color:#e8892b}</style></head>
-<body><h1>Naïm · نعيم</h1>
-<p>Moteur de l'assistant automatique de JawlaDev. Il se consulte depuis les applications et le site <a href="https://jawladev.com/">jawladev.com</a>.</p>
-<p lang="en">Engine of JawlaDev's automatic assistant, used from the applications and <a href="https://jawladev.com/">jawladev.com</a>.</p>
-<p lang="ar" dir="rtl">محرك المساعد الآلي لـ JawlaDev، يُستعمل من التطبيقات ومن موقع <a href="https://jawladev.com/">jawladev.com</a>.</p></body></html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Naïm · نعيم — l'assistant de JawlaDev</title>
+<meta name="description" content="Naïm, l'assistant automatique de JawlaDev : posez une question sur nos applications, à la voix ou à l'écrit, en français, en anglais ou en arabe.">
+<meta name="theme-color" content="#060d18">
+<meta property="og:title" content="Naïm · نعيم — l'assistant de JawlaDev">
+<meta property="og:description" content="Posez une question sur les applications JawlaDev, à la voix ou à l'écrit (FR · EN · AR).">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/accueil.css">
+</head>
+<body class="etat-repos">
+<canvas id="fond" aria-hidden="true"></canvas>
+<div class="voile" aria-hidden="true"></div>
+
+<header class="haut">
+  <a class="marque" href="/" aria-label="Naïm">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1d4e89"/><g stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".85"><path d="M16 9.5 9.5 21M16 9.5 22.5 21M9.5 21h13M16 9.5V16M16 16 9.5 21M16 16l6.5 5"/></g><circle cx="16" cy="9.5" r="2.6" fill="#e8892b"/><circle cx="9.5" cy="21" r="2.3" fill="#fff"/><circle cx="22.5" cy="21" r="2.3" fill="#fff"/><circle cx="16" cy="16" r="2" fill="#e8892b"/></svg>
+    <span class="marque-nom">Naïm <span class="marque-ar" lang="ar">نعيم</span></span>
+  </a>
+  <div class="outils">
+    <button id="voix" class="outil" type="button" aria-pressed="false" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="onde" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="coupe" d="M16 9l5 6M21 9l-5 6"/></svg>
+    </button>
+    <div class="langues" role="group" data-ta="langues" aria-label="Langue">
+      <button class="langue" type="button" data-l="fr" lang="fr" aria-pressed="true">FR</button>
+      <button class="langue" type="button" data-l="en" lang="en" aria-pressed="false">EN</button>
+      <button class="langue" type="button" data-l="ar" lang="ar" aria-pressed="false">عربي</button>
+    </div>
+  </div>
+</header>
+
+<main class="scene">
+  <section class="zone-orbe">
+    <button id="orbe" class="orbe" type="button" aria-pressed="false" data-ta="orbe" aria-label="Parler à Naïm">
+      <canvas id="orbe-canvas" aria-hidden="true"></canvas>
+    </button>
+    <h1 class="titre">Naïm <span lang="ar">نعيم</span></h1>
+    <p class="baseline" data-t="baseline">L'assistant de JawlaDev</p>
+    <p class="accroche" data-t="accroche">Posez-moi une question sur nos applications.</p>
+    <p id="etat" class="etat" aria-live="polite" data-t="repos">Touchez la sphère pour me parler, ou écrivez ci-dessous.</p>
+  </section>
+  <div id="savoirs" class="savoirs" hidden></div>
+  <section id="fil" class="fil" aria-live="polite"></section>
+</main>
+
+<div class="bas">
+  <div id="suggestions" class="suggestions" role="group" aria-label="Questions fréquentes"></div>
+  <form id="formulaire" class="dock" autocomplete="off">
+    <input id="champ" class="champ" type="text" maxlength="300" enterkeyhint="send" autocomplete="off" data-tp="placeholder" data-ta="champ" placeholder="Écrivez votre question…" aria-label="Votre question">
+    <button id="envoyer" class="envoyer" type="submit" data-t="envoyer">Envoyer</button>
+  </form>
+  <p id="note" class="note">Assistant automatique : il ne cite que l'aide publiée. Aucune conversation conservée. Pas de données personnelles.</p>
+  <p class="pied"><a href="https://jawladev.com/" data-t="site">Retour à jawladev.com</a> <span aria-hidden="true">·</span> <span dir="ltr">© 2026 JawlaDev</span> <span aria-hidden="true">·</span> <span id="version"></span></p>
+</div>
+
+<noscript><p class="sans-js">Naïm a besoin de JavaScript. Vous pouvez écrire à contact@jawladev.com. · Naïm needs JavaScript. · يحتاج نعيم إلى جافاسكريبت.</p></noscript>
+<script src="/accueil.js"></script>
+</body>
+</html>

@@ -4,6 +4,7 @@ set -e
 cd "$(dirname "$0")/.."
 sh tools/assembler.sh >/dev/null
 node --check brique/naim.js
+node --check public/accueil.js
 for f in moteur/*.php api/index.php tools/*.php tests/*.php; do php -l "$f" >/dev/null; done
 php tests/moteur.test.php
 php tests/rejouer.php
