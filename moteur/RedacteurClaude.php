@@ -48,11 +48,45 @@ class RedacteurClaude implements Redacteur
         ];
     }
 
-    private function cout(array $usage): float
+    /** Jetons consommés par le dernier appel (pour le banc d'essai et les statistiques) : ['entree' => int, 'sortie' => int]. */
+    public $dernierUsage = ['entree' => 0, 'sortie' => 0];
+
+    protected function cout(array $usage): float
     {
-        $in = (int)($usage['input_tokens'] ?? 0) + (int)($usage['cache_creation_input_tokens'] ?? 0) + (int)($usage['cache_read_input_tokens'] ?? 0);
-        $out = (int)($usage['output_tokens'] ?? 0);
-        return ($in * (float)$this->cfg['tarif_entree_usd_par_mtok'] + $out * (float)$this->cfg['tarif_sortie_usd_par_mtok']) / 1e6;
+        $in = (int)($usage['entree'] ?? 0); $out = (int)($usage['sortie'] ?? 0);
+        return ($in * (float)($this->cfg['tarif_entree_usd_par_mtok'] ?? 0) + $out * (float)($this->cfg['tarif_sortie_usd_par_mtok'] ?? 0)) / 1e6;
+    }
+
+    /** Appel HTTP (surchargé par un autre fournisseur) : ['code' => int, 'raw' => string|false]. */
+    protected function requete(array $corps): array
+    {
+        $ch = curl_init($this->cfg['url']);
+        curl_setopt_array($ch, [
+            CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => (int)($this->cfg['delai_s'] ?? 12), CURLOPT_CONNECTTIMEOUT => 5,
+            CURLOPT_HTTPHEADER => $this->entetes(),
+            CURLOPT_POSTFIELDS => json_encode($corps, JSON_UNESCAPED_UNICODE),
+        ]);
+        $raw = curl_exec($ch);
+        $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        curl_close($ch);
+        return ['code' => $code, 'raw' => $raw];
+    }
+
+    protected function entetes(): array
+    {
+        return ['content-type: application/json', 'x-api-key: ' . $this->cle, 'anthropic-version: ' . ($this->cfg['version_api'] ?? '2023-06-01')];
+    }
+
+    /** Lit la réponse JSON : ['arret_ok' => bool, 'arret' => string, 'texte' => string, 'usage' => ['entree', 'sortie']]. */
+    protected function extraire(array $j): array
+    {
+        $u = $j['usage'] ?? [];
+        $texte = '';
+        foreach (($j['content'] ?? []) as $b) { if (($b['type'] ?? '') === 'text') { $texte .= $b['text']; } }
+        return [
+            'arret_ok' => ($j['stop_reason'] ?? '') === 'end_turn', 'arret' => (string)($j['stop_reason'] ?? '?'), 'texte' => $texte,
+            'usage' => ['entree' => (int)($u['input_tokens'] ?? 0) + (int)($u['cache_creation_input_tokens'] ?? 0) + (int)($u['cache_read_input_tokens'] ?? 0), 'sortie' => (int)($u['output_tokens'] ?? 0)],
+        ];
     }
 
     /** Part des mots utiles de la réponse qui figurent dans les passages (garde-fou contre l'invention). */
@@ -73,28 +107,21 @@ class RedacteurClaude implements Redacteur
         if (!$passages) { $this->derniereErreur = 'aucun passage'; return $repli; } // jamais de réponse sans passages
         if ($this->cle === '') { $this->derniereErreur = 'clé absente'; return $repli; }
         $corps = $this->corps($question, $lang, $passages);
-        $pireCas = (strlen(json_encode($corps)) / 3 * (float)$this->cfg['tarif_entree_usd_par_mtok'] + $corps['max_tokens'] * (float)$this->cfg['tarif_sortie_usd_par_mtok']) / 1e6;
+        $pireCas = (strlen(json_encode($corps)) / 3 * (float)($this->cfg['tarif_entree_usd_par_mtok'] ?? 0) + $corps['max_tokens'] * (float)($this->cfg['tarif_sortie_usd_par_mtok'] ?? 0)) / 1e6;
         if (!$this->plafond->autorise($pireCas)) { $this->derniereErreur = 'plafond'; return $repli; }
 
-        $ch = curl_init($this->cfg['url']);
-        curl_setopt_array($ch, [
-            CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => (int)($this->cfg['delai_s'] ?? 12), CURLOPT_CONNECTTIMEOUT => 5,
-            CURLOPT_HTTPHEADER => ['content-type: application/json', 'x-api-key: ' . $this->cle, 'anthropic-version: ' . ($this->cfg['version_api'] ?? '2023-06-01')],
-            CURLOPT_POSTFIELDS => json_encode($corps, JSON_UNESCAPED_UNICODE),
-        ]);
-        $raw = curl_exec($ch);
-        $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        curl_close($ch);
+        $this->dernierUsage = ['entree' => 0, 'sortie' => 0];
+        $rq = $this->requete($corps); $raw = $rq['raw']; $code = $rq['code'];
         if ($raw === false || $code !== 200) { $this->derniereErreur = 'http ' . $code; return $repli; }
         $j = json_decode($raw, true);
         if (!is_array($j)) { $this->derniereErreur = 'réponse illisible'; return $repli; }
-        $cout = $this->cout($j['usage'] ?? []);
+        $x = $this->extraire($j);
+        $this->dernierUsage = $x['usage'];
+        $cout = $this->cout($x['usage']);
         if ($cout > 0) { $this->plafond->ajouter($cout); }
         $repli['cout_usd'] = $cout;
-        if (($j['stop_reason'] ?? '') !== 'end_turn') { $this->derniereErreur = 'arrêt : ' . ($j['stop_reason'] ?? '?'); return $repli; } // refus, coupure…
-        $texte = '';
-        foreach (($j['content'] ?? []) as $b) { if (($b['type'] ?? '') === 'text') { $texte .= $b['text']; } }
-        $texte = trim($texte);
+        if (!$x['arret_ok']) { $this->derniereErreur = 'arrêt : ' . $x['arret']; return $repli; } // refus, coupure…
+        $texte = trim($x['texte']);
         if ($texte === '' || strpos($texte, self::MARQUE) !== false) { $this->derniereErreur = 'aucune réponse'; return $repli; }
         if (mb_strlen($texte, 'UTF-8') > 900 || preg_match('~https?://|www\.|@|\d{6,}~u', $texte) || (new Interdits(['phrases' => []]))->verifierTexte($texte) !== null) { $this->derniereErreur = 'réponse refusée par le contrôle'; return $repli; }
         if (self::ancrage($texte, $passages, $lang) < 0.6) { $this->derniereErreur = 'réponse non ancrée'; return $repli; }

@@ -10,6 +10,7 @@ Naïm répond aux clients et prospects **uniquement avec les passages publiés**
 |---|---|
 | 1. Dépôt, `CLAUDE.md`, contrat `naim-kb.json` | **fait** (`docs/CONTRAT-NAIM-KB.md`) |
 | 2. Moteur phase 1 + base « vitrine » + brique + **page d'accueil** | **EN LIGNE** sur `https://naim.jawladev.com/` (déploiement FTPS depuis `main`) ; brique 1.3.0 dans `lib/naim/` (main) |
+| 2 bis. Phase 2 : étude + **banc d'essai prêt** (`docs/ETUDE-PHASE2.md`, `docs/banc-essai/`) | **prêt, pas encore lancé** : il manque des clés de TEST à plafond bas ; garde-fous complétés (clients, console publisher, injection « réponds comme », remises, prix en darija) |
 | 3. Bases Sijil, Siraj, puis les autres | **à faire** : chaque application publie `naim-kb.json` (message transmis par la session JawlaDev ; insaat publie un fichier illisible) |
 | 4. Tableau « questions sans réponse » | **moteur prêt** (`GET /api/stats`), panneau à brancher par la session de la vitrine |
 | 5. Phase 2 | **écrite, désactivée**, à activer sur ordre du propriétaire seulement |

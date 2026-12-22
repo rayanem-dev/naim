@@ -5,10 +5,11 @@ cd "$(dirname "$0")/.."
 sh tools/assembler.sh >/dev/null
 node --check brique/naim.js
 node --check public/accueil.js
-for f in moteur/*.php api/index.php tools/*.php tests/*.php; do php -l "$f" >/dev/null; done
+for f in moteur/*.php api/index.php tools/*.php tools/banc/*.php tests/*.php; do php -l "$f" >/dev/null; done
 php tests/moteur.test.php
 php tests/rejouer.php
 php tests/api.test.php
+sh tests/banc.sh
 node tests/traductions.test.js
 [ "$1" = "--sans-navigateur" ] || node tests/navigateur.js
 echo "TOUS LES TESTS : OK"

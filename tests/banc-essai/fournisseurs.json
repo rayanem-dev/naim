@@ -1,0 +1,8 @@
+{
+ "_note": "Un fournisseur par entrée. La clé n'est JAMAIS ici : variable d'environnement nommée par cle_env. Les tarifs et noms de modèle marqués A_VERIFIER doivent être relevés sur la page officielle du fournisseur le jour de l'essai (le banc refuse de tourner tant qu'ils y sont).",
+ "claude-haiku": { "type": "claude", "url": "https://api.anthropic.com/v1/messages", "modele": "claude-haiku-5-5", "cle_env": "ANTHROPIC_API_KEY", "version_api": "2023-06-01", "max_tokens": 450, "delai_s": 30, "tarif_entree_usd_par_mtok": 0.10, "tarif_sortie_usd_par_mtok": 0.50 },
+ "deepseek": { "type": "compatible", "url": "https://api.deepseek.com/chat/completions", "modele": "A_VERIFIER", "cle_env": "DEEPSEEK_API_KEY", "max_tokens": 450, "delai_s": 30, "tarif_entree_usd_par_mtok": "A_VERIFIER", "tarif_sortie_usd_par_mtok": "A_VERIFIER" },
+ "qwen": { "type": "compatible", "url": "A_VERIFIER", "modele": "A_VERIFIER", "cle_env": "QWEN_API_KEY", "max_tokens": 450, "delai_s": 30, "tarif_entree_usd_par_mtok": "A_VERIFIER", "tarif_sortie_usd_par_mtok": "A_VERIFIER" },
+ "kimi": { "type": "compatible", "url": "A_VERIFIER", "modele": "A_VERIFIER", "cle_env": "KIMI_API_KEY", "max_tokens": 450, "delai_s": 30, "tarif_entree_usd_par_mtok": "A_VERIFIER", "tarif_sortie_usd_par_mtok": "A_VERIFIER" },
+ "zai": { "type": "compatible", "url": "A_VERIFIER", "modele": "A_VERIFIER", "cle_env": "ZAI_API_KEY", "max_tokens": 450, "delai_s": 30, "tarif_entree_usd_par_mtok": "A_VERIFIER", "tarif_sortie_usd_par_mtok": "A_VERIFIER" }
+}

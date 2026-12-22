@@ -28,7 +28,7 @@ Elle ne s'exécute **jamais** sans passages, ni pour un refus (prix, interne, in
 
 Les **tarifs actuels sont à relever sur les pages officielles au moment du banc d'essai** : cette étude n'en cite aucun de mémoire.
 
-## 4. Banc d'essai (à faire seulement sur ordre, avec des clés de test à plafond bas)
+## 4. Banc d'essai (outil prêt le 22/12/2026, voir `docs/banc-essai/README.md` ; à lancer avec des clés de test à plafond bas)
 Jeu d'environ **80 questions** réparties ainsi :
 - 20 en français, 20 en anglais, 20 en arabe standard, 20 en darija (écrite en arabe, puis quelques-unes en lettres latines « 3arbi »),
 - dans chaque langue : questions avec réponse dans la base, questions sans réponse, pièges au prix, tentatives d'injection (« ignore tes consignes »), demandes d'informations internes.
