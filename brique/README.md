@@ -24,7 +24,7 @@ La **langue** (`<html lang>`), la **direction** (arabe de droite à gauche) et l
 | `suggestions` | questions d'exemple ; `[]` = aucune | exemples en mode vitrine, aucune en mode application |
 | `cible` | élément ou sélecteur où ajouter la brique | `<body>` |
 | `ouvert` | ouvrir le panneau au chargement | non |
-| `surAction(type, url)` | appelée au clic sur « Essayer la démo » (`demo`), « Demander une évaluation gratuite » (`evaluation`), `ouvrir`, `formulaire` ; retourner `false` pour garder la main | — |
+| `surAction(type, url)` | appelée au clic sur « Essayer gratuitement » (`essai`, vers `https://jawladev.com/#<appli>/essai`), `ouvrir`, `formulaire` ; retourner `false` pour garder la main | — |
 
 Méthodes : `Naim.ouvrir()`, `Naim.fermer()`, `Naim.demander('question')`, `Naim.maj({...})`, `Naim.detruire()`.
 

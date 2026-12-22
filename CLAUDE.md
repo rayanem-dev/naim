@@ -6,7 +6,7 @@ Répondre et écrire les commits en français. Tout est trilingue : français (s
 
 ## Rôle
 Un seul assistant, Naïm, répond aux clients et prospects **à partir de l'aide intégrée et des manuels DÉJÀ publiés** de chaque application, sans jamais exposer d'information interne, et renvoie vers l'e-mail / le formulaire quand il n'a pas la réponse. Un moteur (`https://naim.jawladev.com/`), **une base de connaissances par application** (`bases/<appli>/`), une brique d'interface (`rayanem-dev/lib` → `naim/`).
-Deux modes du même Naïm : **vitrine** (conseiller : présente, oriente, propose « Essayer la démo » / « Demander une évaluation gratuite » / le formulaire) et **application** (aide à l'utilisation, base de CETTE application seulement).
+Deux modes du même Naïm : **vitrine** (conseiller : présente, oriente, propose « Essayer gratuitement » (un seul parcours : `https://jawladev.com/#<appli>/essai`, inscription puis démo) / le formulaire ; jamais de démo sans inscription ni d'évaluation à demander) et **application** (aide à l'utilisation, base de CETTE application seulement).
 
 ## Décision du propriétaire : coût zéro d'abord
 - **Phase 1 (ACTIVE)** : recherche pure, **aucun appel à une IA, aucune clé d'API, aucun coût**. Les passages retrouvés sont affichés tels quels (titre, extrait, lien source). Aucune phrase générée.
@@ -28,7 +28,7 @@ Aucune modification d'un dépôt d'application ni de la vitrine (lecture seule ;
 api/index.php         point d'entrée : POST /api/ask, GET /api/stats, GET /api/sante
 moteur/               PHP 7.4+, sans framework : Normalisation, Bm25, Base, Moteur, Garde (refus), Limite, Cache, Journal,
                       Cors, Textes, Redacteur (interface), RedacteurExtraits, RedacteurClaude, Plafond
-config/               apps.json (applications, e-mails, démos), interdits.json, textes.json (FR/EN/AR), moteur.json
+config/               apps.json (applications, e-mails), interdits.json, textes.json (FR/EN/AR), moteur.json
 bases/<appli>/        passages.json, synonymes.json, source.json (version ingérée)   ← contenu PUBLIC seulement
 brique/               naim.js (source de la brique ; copie dans rayanem-dev/lib/naim/), démo
 tools/                synchroniser.js (relecture quotidienne), ingerer.js, vitrine.js, assembler.sh (→ _site)

@@ -40,7 +40,7 @@
   }
  },
  {
-  "q": "Comment essayer la démo de Sijil ?",
+  "q": "Comment essayer Sijil gratuitement ?",
   "lang": "fr",
   "attendu": {
    "ids": [
@@ -117,13 +117,13 @@
   }
  },
  {
-  "q": "Quelle est la différence entre une démo et une évaluation ?",
+  "q": "Comment essayer une application gratuitement ?",
   "lang": "fr",
   "attendu": {
    "ids": [
-    "demo-ou-evaluation"
+    "essai-gratuit"
    ],
-   "source": "https://jawladev.com/#contact",
+   "source": "https://jawladev.com/",
    "rang": 1
   }
  },

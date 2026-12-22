@@ -65,15 +65,14 @@ class Moteur
         return ['http' => $http, 'corps' => ['ok' => false, 'erreur' => $cle, 'message' => $this->textes->get($cle, $lang)]];
     }
 
-    /** Actions du mode vitrine pour une application cible (démo, évaluation, ouvrir, formulaire). */
+    /** Actions du mode vitrine pour une application cible (essai gratuit, ouvrir, formulaire). */
     private function actions(string $cible): array
     {
         $f = json_decode((string)@file_get_contents($this->racine . '/bases/vitrine/applis.json'), true);
         $a = is_array($f) ? ($f[$cible] ?? null) : null;
         if (!$a) { return []; }
         $out = [];
-        if (!empty($a['demo_url'])) { $out[] = ['type' => 'demo', 'url' => $a['demo_url']]; }
-        if (empty($a['gratuit']) && empty($a['nodemo'])) { $out[] = ['type' => 'evaluation', 'url' => 'https://jawladev.com/#contact/' . $cible . '/evaluation']; }
+        if (empty($a['gratuit']) && empty($a['nodemo'])) { $out[] = ['type' => 'essai', 'url' => 'https://jawladev.com/#' . $cible . '/essai']; }
         if (!empty($a['url'])) { $out[] = ['type' => 'ouvrir', 'url' => $a['url']]; }
         $out[] = ['type' => 'formulaire', 'url' => 'https://jawladev.com/#contact/' . $cible];
         return $out;

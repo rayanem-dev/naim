@@ -9,7 +9,7 @@
  */
 (function (root, factory) { if (typeof module === 'object' && module.exports) module.exports = factory(); else root.Naim = factory(); })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
-  var VERSION = '1.0.0';
+  var VERSION = '1.1.0';
   var QUESTION_MAX = 300;
 
   /* ---------- textes FR / EN / AR (un test vérifie qu'aucune traduction ne manque) ---------- */
@@ -21,7 +21,7 @@
       introApp: 'Bonjour, je suis Naïm, l\'assistant automatique. Posez une question sur l\'utilisation de {app} : je réponds avec l\'aide publiée.',
       note: 'Assistant automatique : il ne cite que l\'aide publiée. N\'écrivez pas de données personnelles.',
       lire: 'Lire la suite', source: 'Source', vous: 'Vous', reponseDe: 'Réponse de Naïm',
-      actDemo: 'Essayer la démo', actEvaluation: 'Demander une évaluation gratuite', actOuvrir: 'Ouvrir l\'application', actFormulaire: 'Contacter l\'équipe',
+      actEssai: 'Essayer gratuitement', actOuvrir: 'Ouvrir l\'application', actFormulaire: 'Contacter l\'équipe',
       ecrire: 'Écrire à {email}', formulaire: 'Ouvrir le formulaire',
       erreurReseau: 'Je n\'arrive pas à joindre le service pour le moment. Réessayez dans un instant.', erreurLimite: 'Trop de questions en peu de temps. Réessayez dans une minute.', erreurLongue: 'La question est trop longue (300 caractères au plus).',
       suggestions: 'Exemples de questions', s1: 'Je gère une station service', s2: 'J\'ai une crèche', s3: 'Comment vous contacter ?'
@@ -33,7 +33,7 @@
       introApp: 'Hello, I\'m Naïm, the automatic assistant. Ask a question about using {app}: I answer with the published help.',
       note: 'Automatic assistant: it only quotes the published help. Do not enter personal data.',
       lire: 'Read more', source: 'Source', vous: 'You', reponseDe: 'Answer from Naïm',
-      actDemo: 'Try the demo', actEvaluation: 'Request a free trial', actOuvrir: 'Open the application', actFormulaire: 'Contact the team',
+      actEssai: 'Try for free', actOuvrir: 'Open the application', actFormulaire: 'Contact the team',
       ecrire: 'Write to {email}', formulaire: 'Open the form',
       erreurReseau: 'I can\'t reach the service right now. Please try again in a moment.', erreurLimite: 'Too many questions in a short time. Please try again in a minute.', erreurLongue: 'The question is too long (300 characters at most).',
       suggestions: 'Example questions', s1: 'I own a petrol station', s2: 'Which app can I use to run a nursery?', s3: 'How do I contact you?'
@@ -45,7 +45,7 @@
       introApp: 'مرحبًا، أنا نعيم، المساعد الآلي. اطرح سؤالًا عن استعمال {app}: أجيب انطلاقًا من المساعدة المنشورة.',
       note: 'مساعد آلي: يقتبس فقط من المساعدة المنشورة. لا تكتب بيانات شخصية.',
       lire: 'اقرأ المزيد', source: 'المصدر', vous: 'أنت', reponseDe: 'جواب نعيم',
-      actDemo: 'جرّب العرض التجريبي', actEvaluation: 'اطلب تقييمًا مجانيًا', actOuvrir: 'افتح التطبيق', actFormulaire: 'تواصل مع الفريق',
+      actEssai: 'جرّب مجانًا', actOuvrir: 'افتح التطبيق', actFormulaire: 'تواصل مع الفريق',
       ecrire: 'راسل {email}', formulaire: 'افتح النموذج',
       erreurReseau: 'تعذّر الوصول إلى الخدمة حاليًا. أعد المحاولة بعد قليل.', erreurLimite: 'أسئلة كثيرة في وقت قصير. أعد المحاولة بعد دقيقة.', erreurLongue: 'السؤال طويل جدًا (300 حرف على الأكثر).',
       suggestions: 'أمثلة على الأسئلة', s1: 'عندي محطة وقود', s2: 'كيف أتواصل معكم؟', s3: 'أريد لعب الدومينو'
@@ -155,9 +155,9 @@
     return a;
   }
   function action(type, url) {
-    var cles = { demo: 'actDemo', evaluation: 'actEvaluation', ouvrir: 'actOuvrir', formulaire: 'actFormulaire' };
+    var cles = { essai: 'actEssai', ouvrir: 'actOuvrir', formulaire: 'actFormulaire' };
     if (!cles[type]) return null;
-    var a = lien('naim-action' + (type === 'demo' ? ' naim-primaire' : ''), t(cles[type]), url);
+    var a = lien('naim-action' + (type === 'essai' ? ' naim-primaire' : ''), t(cles[type]), url);
     if (a) a.addEventListener('click', function (ev) { if (typeof etat.opt.surAction === 'function' && etat.opt.surAction(type, a.href) === false) ev.preventDefault(); });
     return a;
   }

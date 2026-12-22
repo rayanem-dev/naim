@@ -19,18 +19,26 @@ function nomCourt(a, l) { const s = String(a.name || a.id); const p = s.split(' 
 function coupe(s, max) { s = s.replace(/\s+/g, ' ').trim(); if (s.length <= max) return s; const c = s.slice(0, max); const i = Math.max(c.lastIndexOf('. '), c.lastIndexOf('؛ '), c.lastIndexOf('; ')); return (i > 200 ? c.slice(0, i + 1) : c.replace(/\s+\S*$/, '') + '…'); }
 const point = (s) => (/[.!?؟…]$/.test(s) ? s : s + '.');
 
+// Une conclusion qui parle encore de démo, d'essai ou d'évaluation décrit l'ancien parcours : écartée tant que la vitrine ne l'a pas mise à jour
+// (le seul parcours actuel est « Essayer gratuitement » : inscription, puis démo).
+const ESSAI_PERIME = /d[eé]mo|d[eé]monstration|essai gratuit|free trial|trial|évaluation gratuite|عرض تجريبي|تجربة مجانية|تقييم مجاني/i;
+
 const TEXTES = {
   essai: {
-    fr: (n, demo, gratuit) => (gratuit ? n + ' est gratuit. ' : '') + (demo ? 'Vous pouvez essayer la démo de ' + n + ' tout de suite, avec des données fictives. ' : '') + 'Vous pouvez aussi écrire à l\'équipe depuis la fiche de ' + n + ' pour poser une question' + (gratuit ? '.' : ' ou demander une période d\'évaluation avec votre propre compte.'),
-    en: (n, demo, gratuit) => (gratuit ? n + ' is free. ' : '') + (demo ? 'You can try the ' + n + ' demo right away, with sample data. ' : '') + 'You can also write to the team from the ' + n + ' page to ask a question' + (gratuit ? '.' : ' or request a trial period with your own account.'),
-    ar: (n, demo, gratuit) => (gratuit ? n + ' مجاني. ' : '') + (demo ? 'يمكنكم تجربة العرض التجريبي لـ' + n + ' فورًا بمعطيات وهمية. ' : '') + 'ويمكنكم أيضًا مراسلة الفريق من صفحة ' + n + ' لطرح سؤال' + (gratuit ? '.' : ' أو طلب فترة تقييم بحسابكم الخاص.'),
+    fr: (n, gratuit) => gratuit ? n + ' est gratuit. Vous pouvez écrire à l\'équipe depuis la fiche de ' + n + ' pour poser une question.' : 'Pour essayer ' + n + ' gratuitement, utilisez le bouton « Essayer gratuitement » sur la fiche de ' + n + ' : une courte inscription, puis l\'accès à la démo vous est donné. Vous pouvez aussi écrire à l\'équipe pour poser une question.',
+    en: (n, gratuit) => gratuit ? n + ' is free. You can write to the team from the ' + n + ' page to ask a question.' : 'To try ' + n + ' for free, use the "Try for free" button on the ' + n + ' page: a short sign-up, then you are given access to the demo. You can also write to the team to ask a question.',
+    ar: (n, gratuit) => gratuit ? n + ' مجاني. يمكنكم مراسلة الفريق من صفحة ' + n + ' لطرح سؤال.' : 'لتجربة ' + n + ' مجانًا، استعملوا زر «جرّب مجانًا» في صفحة ' + n + ': تسجيل قصير ثم يُمنح لكم الوصول إلى العرض التجريبي. ويمكنكم أيضًا مراسلة الفريق لطرح سؤال.',
   },
-  titreEssai: { fr: (n) => 'Essayer ' + n + ' : démo ou évaluation', en: (n) => 'Try ' + n + ': demo or trial', ar: (n) => 'تجربة ' + n + ': عرض تجريبي أو تقييم' },
+  essaiGeneral: {
+    titre: { fr: 'Comment essayer gratuitement ?', en: 'How to try for free?', ar: 'كيف أجرّب مجانًا؟' },
+    texte: { fr: 'Pour essayer une application gratuitement, ouvrez sa fiche sur jawladev.com et utilisez le bouton « Essayer gratuitement » : une courte inscription, puis l\'accès à la démo vous est donné. Il n\'y a pas de démo ouverte sans inscription.', en: 'To try an application for free, open its page on jawladev.com and use the "Try for free" button: a short sign-up, then you are given access to the demo. There is no open demo without signing up.', ar: 'لتجربة تطبيق مجانًا، افتحوا صفحته في موقع jawladev.com واستعملوا زر «جرّب مجانًا»: تسجيل قصير ثم يُمنح لكم الوصول إلى العرض التجريبي. لا يوجد عرض تجريبي مفتوح دون تسجيل.' },
+  },
+  titreEssai: { fr: (n) => 'Essayer ' + n + ' gratuitement', en: (n) => 'Try ' + n + ' for free', ar: (n) => 'جرّب ' + n + ' مجانًا' },
   titreFonc: { fr: (n) => 'Ce que fait ' + n, en: (n) => 'What ' + n + ' does', ar: (n) => 'ماذا يقدم ' + n },
   titrePour: { fr: (n) => n + ' : pour qui ?', en: (n) => n + ': who is it for?', ar: (n) => n + ': لمن هو؟' },
   contact: {
     titre: { fr: 'Contacter l\'équipe JawlaDev', en: 'Contact the JawlaDev team', ar: 'التواصل مع فريق JawlaDev' },
-    texte: { fr: 'Pour une question, une démonstration ou une évaluation gratuite, utilisez le formulaire de contact du site jawladev.com (choisissez l\'application concernée) ou écrivez à contact@jawladev.com. Il n\'y a pas d\'autre moyen de contact public.', en: 'For a question, a demo or a free trial, use the contact form on jawladev.com (choose the application concerned) or write to contact@jawladev.com. There is no other public way to get in touch.', ar: 'لطرح سؤال أو طلب عرض تجريبي أو تقييم مجاني، استعملوا نموذج الاتصال في موقع jawladev.com (اختاروا التطبيق المعني) أو راسلوا contact@jawladev.com. لا توجد وسيلة اتصال عمومية أخرى.' },
+    texte: { fr: 'Pour une question ou un essai gratuit, utilisez le formulaire de contact du site jawladev.com (choisissez l\'application concernée) ou écrivez à contact@jawladev.com. Il n\'y a pas d\'autre moyen de contact public.', en: 'For a question or a free trial, use the contact form on jawladev.com (choose the application concerned) or write to contact@jawladev.com. There is no other public way to get in touch.', ar: 'لطرح سؤال أو لتجربة مجانية، استعملوا نموذج الاتصال في موقع jawladev.com (اختاروا التطبيق المعني) أو راسلوا contact@jawladev.com. لا توجد وسيلة اتصال عمومية أخرى.' },
   },
   orient: { fr: 'Quelle application choisir ?', en: 'Which application should I choose?', ar: 'أي تطبيق أختار؟' },
 };
@@ -42,8 +50,7 @@ function construire(P) {
     const p = { id, langue, titre: coupe(titre, 118), texte, url, audience: 'utilisateur' }; if (cible) p.cible = cible; passages.push(p);
   };
   for (const a of P.apps) {
-    const demo = a.demoUrl || '';
-    applis[a.id] = { id: a.id, nom: nomCourt(a, 'fr'), url: a.url || '', demo_url: demo, gratuit: !!a.gratuit, nodemo: !!a.nodemo };
+    applis[a.id] = { id: a.id, nom: nomCourt(a, 'fr'), url: a.url || '', gratuit: !!a.gratuit, nodemo: !!a.nodemo };
     const fiche = RACINE + '#' + a.id;
     for (const l of LANGUES) {
       const n = nomCourt(a, l);
@@ -55,8 +62,8 @@ function construire(P) {
         const items = (g.items || []).map((x) => point(t(x, l))).filter(Boolean);
         if (items.length) add(a.id + '-fonction-' + (i + 1), l, n + ' : ' + t(g.t, l), items.join(' '), fiche, a.id);
       });
-      if (a.pitch && a.pitch.outro) add(a.id + '-conclusion', l, n + ' : ' + t(a.tagline, l), t(a.pitch.outro, l), fiche, a.id);
-      add(a.id + '-essai', l, TEXTES.titreEssai[l](n), TEXTES.essai[l](n, !!demo, !!a.gratuit), fiche, a.id);
+      if (a.pitch && a.pitch.outro && !ESSAI_PERIME.test(LANGUES.map((x) => t(a.pitch.outro, x)).join(' '))) add(a.id + '-conclusion', l, n + ' : ' + t(a.tagline, l), t(a.pitch.outro, l), fiche, a.id);
+      add(a.id + '-essai', l, TEXTES.titreEssai[l](n), TEXTES.essai[l](n, !!a.gratuit), fiche, a.id);
     }
   }
   for (const l of LANGUES) {
@@ -67,7 +74,7 @@ function construire(P) {
     const ligne = (s) => t(s.name, l) + ' : ' + point(t(s.desc, l));
     if ((P.why || []).length) add('pourquoi', l, { fr: 'Pourquoi choisir JawlaDev ?', en: 'Why choose JawlaDev?', ar: 'لماذا تختار JawlaDev؟' }[l], P.why.map(ligne).join(' '), RACINE, null);
     if ((P.process || []).length) add('methode', l, { fr: 'Comment travaillons-nous ?', en: 'How do we work?', ar: 'كيف نعمل؟' }[l], P.process.map(ligne).join(' '), RACINE, null);
-    add('demo-ou-evaluation', l, { fr: 'Démo ou évaluation ?', en: 'Demo or trial?', ar: 'عرض تجريبي أم تقييم؟' }[l], t(P.i18n[l] && P.i18n[l].evalNote, l) || t(P.i18n.fr.evalNote, 'fr'), RACINE + '#contact', null);
+    add('essai-gratuit', l, TEXTES.essaiGeneral.titre[l], TEXTES.essaiGeneral.texte[l], RACINE, null);
     add('contact', l, TEXTES.contact.titre[l], TEXTES.contact.texte[l], RACINE + '#contact', null);
   }
   // chaque passage doit exister dans les trois langues (sinon il est écarté, avec un avertissement)

@@ -3,7 +3,6 @@
         "id": "darsy",
         "nom": "Darsy+",
         "url": "https:\/\/darsy.jawladev.com\/",
-        "demo_url": "",
         "gratuit": true,
         "nodemo": false
     },
@@ -11,7 +10,6 @@
         "id": "horeca",
         "nom": "Horeca",
         "url": "https:\/\/horeca.jawladev.com\/",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -19,7 +17,6 @@
         "id": "sijil",
         "nom": "Sijil",
         "url": "https:\/\/sijil.jawladev.com\/",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -27,7 +24,6 @@
         "id": "boutika",
         "nom": "Boutika",
         "url": "https:\/\/boutika.jawladev.com\/",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -35,7 +31,6 @@
         "id": "insaat",
         "nom": "Insaat",
         "url": "https:\/\/insaat.jawladev.com\/",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": true
     },
@@ -43,7 +38,6 @@
         "id": "pompa",
         "nom": "Pompa",
         "url": "https:\/\/pompa.jawladev.com\/",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -51,7 +45,6 @@
         "id": "siraj",
         "nom": "Siraj",
         "url": "https:\/\/siraj.jawladev.com\/",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -59,7 +52,6 @@
         "id": "mahd",
         "nom": "Mahd",
         "url": "https:\/\/mahd.jawladev.com\/",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -67,7 +59,6 @@
         "id": "jana",
         "nom": "Jana",
         "url": "",
-        "demo_url": "",
         "gratuit": false,
         "nodemo": false
     },
@@ -75,7 +66,6 @@
         "id": "domino",
         "nom": "Domino",
         "url": "https:\/\/domino.jawladev.com\/",
-        "demo_url": "",
         "gratuit": true,
         "nodemo": true
     }

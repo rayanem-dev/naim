@@ -39,7 +39,7 @@ async function main() {
         await page.waitForSelector('.naim-carte');
         const c = await page.$$eval('.naim-carte', (cs) => cs.map((x) => ({ t: x.querySelector('h3').textContent, e: x.querySelector('p').textContent, h: (x.querySelector('a.naim-lien') || {}).href || '', actions: [].map.call(x.querySelectorAll('.naim-action'), (a) => a.href) })));
         verif(c.length >= 1 && c.every((x) => x.t && x.e && x.h.startsWith('https://jawladev.com/')), `${nom} : cartes titre + extrait + lien source`);
-        verif(c.some((x) => x.actions.some((h) => h.includes('jawladev.com'))), `${nom} : actions du mode vitrine (démo / évaluation / formulaire)`);
+        verif(c.some((x) => x.actions.some((h) => h.includes('jawladev.com'))), `${nom} : actions du mode vitrine (essai gratuit / formulaire)`);
         verif((await page.$$eval('.naim-carte a.naim-lien', (as) => as.map((a) => a.textContent))).every((x) => x === T[lang].lire), `${nom} : « Lire la suite » traduit`);
       } else {
         await page.fill('#naim-champ', { fr: 'Comment ajouter un employé ?', en: 'How do I add an employee?', ar: 'كيف أضيف موظفا؟' }[lang]);
