@@ -99,6 +99,15 @@ class Moteur
             return $this->fin($base, 200, $app, $lang, 'refus_' . $g, $t0);
         }
 
+        // 1 bis. échanges simples (salut, merci, qui es-tu…) : texte écrit d'avance, ni recherche ni IA ; mis en forme comme une réponse (compatible avec toutes les versions de la brique)
+        $social = Social::detecter($question);
+        if ($social !== null) {
+            $cle = 'discussion_' . $social . (in_array($social, ['salut', 'identite', 'aide'], true) ? ($mode === 'vitrine' ? '_vitrine' : '_app') : '');
+            $base['statut'] = 'reponse'; $base['mode_reponse'] = 'discussion'; unset($base['contact']);
+            $base['reponse'] = $this->textes->get($cle, $lang, ['nom' => $this->apps[$app]['nom'] ?? $app]);
+            return $this->fin($base, 200, $app, $lang, 'discussion', $t0);
+        }
+
         // 2. questions de suite : une question très courte reprend la précédente
         $termes = Normalisation::jetons($question, $lang);
         $effective = $question;

@@ -19,11 +19,89 @@
     "en": "I only answer questions about how to use and what our applications do. Please rephrase your question, or write to the team: {contact}.",
     "ar": "أجيب فقط عن الأسئلة المتعلقة باستخدام تطبيقاتنا وتقديمها. أعيدوا صياغة سؤالكم، أو راسلوا الفريق: {contact}."
   },
-  "vide": { "fr": "Posez votre question.", "en": "Please ask your question.", "ar": "اطرحوا سؤالكم." },
-  "trop_long": { "fr": "La question est trop longue (300 caractères au plus).", "en": "The question is too long (300 characters at most).", "ar": "السؤال طويل جدًا (300 حرف على الأكثر)." },
-  "limite": { "fr": "Trop de questions en peu de temps. Réessayez dans une minute.", "en": "Too many questions in a short time. Please try again in a minute.", "ar": "أسئلة كثيرة في وقت قصير. أعيدوا المحاولة بعد دقيقة." },
-  "invalide": { "fr": "Demande invalide.", "en": "Invalid request.", "ar": "طلب غير صالح." },
-  "app_inconnue": { "fr": "Application inconnue.", "en": "Unknown application.", "ar": "تطبيق غير معروف." },
-  "erreur": { "fr": "Une erreur est survenue. Réessayez plus tard.", "en": "Something went wrong. Please try again later.", "ar": "حدث خطأ. أعيدوا المحاولة لاحقًا." },
-  "origine": { "fr": "Origine non autorisée.", "en": "Origin not allowed.", "ar": "مصدر غير مسموح." }
+  "vide": {
+    "fr": "Posez votre question.",
+    "en": "Please ask your question.",
+    "ar": "اطرحوا سؤالكم."
+  },
+  "trop_long": {
+    "fr": "La question est trop longue (300 caractères au plus).",
+    "en": "The question is too long (300 characters at most).",
+    "ar": "السؤال طويل جدًا (300 حرف على الأكثر)."
+  },
+  "limite": {
+    "fr": "Trop de questions en peu de temps. Réessayez dans une minute.",
+    "en": "Too many questions in a short time. Please try again in a minute.",
+    "ar": "أسئلة كثيرة في وقت قصير. أعيدوا المحاولة بعد دقيقة."
+  },
+  "invalide": {
+    "fr": "Demande invalide.",
+    "en": "Invalid request.",
+    "ar": "طلب غير صالح."
+  },
+  "app_inconnue": {
+    "fr": "Application inconnue.",
+    "en": "Unknown application.",
+    "ar": "تطبيق غير معروف."
+  },
+  "erreur": {
+    "fr": "Une erreur est survenue. Réessayez plus tard.",
+    "en": "Something went wrong. Please try again later.",
+    "ar": "حدث خطأ. أعيدوا المحاولة لاحقًا."
+  },
+  "origine": {
+    "fr": "Origine non autorisée.",
+    "en": "Origin not allowed.",
+    "ar": "مصدر غير مسموح."
+  },
+  "discussion_salut_app": {
+    "fr": "Bonjour ! Je suis Naïm, l'assistant automatique de {nom}. Dites-moi ce que vous cherchez à faire dans {nom} et je cherche la réponse dans l'aide publiée.",
+    "en": "Hello! I'm Naïm, the automatic assistant for {nom}. Tell me what you want to do in {nom} and I'll look for the answer in the published help.",
+    "ar": "مرحبًا! أنا نعيم، المساعد الآلي لتطبيق {nom}. أخبروني بما تريدون فعله في {nom} وأبحث عن الجواب في المساعدة المنشورة."
+  },
+  "discussion_salut_vitrine": {
+    "fr": "Bonjour ! Je suis Naïm, l'assistant automatique de JawlaDev. Je peux vous présenter nos applications et vous orienter vers la plus adaptée à votre activité. Que cherchez-vous ?",
+    "en": "Hello! I'm Naïm, JawlaDev's automatic assistant. I can introduce our applications and point you to the one that fits your business. What are you looking for?",
+    "ar": "مرحبًا! أنا نعيم، المساعد الآلي لشركة JawlaDev. أستطيع تعريفكم بتطبيقاتنا وتوجيهكم إلى الأنسب لنشاطكم. عمّ تبحثون؟"
+  },
+  "discussion_cava": {
+    "fr": "Très bien, merci ! Je suis un assistant automatique, toujours disponible. Comment puis-je vous aider ?",
+    "en": "Very well, thank you! I'm an automatic assistant, always available. How can I help you?",
+    "ar": "بخير، شكرًا! أنا مساعد آلي ومتاح دائمًا. كيف يمكنني مساعدتكم؟"
+  },
+  "discussion_merci": {
+    "fr": "Avec plaisir ! N'hésitez pas si vous avez une autre question.",
+    "en": "You're welcome! Feel free to ask if you have another question.",
+    "ar": "على الرحب والسعة! لا تترددوا إن كان لديكم سؤال آخر."
+  },
+  "discussion_aurevoir": {
+    "fr": "Au revoir et à bientôt !",
+    "en": "Goodbye, and see you soon!",
+    "ar": "إلى اللقاء وإلى لقاء قريب!"
+  },
+  "discussion_ok": {
+    "fr": "D'accord. Posez-moi votre question quand vous voulez.",
+    "en": "Okay. Ask me your question whenever you like.",
+    "ar": "حسنًا. اطرحوا سؤالكم متى شئتم."
+  },
+  "discussion_identite_app": {
+    "fr": "Je suis Naïm, l'assistant automatique de {nom}. Je réponds à vos questions d'utilisation à partir de l'aide publiée de {nom}. Si je n'ai pas la réponse, je vous renvoie vers l'équipe.",
+    "en": "I'm Naïm, the automatic assistant for {nom}. I answer your usage questions from the published help of {nom}. If I don't have the answer, I point you to the team.",
+    "ar": "أنا نعيم، المساعد الآلي لتطبيق {nom}. أجيب عن أسئلة الاستعمال انطلاقًا من المساعدة المنشورة لـ{nom}. وإن لم أجد الجواب أحيلكم إلى الفريق."
+  },
+  "discussion_identite_vitrine": {
+    "fr": "Je suis Naïm, l'assistant automatique de JawlaDev. Je réponds à partir des informations publiées sur nos applications et nos services. Si je n'ai pas la réponse, je vous renvoie vers l'équipe.",
+    "en": "I'm Naïm, JawlaDev's automatic assistant. I answer from the published information about our applications and services. If I don't have the answer, I point you to the team.",
+    "ar": "أنا نعيم، المساعد الآلي لشركة JawlaDev. أجيب انطلاقًا من المعلومات المنشورة عن تطبيقاتنا وخدماتنا. وإن لم أجد الجواب أحيلكم إلى الفريق."
+  },
+  "discussion_aide_app": {
+    "fr": "Je peux vous expliquer comment utiliser {nom} : demandez-moi comment faire une action précise, où trouver un réglage ou ce que fait une fonction. Je ne donne pas de prix et je n'ai pas accès à vos données.",
+    "en": "I can explain how to use {nom}: ask me how to do a specific task, where to find a setting or what a feature does. I don't give prices and I have no access to your data.",
+    "ar": "أستطيع شرح كيفية استعمال {nom}: اسألوني كيف تنجزون مهمة معينة أو أين تجدون إعدادًا أو ماذا تفعل ميزة ما. لا أعطي أسعارًا ولا أملك وصولًا إلى بياناتكم."
+  },
+  "discussion_aide_vitrine": {
+    "fr": "Je peux vous présenter nos applications, vous aider à choisir la plus adaptée à votre activité, vous expliquer comment les essayer gratuitement et vous mettre en contact avec l'équipe. Je ne donne pas de prix.",
+    "en": "I can introduce our applications, help you choose the one that fits your business, explain how to try them for free and put you in touch with the team. I don't give prices.",
+    "ar": "أستطيع تعريفكم بتطبيقاتنا ومساعدتكم على اختيار الأنسب لنشاطكم وشرح كيفية تجربتها مجانًا وربطكم بالفريق. لا أعطي أسعارًا."
+  }
 }

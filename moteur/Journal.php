@@ -39,12 +39,13 @@ class Journal
                 $l = json_decode($ligne, true);
                 if (!is_array($l)) { continue; }
                 $a = $l['app'];
-                if (!isset($apps[$a])) { $apps[$a] = ['total' => 0, 'repondu' => 0, 'sans_reponse' => 0, 'refus' => 0, 'ms_total' => 0, 'langues' => []]; }
+                if (!isset($apps[$a])) { $apps[$a] = ['total' => 0, 'repondu' => 0, 'sans_reponse' => 0, 'refus' => 0, 'discussion' => 0, 'ms_total' => 0, 'langues' => []]; }
                 $apps[$a]['total']++;
                 $apps[$a]['ms_total'] += (int)$l['ms'];
                 $apps[$a]['langues'][$l['lang']] = ($apps[$a]['langues'][$l['lang']] ?? 0) + 1;
                 if ($l['s'] === 'reponse') { $apps[$a]['repondu']++; }
                 elseif ($l['s'] === 'sans_reponse') { $apps[$a]['sans_reponse']++; if ($avecQuestions && isset($l['q'])) { $k = $a . '|' . Normalisation::normaliser($l['q']); $qs[$k] = ['app' => $a, 'question' => $l['q'], 'n' => ($qs[$k]['n'] ?? 0) + 1]; } }
+                elseif ($l['s'] === 'discussion') { $apps[$a]['discussion']++; }
                 elseif (strpos($l['s'], 'refus') === 0) { $apps[$a]['refus']++; }
             }
         }

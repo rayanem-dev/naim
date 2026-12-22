@@ -9,7 +9,7 @@
  */
 (function (root, factory) { if (typeof module === 'object' && module.exports) module.exports = factory(); else root.Naim = factory(); })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
-  var VERSION = '1.1.0';
+  var VERSION = '1.2.0';
   var QUESTION_MAX = 300;
 
   /* ---------- textes FR / EN / AR (un test vérifie qu'aucune traduction ne manque) ---------- */
@@ -74,7 +74,13 @@
     '.naim-journal{position:relative;flex:1;min-height:120px;overflow-y:auto;overflow-x:hidden;padding:12px;display:flex;flex-direction:column;gap:10px;overflow-wrap:anywhere}',
     '.naim-msg{max-width:100%;min-width:0}',
     '.naim-vous{align-self:flex-end;max-width:88%;background:var(--naim-accent);color:var(--naim-on-accent);padding:8px 12px;border-radius:14px;border-end-end-radius:4px}',
-    '.naim-naim{align-self:stretch;display:flex;flex-direction:column;gap:8px}',
+    '.naim-naim{align-self:stretch;display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:8px;row-gap:8px}',
+    '.naim-naim>*{grid-column:2}',
+    '.naim-naim>.naim-avatar{grid-column:1;grid-row:1;align-self:start}',
+    '.naim-avatar{display:inline-flex;width:28px;height:28px;flex:none}',
+    '.naim-avatar svg{width:28px;height:28px;display:block}',
+    '.naim-tete .naim-avatar{width:34px;height:34px;background:#fff;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.55)}',
+    '.naim-tete .naim-avatar svg{width:34px;height:34px}',
     '.naim-bulle{background:var(--naim-carte);border:1px solid var(--naim-line);padding:8px 12px;border-radius:14px;border-end-start-radius:4px;margin:0}',
     '.naim-carte{background:var(--naim-carte);border:1px solid var(--naim-line);border-inline-start:4px solid var(--naim-orange);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}',
     '.naim-carte h3{margin:0;font-size:15px;line-height:1.3;color:var(--naim-ink)}',
@@ -98,6 +104,13 @@
     '@media (prefers-reduced-motion:reduce){.naim-racine *{transition:none!important;animation:none!important}}'
   ].join('\n');
 
+  // pastille de Naïm (réseau bleu et orange du logo) : icône fixe écrite ici, aucune donnée
+  var AVATAR = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1d4e89"/><g stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".85"><path d="M16 9.5 9.5 21M16 9.5 22.5 21M9.5 21h13M16 9.5V16M16 16 9.5 21M16 16l6.5 5"/></g><circle cx="16" cy="9.5" r="2.6" fill="#e8892b"/><circle cx="9.5" cy="21" r="2.3" fill="#fff"/><circle cx="22.5" cy="21" r="2.3" fill="#fff"/><circle cx="16" cy="16" r="2" fill="#e8892b"/></svg>';
+  function avatar() {
+    var a = el('span', 'naim-avatar', null, { 'aria-hidden': 'true' });
+    a.appendChild(document.importNode(new DOMParser().parseFromString(AVATAR, 'image/svg+xml').documentElement, true));
+    return a;
+  }
   var ICONE = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z"/><circle cx="9" cy="9.5" r=".9" fill="currentColor"/><circle cx="12" cy="9.5" r=".9" fill="currentColor"/><circle cx="15" cy="9.5" r=".9" fill="currentColor"/></svg>';
 
   var DEFAUT = {
@@ -187,7 +200,7 @@
     return box;
   }
   function afficher(r) {
-    var m = el('div', 'naim-msg naim-naim', null, { 'aria-label': t('reponseDe') });
+    var m = el('div', 'naim-msg naim-naim', null, { 'aria-label': t('reponseDe') }); m.appendChild(avatar());
     if (r.statut === 'reponse') {
       if (r.reponse) m.appendChild(el('p', 'naim-bulle', r.reponse)); // phase 2 : réponse rédigée à partir des passages
       (r.reponses || []).forEach(function (x) { m.appendChild(carte(x)); });
@@ -197,7 +210,7 @@
     }
     return ajouter(m, true);
   }
-  function messageSimple(texte) { var m = el('div', 'naim-msg naim-naim'); m.appendChild(el('p', 'naim-bulle', texte)); return ajouter(m); }
+  function messageSimple(texte) { var m = el('div', 'naim-msg naim-naim'); m.appendChild(avatar()); m.appendChild(el('p', 'naim-bulle', texte)); return ajouter(m); }
 
   /* ---------- appel du moteur ---------- */
   function demander(q) {
@@ -255,7 +268,7 @@
     var svg = new DOMParser().parseFromString(ICONE, 'image/svg+xml').documentElement; // icône fixe écrite ici, aucune donnée
     ic.appendChild(document.importNode(svg, true)); bouton.appendChild(ic); bouton.appendChild(el('span', 'naim-bouton-texte', ''));
     var panneau = el('section', 'naim-panneau', null, { id: 'naim-panneau', role: 'dialog', 'aria-modal': 'false' }); panneau.hidden = true;
-    var tete = el('header', 'naim-tete'); var tt = el('div', 'naim-tete-texte');
+    var tete = el('header', 'naim-tete'); tete.appendChild(avatar()); var tt = el('div', 'naim-tete-texte');
     var titre = el('p', 'naim-titre'); var sous = el('p', 'naim-sous'); tt.appendChild(titre); tt.appendChild(sous);
     var fermerB = el('button', 'naim-fermer', '×', { type: 'button' }); tete.appendChild(tt); tete.appendChild(fermerB);
     var journal = el('div', 'naim-journal', null, { id: 'naim-journal', role: 'log', 'aria-live': 'polite' });
@@ -269,7 +282,7 @@
     var cible = typeof opt.cible === 'string' ? document.querySelector(opt.cible) : opt.cible; (cible || document.body).appendChild(racine);
     Object.assign(etat, { racine: racine, bouton: bouton, panneau: panneau, titre: titre, sous: sous, fermer: fermerB, journal: journal, champ: champ, envoyer: envoyer, note: note });
 
-    var intro = el('p', 'naim-bulle'); var mIntro = el('div', 'naim-msg naim-naim'); mIntro.appendChild(intro); journal.appendChild(mIntro); etat.intro = intro;
+    var intro = el('p', 'naim-bulle'); var mIntro = el('div', 'naim-msg naim-naim'); mIntro.appendChild(avatar()); mIntro.appendChild(intro); journal.appendChild(mIntro); etat.intro = intro;
     etat.listePuces = function () {
       var s = opt.suggestions === null ? (opt.app === 'vitrine' ? [t('s1'), t('s2'), t('s3')] : []) : opt.suggestions; return s;
     };

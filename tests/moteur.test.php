@@ -83,6 +83,16 @@ $m = Moteur::creer($r, tmp('d1'));
 verif($m->base('sijil')->nombre() === 1, 'base empoisonnée : le passage interdit est ignoré au chargement');
 $rep = $m->demander('sijil', 'fr', 'console éditeur clients plateforme', [])['corps'];
 verif($rep['statut'] === 'refus', 'question interne refusée');
+foreach (['Salut !' => 'Naïm', 'merci beaucoup' => 'plaisir', 'qui es-tu ?' => 'assistant automatique', 'que peux-tu faire' => 'Sijil', 'au revoir' => 'revoir'] as $q => $attendu) {
+    $rep = $m->demander('sijil', 'fr', $q, [])['corps'];
+    verif($rep['statut'] === 'reponse' && ($rep['mode_reponse'] ?? '') === 'discussion' && !$rep['reponses'] && !isset($rep['contact']) && mb_strpos($rep['reponse'], $attendu) !== false, "échange simple « $q » : réponse écrite d'avance, sans recherche ni contact");
+}
+$rep = $m->demander('sijil', 'ar', 'السلام عليكم', [])['corps'];
+verif(($rep['mode_reponse'] ?? '') === 'discussion' && preg_match('/\p{Arabic}/u', $rep['reponse']) === 1, 'échange simple en arabe');
+$rep = $m->demander('sijil', 'fr', 'bonjour, comment ajouter un employé', [])['corps'];
+verif(($rep['mode_reponse'] ?? '') === 'extraits' && $rep['reponses'][0]['id'] === 'y', 'salutation + vraie question : recherche normale');
+$rep = $m->demander('sijil', 'fr', 'bonjour quel est le prix', [])['corps'];
+verif($rep['statut'] === 'refus', 'salutation + question de prix : refus conservé');
 $rep = $m->demander('sijil', 'fr', 'comment ajouter un employé', [])['corps'];
 verif($rep['statut'] === 'reponse' && $rep['reponses'][0]['id'] === 'y', 'recherche dans la base de l\'application');
 $rep2 = $m->demander('sijil', 'fr', 'comment ajouter un employé', [])['corps'];

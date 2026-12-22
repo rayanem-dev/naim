@@ -34,6 +34,7 @@ async function main() {
       verif(html.lang === lang && html.dir === (lang === 'ar' ? 'rtl' : 'ltr') && html.theme === theme, `${nom} : lang/dir/thème`);
       verif((await page.textContent('.naim-titre')) === T[lang].titre && (await page.textContent('.naim-note')) === T[lang].note, `${nom} : textes de la brique dans la bonne langue`);
       verif((await page.getAttribute('#naim-bouton', 'aria-expanded')) === 'true', `${nom} : aria-expanded`);
+      verif((await page.$$eval('.naim-tete .naim-avatar svg, .naim-naim .naim-avatar svg', (n) => n.length)) >= 2, `${nom} : pastille d'icône de Naïm (en-tête et message)`);
       if (app === 'vitrine') {
         await page.click('.naim-puce >> nth=0');
         await page.waitForSelector('.naim-carte');
