@@ -8,6 +8,7 @@ node --check public/accueil.js
 for f in moteur/*.php api/index.php tools/*.php tools/banc/*.php tests/*.php; do php -l "$f" >/dev/null; done
 php tests/moteur.test.php
 php tests/rejouer.php
+php tools/auditer.php --seuil=90 >/dev/null
 php tests/api.test.php
 sh tests/banc.sh
 node tests/traductions.test.js
