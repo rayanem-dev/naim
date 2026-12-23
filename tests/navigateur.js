@@ -44,7 +44,7 @@ async function main() {
         verif(c.some((x) => x.actions.some((h) => h.includes('jawladev.com'))), `${nom} : actions du mode vitrine (essai gratuit / formulaire)`);
         verif((await page.$$eval('.naim-carte a.naim-lien', (as) => as.map((a) => a.textContent))).every((x) => x === T[lang].lire), `${nom} : « Lire la suite » traduit`);
       } else {
-        await page.fill('#naim-champ', { fr: 'Comment ajouter un employé ?', en: 'How do I add an employee?', ar: 'كيف أضيف موظفا؟' }[lang]);
+        await page.fill('#naim-champ', { fr: 'Quelle est la capitale du Japon ?', en: 'What is the capital of Japan?', ar: 'ما هي عاصمة اليابان؟' }[lang]);
         await page.press('#naim-champ', 'Enter');
         await page.waitForSelector('.naim-actions a[href^="mailto:"]');
         const mail = await page.getAttribute('.naim-actions a[href^="mailto:"]', 'href');
