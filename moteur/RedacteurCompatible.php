@@ -1,12 +1,13 @@
 <?php
 /**
- * BANC D'ESSAI SEULEMENT (non branché sur la production) : même chaîne que RedacteurClaude (mêmes consignes, mêmes contrôles de la réponse,
- * mêmes plafonds) mais vers un fournisseur « compatible OpenAI » (DeepSeek, Qwen, Kimi, Z.ai…). Aucune clé dans le dépôt : variable d'environnement.
+ * Phase 2 (DÉSACTIVÉE par NAIM_REDACTION=off) avec un fournisseur « compatible OpenAI » (Z.ai, DeepSeek, Qwen, Kimi…) : même chaîne que
+ * RedacteurClaude (mêmes consignes, mêmes contrôles de la réponse, mêmes plafonds, même repli sur les extraits), seul le format de l'appel change.
+ * Aucune clé dans le dépôt : variable d'environnement ou _naim/local.php.
  */
 class RedacteurCompatible extends RedacteurClaude
 {
     private $cleC; private $cfgC;
-    public function __construct(string $cle, array $cfg, Plafond $plafond) { parent::__construct($cle, $cfg, $plafond); $this->cleC = $cle; $this->cfgC = $cfg; }
+    public function __construct(string $cle, array $cfg, Plafond $plafond) { parent::__construct($cle, $cfg, $plafond); $this->cleC = $cle; $this->cfgC = $cfg; $this->nomMode = preg_replace('/[^a-z0-9_-]/', '', strtolower((string)($cfg['nom'] ?? 'compatible'))) ?: 'compatible'; }
 
     public function corps(string $question, string $lang, array $passages): array
     {

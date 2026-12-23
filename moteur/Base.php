@@ -15,8 +15,11 @@ class Base
         $b = new self($app);
         $dir = $racine . '/' . $app;
         $j = json_decode((string)@file_get_contents($dir . '/passages.json'), true);
-        if (is_array($j)) {
-            foreach ($j as $p) {
+        // base « maison » : passages rédigés ou validés par le propriétaire (jamais écrasés par la relecture quotidienne, filtrés comme les autres)
+        $maison = json_decode((string)@file_get_contents($dir . '/maison.json'), true);
+        $liste = array_merge(is_array($j) ? $j : [], is_array($maison) ? $maison : []);
+        if ($liste) {
+            foreach ($liste as $p) {
                 if (!is_array($p) || !isset($p['id'], $p['langue'], $p['titre'], $p['texte'], $p['url_source'])) { continue; }
                 if ($interdits->verifierPassage($p) !== null) { continue; } // seconde barrière, même si l'ingestion a été contournée
                 $b->passages[$p['langue']][] = $p;

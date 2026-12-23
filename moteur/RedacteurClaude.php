@@ -11,6 +11,8 @@ class RedacteurClaude implements Redacteur
     const MARQUE = '__AUCUNE_REPONSE__';
     private $cle; private $cfg; private $plafond;
     public $derniereErreur = null;
+    /** Nom du mode renvoyé dans « mode_reponse » (le fournisseur). */
+    protected $nomMode = 'claude';
 
     public function __construct(string $cle, array $cfg, Plafond $plafond) { $this->cle = $cle; $this->cfg = $cfg; $this->plafond = $plafond; }
 
@@ -125,6 +127,6 @@ class RedacteurClaude implements Redacteur
         if ($texte === '' || strpos($texte, self::MARQUE) !== false) { $this->derniereErreur = 'aucune réponse'; return $repli; }
         if (mb_strlen($texte, 'UTF-8') > 900 || preg_match('~https?://|www\.|@|\d{6,}~u', $texte) || (new Interdits(['phrases' => []]))->verifierTexte($texte) !== null) { $this->derniereErreur = 'réponse refusée par le contrôle'; return $repli; }
         if (self::ancrage($texte, $passages, $lang) < 0.6) { $this->derniereErreur = 'réponse non ancrée'; return $repli; }
-        return ['reponse' => $texte, 'cout_usd' => $cout, 'mode' => 'claude'];
+        return ['reponse' => $texte, 'cout_usd' => $cout, 'mode' => $this->nomMode];
     }
 }

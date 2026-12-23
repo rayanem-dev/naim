@@ -20,7 +20,28 @@
     "delai_s": 12,
     "plafond_jour_usd": 0.5,
     "plafond_mois_usd": 5.0,
-    "tarif_entree_usd_par_mtok": 0.10,
-    "tarif_sortie_usd_par_mtok": 0.50
+    "tarif_entree_usd_par_mtok": 0.1,
+    "tarif_sortie_usd_par_mtok": 0.5
+  },
+  "fournisseur": "claude",
+  "fournisseurs": {
+    "zai": {
+      "nom": "zai",
+      "url": "https://api.z.ai/api/paas/v4/chat/completions",
+      "modele": "A_VERIFIER",
+      "cle_env": "ZAI_API_KEY",
+      "max_tokens": 450,
+      "delai_s": 15,
+      "temperature": 0.2,
+      "extra": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "plafond_jour_usd": 0.5,
+      "plafond_mois_usd": 5.0,
+      "tarif_entree_usd_par_mtok": "A_VERIFIER",
+      "tarif_sortie_usd_par_mtok": "A_VERIFIER"
+    }
   }
 }

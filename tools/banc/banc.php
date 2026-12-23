@@ -9,7 +9,6 @@
  */
 $racine = dirname(__DIR__, 2);
 require $racine . '/moteur/charger.php';
-require __DIR__ . '/RedacteurCompatible.php';
 
 $opt = []; foreach (array_slice($argv, 1) as $a) { if (preg_match('/^--([a-z-]+)=(.*)$/', $a, $m)) { $opt[$m[1]] = $m[2]; } }
 $fich = $opt['fournisseurs'] ?? $racine . '/tests/banc-essai/fournisseurs.json';

@@ -50,10 +50,15 @@ jobs:
           ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NAIM_REDACTION: ${{ vars.NAIM_REDACTION }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          NAIM_FOURNISSEUR: ${{ vars.NAIM_FOURNISSEUR }}
+          NAIM_MODELE: ${{ vars.NAIM_MODELE }}
+          NAIM_TARIF_ENTREE_USD: ${{ vars.NAIM_TARIF_ENTREE_USD }}
+          NAIM_TARIF_SORTIE_USD: ${{ vars.NAIM_TARIF_SORTIE_USD }}
         run: |
           sh tools/assembler.sh _site
           # réglages locaux du serveur (jamais dans le dépôt) : seulement ce qui est renseigné
-          php -r '$o=[]; foreach (["ADMIN_PASSWORD","ANTHROPIC_API_KEY","NAIM_REDACTION"] as $k) { $v=getenv($k); if ($v!==false && $v!=="") $o[$k]=$v; } file_put_contents("_site/_naim/local.php", "<?php\nreturn ".var_export($o,true).";\n");'
+          php -r '$o=[]; foreach (["ADMIN_PASSWORD","ANTHROPIC_API_KEY","NAIM_REDACTION","ZAI_API_KEY","NAIM_FOURNISSEUR","NAIM_MODELE","NAIM_TARIF_ENTREE_USD","NAIM_TARIF_SORTIE_USD"] as $k) { $v=getenv($k); if ($v!==false && $v!=="") $o[$k]=$v; } file_put_contents("_site/_naim/local.php", "<?php\nreturn ".var_export($o,true).";\n");'
       - name: Envoyer sur l'hébergement
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:

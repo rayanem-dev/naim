@@ -15,7 +15,14 @@ class Moteur
         $get = function ($k) use ($env, $m) { return $env[$k] ?? (getenv($k) !== false ? getenv($k) : ($m->local[$k] ?? null)); };
         if (($r = $get('NAIM_REDACTION')) !== null && $r !== '') { $cfg['redaction'] = strtolower((string)$r); }
         if (($u = $get('NAIM_ANTHROPIC_URL')) !== null && $u !== '') { $cfg['claude']['url'] = $u; }
-        foreach (['plafond_jour_usd', 'plafond_mois_usd'] as $k) { if (($v = $get('NAIM_' . strtoupper($k))) !== null && $v !== '') { $cfg['claude'][$k] = (float)$v; } }
+        if (($v = $get('NAIM_FOURNISSEUR')) !== null && $v !== '') { $cfg['fournisseur'] = strtolower((string)$v); }
+        $fo = (string)($cfg['fournisseur'] ?? 'claude');
+        if ($fo !== 'claude' && isset($cfg['fournisseurs'][$fo])) { // réglages du fournisseur choisi (relevés sur sa page officielle), sans toucher au dépôt
+            foreach (['url' => 'NAIM_URL', 'modele' => 'NAIM_MODELE', 'tarif_entree_usd_par_mtok' => 'NAIM_TARIF_ENTREE_USD', 'tarif_sortie_usd_par_mtok' => 'NAIM_TARIF_SORTIE_USD'] as $k => $e) {
+                if (($v = $get($e)) !== null && $v !== '') { $cfg['fournisseurs'][$fo][$k] = in_array($k, ['url', 'modele'], true) ? (string)$v : (float)$v; }
+            }
+        }
+        foreach (['plafond_jour_usd', 'plafond_mois_usd'] as $k) { if (($v = $get('NAIM_' . strtoupper($k))) !== null && $v !== '') { $cfg['claude'][$k] = (float)$v; if ($fo !== 'claude' && isset($cfg['fournisseurs'][$fo])) { $cfg['fournisseurs'][$fo][$k] = (float)$v; } } }
         foreach (['limite_minute', 'limite_jour'] as $k) { if (($v = $get('NAIM_' . strtoupper($k))) !== null && $v !== '') { $cfg[$k] = (int)$v; } } // essais
         $m->cfg = $cfg;
         $m->apps = json_decode((string)file_get_contents($m->racine . '/config/apps.json'), true) ?: [];
@@ -26,9 +33,22 @@ class Moteur
         $m->cache = new Cache($m->st, (int)$cfg['cache_ttl'], (int)$cfg['cache_max_fichiers']);
         $m->journal = new Journal($m->st, (int)$cfg['journal_jours']);
         $m->limite = new Limite($m->st, (int)$cfg['limite_minute'], (int)$cfg['limite_jour']);
-        $m->plafond = new Plafond($m->st, (float)$cfg['claude']['plafond_jour_usd'], (float)$cfg['claude']['plafond_mois_usd']);
+        $pl = ($fo !== 'claude' && isset($cfg['fournisseurs'][$fo])) ? $cfg['fournisseurs'][$fo] : $cfg['claude'];
+        $m->plafond = new Plafond($m->st, (float)$pl['plafond_jour_usd'], (float)$pl['plafond_mois_usd']);
         $cle = (string)($get('ANTHROPIC_API_KEY') ?? '');
-        $m->redacteur = ($cfg['redaction'] === 'on' && $cle !== '') ? new RedacteurClaude($cle, $cfg['claude'], $m->plafond) : new RedacteurExtraits();
+        $m->redacteur = new RedacteurExtraits();
+        if ($cfg['redaction'] === 'on') {
+            $four = (string)$cfg['fournisseur'];
+            if ($four === 'claude') {
+                if ($cle !== '') { $m->redacteur = new RedacteurClaude($cle, $cfg['claude'], $m->plafond); }
+            } elseif (isset($cfg['fournisseurs'][$four])) {
+                $f = $cfg['fournisseurs'][$four];
+                $cleF = (string)($get($f['cle_env']) ?? '');
+                $complet = $cleF !== '';
+                foreach (['url', 'modele', 'tarif_entree_usd_par_mtok', 'tarif_sortie_usd_par_mtok'] as $k) { if (!isset($f[$k]) || $f[$k] === '' || $f[$k] === 'A_VERIFIER') { $complet = false; } }
+                if ($complet) { $m->redacteur = new RedacteurCompatible($cleF, $f, $m->plafond); } // sinon : extraits (jamais d'appel avec une configuration incomplète)
+            }
+        }
         return $m;
     }
 
