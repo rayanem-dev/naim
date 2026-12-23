@@ -1,0 +1,13 @@
+{
+    "appli": "sijil",
+    "version": "3.84.0",
+    "ingere_le": "2026-12-23",
+    "nb": 183,
+    "par_langue": {
+        "ar": 61,
+        "en": 61,
+        "fr": 61
+    },
+    "hash": "90c20b1e3f1ff572234b06243f7383834dae1336",
+    "rejets": []
+}

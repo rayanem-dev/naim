@@ -1,0 +1,13 @@
+{
+    "appli": "horeca",
+    "version": "2026.12.23.1",
+    "ingere_le": "2026-12-23",
+    "nb": 285,
+    "par_langue": {
+        "ar": 95,
+        "en": 95,
+        "fr": 95
+    },
+    "hash": "052abb9b30945fcd542c01ded0c375886e6c9d6e",
+    "rejets": []
+}

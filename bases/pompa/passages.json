@@ -1,0 +1,1028 @@
+[
+    {
+        "id": "comptoir",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "البيع في المحل (زيت، مرشح…)",
+        "texte": "البيع في المحل (زيت، مرشح…): مبيعات المنتجات خلال مناوبتك تُضاف إلى الإيراد الذي يجب تسليمه.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir-astuce",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "البيع في المحل (زيت، مرشح…): للعلم",
+        "texte": "افتح مناوبتك قبل البيع : بدون مناوبة مفتوحة لا يُحتسب البيع في إيرادك.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "البيع في المحل (زيت، مرشح…): الخطوات",
+        "texte": "1. افتح تبويب « المخزون » وابحث عن المنتج (بحث بالاسم). 2. اضغط على « بيع » وأدخل الكمية. 3. أكّد : ينقص المخزون ويُربط البيع بمناوبتك المفتوحة.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "مراقبة الخزانات (القياس)",
+        "texte": "مراقبة الخزانات (القياس): المخزون النظري للخزان = آخر قياس + الوقود المستلم − اللترات المباعة منذ ذلك. القياس يقارن هذا الرقم بالقياس الفعلي.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves-astuce",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "مراقبة الخزانات (القياس): للعلم",
+        "texte": "أجرِ القياس بين مناوبتين، حين لا يعمل أي مسدس تابع للخزان.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "مراقبة الخزانات (القياس): الخطوات",
+        "texte": "1. قِس الخزان بالمسطرة. 2. افتح « الخزانات » واضغط على « إجراء قياس » وأدخل الحجم المقاس. 3. يعرض بومبا الفارق : وإذا تجاوز المسموح يظهر تنبيه أحمر في الصفحة الرئيسية. 4. يصبح القياس المرجع الجديد للخزان.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "demarrer",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "ضبط المحطة عند البداية",
+        "texte": "ضبط المحطة عند البداية: في المرة الأولى تختار نموذج محطة ؛ وينشئ بومبا أنواع الوقود والخزانات والمضخات والمسدسات.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=demarrer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "demarrer-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "ضبط المحطة عند البداية: الخطوات",
+        "texte": "1. في الصفحة الرئيسية اختر « محطة صغيرة » أو « عادية » أو « كبيرة » (مع منتجات تجريبية أو بدونها). 2. افتح « الإعدادات » : تحقق من اسم المحطة والعملة وأسعار الوقود. 3. لكل خزان أدخل السعة والحجم الابتدائي ؛ وأجرِ أول قياس. 4. في « المضخات والمسدسات » أدخل قراءة العداد الحالية لكل مسدس. 5. أنشئ حسابات عمال المضخات في « الفريق ».",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=demarrer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "ecart",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "فهم فارق الصندوق",
+        "texte": "فهم فارق الصندوق: الفارق = المبلغ المسلَّم − الإيراد المتوقع.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=ecart",
+        "version": "1.5.9"
+    },
+    {
+        "id": "ecart-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "فهم فارق الصندوق: الخطوات",
+        "texte": "1. الإيراد المتوقع = اللترات المباعة × سعر كل وقود + مبيعات المحل في مناوبتك. 2. الفارق السالب (أحمر) يعني نقصًا في المال ؛ والموجب يعني زيادة. 3. يُسمح بفارق صغير : الحد يضبطه المسيّر.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=ecart",
+        "version": "1.5.9"
+    },
+    {
+        "id": "equipe",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "إنشاء الفريق والصلاحيات",
+        "texte": "إنشاء الفريق والصلاحيات: لكل شخص حسابه ولا يرى إلا ما يخصّه.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=equipe",
+        "version": "1.5.9"
+    },
+    {
+        "id": "equipe-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "إنشاء الفريق والصلاحيات: الخطوات",
+        "texte": "1. افتح « الفريق » ثم « مستخدم ». 2. اختر الصفة : عامل مضخة (مناوبته والبيع في المحل) أو مسؤول (المناوبات والخزانات والمخزون والأرقام) أو مسيّر (كل شيء). 3. دوّن كلمة المرور المؤقتة المعروضة وسلّمها للشخص. 4. لسحب الصلاحية ألغِ تحديد « الحساب نشط » (يُحتفظ بالسجل).",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=equipe",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-1",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "نسيت إغلاق مناوبتي أمس.",
+        "texte": "نسيت إغلاق مناوبتي أمس. يمكن للمسؤول أو المسيّر إغلاق المناوبة نيابةً عنك : افتحها في « المناوبات » واضغط على « إغلاق نيابةً عنه ».",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-2",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "أخطأت في قراءة العداد عند الإغلاق.",
+        "texte": "أخطأت في قراءة العداد عند الإغلاق. اطلب من المسؤول أو المسيّر : « تصحيح » يعيد حساب اللترات والإيراد المتوقع والفارق ومخزون الخزان.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-3",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "المسدس مأخوذ من مناوبة أخرى.",
+        "texte": "المسدس مأخوذ من مناوبة أخرى. لا يمكن أن يكون المسدس في مناوبتين معًا. اطلب إغلاق المناوبة الأخرى أو اختر مسدسًا آخر.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-4",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "لماذا يوجد فارق بين المخزون النظري والمسطرة ؟",
+        "texte": "لماذا يوجد فارق بين المخزون النظري والمسطرة ؟ تبخّر أو خطأ في القياس أو لترات بيعت دون مناوبة مفتوحة أو تسرّب أو سرقة. أعد القياس : إذا بقي الفارق فتحقق من القراءات والتوريدات.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-5",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "كيف أغيّر سعر الوقود ؟",
+        "texte": "كيف أغيّر سعر الوقود ؟ الإعدادات › الوقود والأسعار. السعر الجديد يطبَّق على المناوبات المفتوحة بعد التعديل.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-7",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "كيف أثبّت بومبا على هاتفي ؟",
+        "texte": "كيف أثبّت بومبا على هاتفي ؟ اضغط على زر « تثبيت » أعلى الشاشة (في آيفون : مشاركة › إضافة إلى الشاشة الرئيسية).",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-8",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "هل يعمل بومبا بدون إنترنت ؟",
+        "texte": "هل يعمل بومبا بدون إنترنت ؟ لا : يلزم اتصال للحفظ. إذا انقطعت الشبكة فانتظر عودتها قبل التأكيد ؛ ما أدخلته على الشاشة لا يضيع ما دامت الصفحة مفتوحة.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "تسجيل توريد وقود",
+        "texte": "تسجيل توريد وقود: كل توريد يقارن الحجم المفوتر بالحجم المستلم فعليًا.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons-astuce",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "تسجيل توريد وقود: للعلم",
+        "texte": "الفارق بين المفوتر والمستلم يظهر بالأحمر : احتفظ بوصل التسليم للمطالبة.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "تسجيل توريد وقود: الخطوات",
+        "texte": "1. افتح « التوريدات » واضغط على « توريد ». 2. اختر الخزان وأدخل رقم وصل التسليم والمورّد. 3. أدخل الحجم المفوتر ثم الحجم المستلم المقاس بالمسطرة بعد التفريغ. 4. أدخل سعر الشراء للتر والمبلغ المدفوع : والباقي دين للمورّد تسدده لاحقًا.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "إغلاق مناوبتي",
+        "texte": "إغلاق مناوبتي: في نهاية الخدمة تقرأ العدّادات النهائية وتصرّح بالمبلغ المسلَّم. يحسب بومبا الإيراد المتوقع والفارق.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer-astuce",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "إغلاق مناوبتي: للعلم",
+        "texte": "خطأ في الإدخال بعد الإغلاق ؟ اطلب من المسؤول أو المسيّر تصحيح المناوبة.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "إغلاق مناوبتي: الخطوات",
+        "texte": "1. اضغط على « إغلاق مناوبتي ». 2. أدخل قراءة نهاية كل مسدس : تُحسب اللترات والمبلغ تلقائيًا. 3. أدخل المبلغ المسلَّم : نقدًا وبطاقة وقسائم. 4. تحقق من سطر « الفارق » : الأخضر يعني أن الصندوق مطابق، والأحمر يعني نقص في المال. 5. اضغط على « إغلاق المناوبة » ثم اطبع الوصل عند الحاجة.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "فتح مناوبتي",
+        "texte": "فتح مناوبتي: قبل خدمة أول زبون، تفتح مناوبتك : فهي التي تربط اللترات والمال باسمك.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir-astuce",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "فتح مناوبتي: للعلم",
+        "texte": "المسدس المأخوذ من عامل آخر يظهر باهتًا : لا يمكن استعماله في مناوبتين في الوقت نفسه.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "فتح مناوبتي: الخطوات",
+        "texte": "1. في الشاشة الرئيسية، اضغط على « فتح مناوبتي ». 2. لكل مسدس ستستعمله، اقرأ القراءة المعروضة على العداد وتأكد من أنها تطابق الرقم المقترح. 3. إذا كان الرقم مختلفًا فصحّحه : سيتم إعلام المسيّر بالفارق. 4. ألغِ تحديد المسدسات التي لن تستعملها، ثم اضغط على « فتح المناوبة ».",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "قراءة التقارير",
+        "texte": "قراءة التقارير: تلخّص التقارير فترة : اللترات والإيرادات والفوارق والتوريدات وخسائر الخزانات والهامش والنتيجة.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports-astuce",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "قراءة التقارير: للعلم",
+        "texte": "يستعمل هامش الوقود متوسط سعر الشراء في توريداتك : سجّل سعر الشراء عند كل توريد.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "قراءة التقارير: الخطوات",
+        "texte": "1. اختر الفترة (7 أيام، هذا الشهر، السنة…). 2. اطّلع على المجاميع حسب عامل المضخة وحسب الوقود وحسب اليوم. 3. صدّر إلى CSV لبرنامج Excel أو اطبع الصفحة.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "reglages",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "الأسعار والتسامح والتنبيهات",
+        "texte": "الأسعار والتسامح والتنبيهات: تتيح لك الإعدادات تكييف بومبا مع محطتك.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=reglages",
+        "version": "1.5.9"
+    },
+    {
+        "id": "reglages-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "الأسعار والتسامح والتنبيهات: الخطوات",
+        "texte": "1. غيّر سعر وقود : السعر الجديد يطبَّق على المناوبات القادمة والسابقة تحتفظ بسعرها. 2. حدّد فارق الصندوق المسموح لكل مناوبة وفارق الخزان المسموح (باللتر) : وما بعده تظهر تنبيهات. 3. أضف خزانًا أو مضخة أو مسدسًا عندما تتطور المحطة. 4. العنصر المستعمل سابقًا يُؤرشف ولا يُمسح : يبقى السجل دقيقًا.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=reglages",
+        "version": "1.5.9"
+    },
+    {
+        "id": "stock",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "تسيير المخزون (زيوت، مرشحات، مستهلكات)",
+        "texte": "تسيير المخزون (زيوت، مرشحات، مستهلكات): يضم الكتالوج المنتجات المباعة في المحل أو المستعملة من المحطة.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=stock",
+        "version": "1.5.9"
+    },
+    {
+        "id": "stock-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "تسيير المخزون (زيوت، مرشحات، مستهلكات): الخطوات",
+        "texte": "1. اضغط على « منتج » لإنشاء منتج : الاسم والفئة وسعر الشراء والبيع وحد التنبيه والمخزون الابتدائي. 2. اضغط على « حركة » : دخول (شراء) أو بيع أو استعمال داخلي أو خسارة أو جرد أو تعديل. 3. يُعاد حساب متوسط سعر الشراء عند كل دخول. 4. المنتجات تحت الحد يُشار إليها في الصفحة الرئيسية.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=stock",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "متابعة المناوبات والفوارق",
+        "texte": "متابعة المناوبات والفوارق: تعرض قائمة المناوبات من يعمل واللترات المباعة وفارق صندوق كل واحد.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes-astuce",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "متابعة المناوبات والفوارق: للعلم",
+        "texte": "تنبيه أصفر « قراءات بداية مختلفة » يشير إلى لترات بيعت بين مناوبتين دون تسجيل : يجب التحقق.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes-etapes",
+        "appli": "pompa",
+        "langue": "ar",
+        "titre": "متابعة المناوبات والفوارق: الخطوات",
+        "texte": "1. افتح « المناوبات » : اختر الفترة وعند الحاجة عامل مضخة. 2. اضغط على مناوبة لرؤية التفاصيل : القراءات واللترات والمبالغ والنقد والبطاقة والقسائم. 3. يمكن إغلاق مناوبة ما تزال مفتوحة نيابةً عن العامل، أو إلغاؤها إذا فُتحت بالخطأ. 4. لتصحيح خطأ إدخال في مناوبة مغلقة اضغط على « تصحيح » : يتم تسجيل التصحيح.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Sell at the counter (oil, filter…)",
+        "texte": "Sell at the counter (oil, filter…): Product sales made during your shift are added to the takings you must hand in.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir-astuce",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Sell at the counter (oil, filter…): good to know",
+        "texte": "Open your shift before selling: without an open shift the sale is not counted in your takings.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Sell at the counter (oil, filter…): the steps",
+        "texte": "1. Open the “Stock” tab and find the product (search by name). 2. Tap “Sell” and enter the quantity. 3. Confirm: the stock goes down and the sale is tied to your open shift.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Check the tanks (gauging)",
+        "texte": "Check the tanks (gauging): A tank’s theoretical stock = last gauging + fuel received − litres sold since. Gauging compares this figure with the real measurement.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves-astuce",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Check the tanks (gauging): good to know",
+        "texte": "Take the gauging between two shifts, when no nozzle of the tank is in use.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Check the tanks (gauging): the steps",
+        "texte": "1. Measure the tank with the dipstick. 2. Open “Tanks”, tap “Take a gauging” and enter the measured volume. 3. Pompa shows the gap: beyond the tolerance, a red alert appears on the home screen. 4. The gauging becomes the tank’s new reference.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "demarrer",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Set up the station at the start",
+        "texte": "Set up the station at the start: The first time, you choose a station template; Pompa creates the fuels, tanks, pumps and nozzles.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=demarrer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "demarrer-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Set up the station at the start: the steps",
+        "texte": "1. On the home screen, choose “Small”, “Standard” or “Large station” (with or without sample products). 2. Open “Settings”: check the station name, the currency and the fuel prices. 3. For each tank, enter the capacity and the starting volume; take a first gauging. 4. In “Pumps and nozzles”, enter the current meter index of each nozzle. 5. Create your attendants’ accounts in “Team”.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=demarrer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "ecart",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Understanding the cash gap",
+        "texte": "Understanding the cash gap: Gap = money handed in − expected takings.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=ecart",
+        "version": "1.5.9"
+    },
+    {
+        "id": "ecart-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Understanding the cash gap: the steps",
+        "texte": "1. Expected takings = litres sold × price of each fuel + counter sales of your shift. 2. A negative gap (red) means money is missing; a positive one means there is too much. 3. A small difference is tolerated: the threshold is set by the manager.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=ecart",
+        "version": "1.5.9"
+    },
+    {
+        "id": "equipe",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Create the team and access",
+        "texte": "Create the team and access: Everyone has their own account and sees only what concerns them.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=equipe",
+        "version": "1.5.9"
+    },
+    {
+        "id": "equipe-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Create the team and access: the steps",
+        "texte": "1. Open “Team” then “User”. 2. Choose the profile: Attendant (their shift and counter sales), Supervisor (shifts, tanks, stock, figures) or Manager (everything). 3. Note the temporary password shown and give it to the person. 4. To remove access, untick “Active account” (the history is kept).",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=equipe",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-1",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "I forgot to close my shift yesterday.",
+        "texte": "I forgot to close my shift yesterday. The supervisor or the manager can close a shift for you: open the shift in “Shifts” and tap “Close on their behalf”.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-2",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "I got an index wrong when closing.",
+        "texte": "I got an index wrong when closing. Ask the supervisor or the manager: “Correct” recalculates the litres, the expected takings, the gap and the tank stock.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-3",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "The nozzle is already taken by another shift.",
+        "texte": "The nozzle is already taken by another shift. A nozzle cannot be in two shifts at once. Have the other shift closed, or choose another nozzle.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-4",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Why is there a gap between the theoretical stock and the dipstick?",
+        "texte": "Why is there a gap between the theoretical stock and the dipstick? Evaporation, measurement error, litres served without an open shift, leak or theft. Measure again: if the gap remains, check the indexes and the deliveries.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-5",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "How do I change the fuel price?",
+        "texte": "How do I change the fuel price? Settings › Fuels and prices. The new price applies to shifts opened after the change.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-7",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "How do I install Pompa on my phone?",
+        "texte": "How do I install Pompa on my phone? Tap the “Install” button at the top of the screen (on iPhone: Share › Add to Home Screen).",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-8",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Does Pompa work without internet?",
+        "texte": "Does Pompa work without internet? No: a connection is needed to save. If the network drops, wait for it to return before confirming; what you typed on screen is not lost while the page stays open.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Record a fuel delivery",
+        "texte": "Record a fuel delivery: Each delivery compares the invoiced volume with the volume actually received.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons-astuce",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Record a fuel delivery: good to know",
+        "texte": "A gap between invoiced and received is shown in red: keep the delivery note to make a claim.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Record a fuel delivery: the steps",
+        "texte": "1. Open “Deliveries” and tap “Delivery”. 2. Choose the tank, enter the delivery note number and the supplier. 3. Enter the invoiced volume, then the received volume measured with the dipstick after unloading. 4. Enter the purchase price per litre and the amount paid: the rest is a supplier debt that you settle later.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Close my shift",
+        "texte": "Close my shift: At the end of your service, you read the end indexes and declare the money handed in. Pompa calculates the expected takings and the gap.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer-astuce",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Close my shift: good to know",
+        "texte": "A typing mistake after closing? Ask the supervisor or the manager to correct the shift.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Close my shift: the steps",
+        "texte": "1. Tap “Close my shift”. 2. Enter the end index of each nozzle: the litres and the amount are calculated automatically. 3. Enter the money handed in: cash, card and coupons. 4. Check the “Gap” line: green means the cash is balanced, red means money is missing. 5. Tap “Close the shift”, then print the slip if needed.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Open my shift",
+        "texte": "Open my shift: Before serving the first customer, you open your shift: it ties the litres and the money to your name.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir-astuce",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Open my shift: good to know",
+        "texte": "A nozzle already taken by another attendant appears greyed out: it cannot be used in two shifts at the same time.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Open my shift: the steps",
+        "texte": "1. On the home screen, tap “Open my shift”. 2. For each nozzle you will use, read the index shown on the meter and check that it matches the proposed figure. 3. If the figure is different, correct it: the manager will be told about the difference. 4. Untick the nozzles you do not use, then tap “Open the shift”.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Read the reports",
+        "texte": "Read the reports: Reports summarise a period: litres, takings, gaps, deliveries, tank losses, margin and result.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports-astuce",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Read the reports: good to know",
+        "texte": "The fuel margin uses the average purchase price of your deliveries: record the purchase price at each delivery.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Read the reports: the steps",
+        "texte": "1. Choose the period (7 days, this month, the year…). 2. Look at the totals by attendant, by fuel and by day. 3. Export to CSV for Excel, or print the page.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "reglages",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Prices, tolerances and alerts",
+        "texte": "Prices, tolerances and alerts: Settings lets you adapt Pompa to your station.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=reglages",
+        "version": "1.5.9"
+    },
+    {
+        "id": "reglages-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Prices, tolerances and alerts: the steps",
+        "texte": "1. Change a fuel price: the new price applies to the next shifts, the old ones keep their price. 2. Set the cash gap tolerated per shift and the tolerated tank gap (in litres): beyond them, alerts appear. 3. Add a tank, a pump or a nozzle when the station grows. 4. An item that has already been used is archived, never erased: the history stays accurate.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=reglages",
+        "version": "1.5.9"
+    },
+    {
+        "id": "stock",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Manage the stock (oils, filters, consumables)",
+        "texte": "Manage the stock (oils, filters, consumables): The catalogue lists the products sold at the counter or used by the station.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=stock",
+        "version": "1.5.9"
+    },
+    {
+        "id": "stock-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Manage the stock (oils, filters, consumables): the steps",
+        "texte": "1. Tap “Product” to create one: name, category, purchase and sale price, alert threshold, initial stock. 2. Tap “Movement”: stock in (purchase), sale, internal use, loss, inventory or adjustment. 3. The average purchase price is recalculated at every stock-in. 4. Products under the threshold are flagged on the home screen.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=stock",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Follow shifts and gaps",
+        "texte": "Follow shifts and gaps: The shift list shows who is working, the litres sold and each person’s cash gap.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes-astuce",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Follow shifts and gaps: good to know",
+        "texte": "A yellow “different start indexes” warning flags litres sold between two shifts without being recorded: to be checked.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes-etapes",
+        "appli": "pompa",
+        "langue": "en",
+        "titre": "Follow shifts and gaps: the steps",
+        "texte": "1. Open “Shifts”: choose the period and, if needed, an attendant. 2. Tap a shift to see the detail: indexes, litres, amounts, cash, card, coupons. 3. A shift that is still open can be closed on the attendant’s behalf, or cancelled if it was opened by mistake. 4. To fix a typing mistake in a closed shift, tap “Correct”: the correction is recorded.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Vendre au comptoir (huile, filtre…)",
+        "texte": "Vendre au comptoir (huile, filtre…) : Les ventes de produits faites pendant votre poste sont ajoutées à la recette que vous devez remettre.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir-astuce",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Vendre au comptoir (huile, filtre…) : à savoir",
+        "texte": "Ouvrez votre poste avant de vendre : sans poste ouvert, la vente n’est pas comptée dans votre recette.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "comptoir-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Vendre au comptoir (huile, filtre…) : les étapes",
+        "texte": "1. Ouvrez l’onglet « Stock » et trouvez le produit (recherche par nom). 2. Touchez « Vendre », indiquez la quantité. 3. Validez : le stock diminue et la vente est rattachée à votre poste ouvert.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=comptoir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Contrôler les cuves (jaugeage)",
+        "texte": "Contrôler les cuves (jaugeage) : Le stock théorique d’une cuve = dernier jaugeage + carburant reçu − litres vendus depuis. Le jaugeage compare ce chiffre à la mesure réelle.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves-astuce",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Contrôler les cuves (jaugeage) : à savoir",
+        "texte": "Faites le jaugeage entre deux postes, quand aucun pistolet de la cuve n’est en service.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "cuves-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Contrôler les cuves (jaugeage) : les étapes",
+        "texte": "1. Mesurez la cuve avec la jauge. 2. Ouvrez « Cuves », touchez « Faire un jaugeage » et saisissez le volume mesuré. 3. Pompa affiche l’écart : au-delà de la tolérance, une alerte rouge apparaît sur l’accueil. 4. Le jaugeage devient la nouvelle référence de la cuve.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=cuves",
+        "version": "1.5.9"
+    },
+    {
+        "id": "demarrer",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Configurer la station au démarrage",
+        "texte": "Configurer la station au démarrage : La première fois, vous choisissez un modèle de station ; Pompa crée les carburants, les cuves, les pompes et les pistolets.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=demarrer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "demarrer-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Configurer la station au démarrage : les étapes",
+        "texte": "1. Sur l’accueil, choisissez « Petite », « Standard » ou « Grande station » (avec ou sans produits d’exemple). 2. Ouvrez « Réglages » : vérifiez le nom de la station, la devise et les prix des carburants. 3. Pour chaque cuve, indiquez la capacité et le volume de départ ; faites un premier jaugeage. 4. Dans « Pompes et pistolets », saisissez l’index actuel du compteur de chaque pistolet. 5. Créez les comptes de vos pompistes dans « Équipe ».",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=demarrer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "ecart",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Comprendre l’écart de caisse",
+        "texte": "Comprendre l’écart de caisse : Écart = argent remis − recette attendue.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=ecart",
+        "version": "1.5.9"
+    },
+    {
+        "id": "ecart-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Comprendre l’écart de caisse : les étapes",
+        "texte": "1. Recette attendue = litres vendus × prix de chaque carburant + ventes au comptoir de votre poste. 2. Un écart négatif (rouge) signifie qu’il manque de l’argent ; positif, qu’il y en a trop. 3. Une petite différence est tolérée : le seuil est réglé par le gérant.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=ecart",
+        "version": "1.5.9"
+    },
+    {
+        "id": "equipe",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Créer l’équipe et les accès",
+        "texte": "Créer l’équipe et les accès : Chaque personne a son compte et ne voit que ce qui la concerne.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=equipe",
+        "version": "1.5.9"
+    },
+    {
+        "id": "equipe-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Créer l’équipe et les accès : les étapes",
+        "texte": "1. Ouvrez « Équipe » puis « Utilisateur ». 2. Choisissez le profil : Pompiste (son poste et la vente au comptoir), Responsable (postes, cuves, stock, chiffres) ou Gérant (tout). 3. Notez le mot de passe provisoire affiché et transmettez-le à la personne. 4. Pour retirer l’accès, décochez « Compte actif » (l’historique est conservé).",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=equipe",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-1",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "J’ai oublié de clôturer mon poste hier.",
+        "texte": "J’ai oublié de clôturer mon poste hier. Le responsable ou le gérant peut clôturer un poste à votre place : ouvrez le poste dans « Postes » et touchez « Clôturer à sa place ».",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-2",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Je me suis trompé d’index à la clôture.",
+        "texte": "Je me suis trompé d’index à la clôture. Demandez au responsable ou au gérant : « Corriger » recalcule les litres, la recette attendue, l’écart et le stock de la cuve.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-3",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Le pistolet est déjà pris par un autre poste.",
+        "texte": "Le pistolet est déjà pris par un autre poste. Un pistolet ne peut être dans deux postes à la fois. Faites clôturer l’autre poste, ou choisissez un autre pistolet.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-4",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Pourquoi y a-t-il un écart entre le stock théorique et la jauge ?",
+        "texte": "Pourquoi y a-t-il un écart entre le stock théorique et la jauge ? Évaporation, erreur de mesure, litres servis sans poste ouvert, fuite ou vol. Refaites une mesure : si l’écart persiste, vérifiez les index et les livraisons.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-5",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Comment changer le prix du carburant ?",
+        "texte": "Comment changer le prix du carburant ? Réglages › Carburants et prix. Le nouveau prix s’applique aux postes ouverts après la modification.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-7",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Comment installer Pompa sur mon téléphone ?",
+        "texte": "Comment installer Pompa sur mon téléphone ? Touchez le bouton « Installer » en haut de l’écran (sur iPhone : Partager › Sur l’écran d’accueil).",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "faq-8",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Pompa fonctionne-t-il sans internet ?",
+        "texte": "Pompa fonctionne-t-il sans internet ? Non : une connexion est nécessaire pour enregistrer. Si le réseau coupe, attendez son retour avant de valider ; vos saisies à l’écran ne sont pas perdues tant que la page reste ouverte.",
+        "url_source": "https://pompa.jawladev.com/#/aide",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Enregistrer une livraison de carburant",
+        "texte": "Enregistrer une livraison de carburant : Chaque livraison compare le volume facturé au volume réellement reçu.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons-astuce",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Enregistrer une livraison de carburant : à savoir",
+        "texte": "Un écart entre facturé et reçu est signalé en rouge : gardez le bon de livraison pour réclamer.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "livraisons-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Enregistrer une livraison de carburant : les étapes",
+        "texte": "1. Ouvrez « Livraisons » et touchez « Livraison ». 2. Choisissez la cuve, saisissez le numéro du bon de livraison et le fournisseur. 3. Indiquez le volume facturé, puis le volume reçu mesuré à la jauge après le dépotage. 4. Saisissez le prix d’achat par litre et le montant payé : le reste est une dette fournisseur, que vous soldez plus tard.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=livraisons",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Clôturer mon poste",
+        "texte": "Clôturer mon poste : En fin de service, vous relevez les index de fin et vous déclarez l’argent remis. Pompa calcule la recette attendue et l’écart.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer-astuce",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Clôturer mon poste : à savoir",
+        "texte": "Une erreur de saisie après la clôture ? Demandez au responsable ou au gérant de corriger le poste.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-cloturer-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Clôturer mon poste : les étapes",
+        "texte": "1. Touchez « Clôturer mon poste ». 2. Saisissez l’index de fin de chaque pistolet : les litres et le montant se calculent tout seuls. 3. Indiquez l’argent remis : espèces, carte et bons. 4. Vérifiez la ligne « Écart » : en vert la caisse est juste, en rouge il manque de l’argent. 5. Touchez « Clôturer le poste », puis imprimez le bordereau si besoin.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-cloturer",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Ouvrir mon poste",
+        "texte": "Ouvrir mon poste : Avant de servir le premier client, vous ouvrez votre poste : c’est lui qui rattache les litres et l’argent à votre nom.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir-astuce",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Ouvrir mon poste : à savoir",
+        "texte": "Un pistolet déjà pris par un autre pompiste apparaît grisé : il ne peut pas être utilisé dans deux postes en même temps.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "poste-ouvrir-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Ouvrir mon poste : les étapes",
+        "texte": "1. Sur l’écran d’accueil, touchez « Ouvrir mon poste ». 2. Pour chaque pistolet que vous allez utiliser, relevez l’index affiché sur le compteur et vérifiez qu’il correspond au chiffre proposé. 3. Si le chiffre est différent, corrigez-le : le gérant sera prévenu de la différence. 4. Décochez les pistolets que vous n’utilisez pas, puis touchez « Ouvrir le poste ».",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=poste-ouvrir",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Lire les rapports",
+        "texte": "Lire les rapports : Les rapports résument une période : litres, recettes, écarts, livraisons, pertes de cuve, marge et résultat.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports-astuce",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Lire les rapports : à savoir",
+        "texte": "La marge carburant utilise le prix d’achat moyen de vos livraisons : enregistrez le prix d’achat à chaque livraison.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "rapports-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Lire les rapports : les étapes",
+        "texte": "1. Choisissez la période (7 jours, ce mois, l’année…). 2. Consultez les totaux par pompiste, par carburant et par jour. 3. Exportez en CSV pour Excel, ou imprimez la page.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=rapports",
+        "version": "1.5.9"
+    },
+    {
+        "id": "reglages",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Prix, tolérances et alertes",
+        "texte": "Prix, tolérances et alertes : Réglages vous permet d’adapter Pompa à votre station.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=reglages",
+        "version": "1.5.9"
+    },
+    {
+        "id": "reglages-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Prix, tolérances et alertes : les étapes",
+        "texte": "1. Changez le prix d’un carburant : le nouveau prix s’applique aux prochains postes, les anciens gardent leur prix. 2. Fixez l’écart de caisse toléré par poste et l’écart de cuve toléré (en litres) : au-delà, des alertes apparaissent. 3. Ajoutez une cuve, une pompe ou un pistolet quand la station évolue. 4. Un élément déjà utilisé est archivé, jamais effacé : l’historique reste exact.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=reglages",
+        "version": "1.5.9"
+    },
+    {
+        "id": "stock",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Gérer le stock (huiles, filtres, consommables)",
+        "texte": "Gérer le stock (huiles, filtres, consommables) : Le catalogue regroupe les produits vendus au comptoir ou utilisés par la station.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=stock",
+        "version": "1.5.9"
+    },
+    {
+        "id": "stock-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Gérer le stock (huiles, filtres, consommables) : les étapes",
+        "texte": "1. Touchez « Produit » pour en créer un : nom, catégorie, prix d’achat et de vente, seuil d’alerte, stock initial. 2. Touchez « Mouvement » : entrée (achat), vente, usage interne, perte, inventaire ou ajustement. 3. Le prix d’achat moyen est recalculé à chaque entrée. 4. Les produits sous le seuil sont signalés sur l’accueil.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=stock",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Suivre les postes et les écarts",
+        "texte": "Suivre les postes et les écarts : La liste des postes montre qui travaille, les litres vendus et l’écart de caisse de chacun.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes-astuce",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Suivre les postes et les écarts : à savoir",
+        "texte": "Un avertissement jaune « index de départ différents » signale des litres vendus entre deux postes sans être enregistrés : à vérifier.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    },
+    {
+        "id": "suivi-postes-etapes",
+        "appli": "pompa",
+        "langue": "fr",
+        "titre": "Suivre les postes et les écarts : les étapes",
+        "texte": "1. Ouvrez « Postes » : choisissez la période et, si besoin, un pompiste. 2. Touchez un poste pour voir le détail : index, litres, montants, espèces, carte, bons. 3. Un poste encore ouvert peut être clôturé à la place du pompiste ou annulé s’il a été ouvert par erreur. 4. Pour corriger une erreur de saisie dans un poste clôturé, touchez « Corriger » : la correction est tracée.",
+        "url_source": "https://pompa.jawladev.com/#/aide?s=suivi-postes",
+        "version": "1.5.9"
+    }
+]

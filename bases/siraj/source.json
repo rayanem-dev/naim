@@ -1,0 +1,13 @@
+{
+    "appli": "siraj",
+    "version": "2026.12.23.1",
+    "ingere_le": "2026-12-23",
+    "nb": 84,
+    "par_langue": {
+        "ar": 28,
+        "en": 28,
+        "fr": 28
+    },
+    "hash": "ea79eb48db30cbd64565fb70a29d4ddcd85ae28d",
+    "rejets": []
+}
