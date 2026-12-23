@@ -21,6 +21,13 @@ class Bm25
         foreach ($termes as $t) {
             $alts = [$t => 1.0];
             foreach ($base->synonymes($lang, $t) as $s) { $alts[$s] = 0.6; }
+            // faute de frappe : mot latin de 6 lettres ou plus absent de la base, à une lettre près d'un mot connu (même initiale)
+            if (!isset($ix['df'][$t]) && strlen($t) >= 6 && preg_match('/^[a-z]+$/', $t)) {
+                foreach ($ix['df'] as $mot => $_) {
+                    $mot = (string)$mot;
+                    if ($mot[0] === $t[0] && abs(strlen($mot) - strlen($t)) <= 1 && preg_match('/^[a-z]+$/', $mot) && levenshtein($mot, $t) === 1) { $alts[$mot] = 0.8; }
+                }
+            }
             $idf = max(self::idf($n, $ix['df'][$t] ?? 0), 0.05);
             $req[] = ['alts' => $alts, 'idf' => $idf];
             $poidsTotal += $idf;

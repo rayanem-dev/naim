@@ -521,5 +521,31 @@
    ],
    "rang": 3
   }
+ },
+ {
+  "q": "C4EST QUOI MAHD ,",
+  "lang": "fr",
+  "attendu": {
+   "ids": [
+    "mahd-presentation",
+    "mahd-pour-qui",
+    "mahd-essai"
+   ],
+   "source": "https://jawladev.com/#mahd",
+   "rang": 3
+  }
+ },
+ {
+  "q": "Qu4est-ce que Boutika ?",
+  "lang": "fr",
+  "attendu": {
+   "ids": [
+    "boutika-presentation",
+    "boutika-pour-qui",
+    "boutika-essai"
+   ],
+   "source": "https://jawladev.com/#boutika",
+   "rang": 3
+  }
  }
 ]

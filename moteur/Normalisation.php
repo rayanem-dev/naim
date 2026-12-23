@@ -28,6 +28,8 @@ class Normalisation
     public static function normaliser(string $s): string
     {
         $s = mb_strtolower($s, 'UTF-8');
+        // clavier AZERTY : l'apostrophe sans Maj est la touche 4 (« c4est », « l4application », « qu4est-ce ») ; ’ ou ' → espace
+        $s = preg_replace('/(?<![\p{L}\p{N}])(c|d|j|l|m|n|s|t|qu)4(?=\p{L})/u', '$1 ', $s) ?? $s;
         $s = strtr($s, self::carte());
         $s = preg_replace('/[\x{064B}-\x{065F}\x{0670}\x{0640}\x{06D6}-\x{06ED}\x{200B}-\x{200F}\x{202A}-\x{202E}]/u', '', $s);
         return $s === null ? '' : $s;
