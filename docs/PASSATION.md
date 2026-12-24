@@ -50,3 +50,10 @@ Rien d'autre : **pas de clé d'API en phase 1**.
 - `_data/` (cache, limites, journal, sel) est créé à l'exécution dans le dossier du site et fermé par `.htaccess` ; le déploiement l'exclut. Un déploiement ne l'efface pas.
 - Les réécritures d'`.htaccess` (`/api/ask` → `api/index.php`) ne sont testées qu'avec le routeur d'essai de PHP, pas sur un vrai Apache / LiteSpeed : vérifier `https://naim.jawladev.com/api/sante` après la première publication.
 - Aucune vraie requête vers jawladev.com n'est possible depuis la session de développement (proxy) : la relecture quotidienne n'a été essayée qu'avec des fichiers locaux (`--depuis`).
+
+## Décisions et registre (24/12/2026, via la session JawlaDev)
+- **Naïm = front-office uniquement** (aide aux clients et visiteurs, lecture seule, `naim-kb.json`, file des questions sans réponse). Pas de mode administrateur : le back-office reste la session JawlaDev et la console.
+- **Applications à venir** (pas encore dans `config/apps.json`, faute d'adresse publiée) : Tamwin (ex-Horeca ; la clé `horeca` reste jusqu'à `tamwin.jawladev.com`, puis changer le nom affiché), Nadi, Lamsa, Sila, Madar, Masar, Jard. Pour chacune : adresse, e-mail d'aide, `version.json` + `naim-kb.json` (contrat `docs/CONTRAT-NAIM-KB.md`).
+- **Domino** : Aide / Règles seulement, jamais en partie : pas de base, renvoi vers le lien.
+- **Insaat** : `naim-kb.json` illisible ; **Jana** : à ajouter quand son `naim-kb.json` est publié.
+- Lacunes d'aide transmises : `docs/LACUNES-DOCUMENTATION.md`.
