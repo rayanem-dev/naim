@@ -6,7 +6,7 @@
         "titre": "الخطوات الأولى (المدير)",
         "texte": "1. افتح رابط متجرك وأدخل رمز المؤسسة الذي وصلك وبريدك الإلكتروني وكلمة المرور المؤقتة، ثم اضغط «دخول». 2. غيّر كلمة المرور: المس اسمك أعلى الشاشة ثم «حسابي». 3. تلخّص الصفحة الرئيسية يومك: المبيعات والربح وتنبيهات المخزون والصلاحية والتوصيلات التي تنتظر المعالجة وأفضل المنتجات. 4. على الهاتف، يضيف زر «تثبيت» (أو مشاركة ← إضافة إلى الشاشة الرئيسية) بوتيكا كتطبيق حقيقي. تُغيَّر اللغة والمظهر الفاتح أو الداكن أسفل الشاشة.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad02",
@@ -15,7 +15,7 @@
         "titre": "اختيار نوع التجارة (المدير)",
         "texte": "1. عند أول دخول، اختر تجارتك: كشك، مستحضرات التجميل، مواد غذائية أو تجارة عامة. 2. حدّد «منتجات تجريبية» لتجربة الصندوق فوراً؛ ويمكنك حذفها لاحقاً. 3. يضبط النموذج الفئات والخيارات: تواريخ الصلاحية والبيع بالوزن والأنواع (درجات الألوان والأحجام). ويمكن تعديل كل شيء لاحقاً من الإعدادات.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad03",
@@ -24,7 +24,7 @@
         "titre": "إضافة منتج (المدير)",
         "texte": "1. افتح المنتجات ثم «+ منتج». 2. أدخل الاسم والفئة وسعر الشراء وسعر البيع: يظهر الهامش. للباركود، امسحه (📷) أو ولّد رمزاً داخلياً (🎲). 3. حدّد مخزون البداية والوحدة (قطعة، كغ، لتر…) وحدّ التنبيه. حسب تجارتك: تاريخ الصلاحية والنوع (درجة، حجم). 4. احفظ. ولتصحيح المخزون لاحقاً استعمل «تعديل المخزون»: يحتفظ السجل بالأثر.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad03",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad04",
@@ -33,7 +33,7 @@
         "titre": "استيراد المنتجات وتسيير الفئات (المدير)",
         "texte": "1. المنتجات ← «استيراد»: اختر ملف CSV (إكسل: حفظ باسم ← CSV). نزّل أولاً «نموذج CSV». 2. الأعمدة المفيدة: nom وprix_vente (إلزاميان) وcode وcategorie وprix_achat وstock وunite وseuil وperemption وmarque وvariante. 3. المنتجات التي يوجد باركودها تُحدَّث أسعارها فقط؛ وتُنشأ الفئات الناقصة تلقائياً. 4. المنتجات ← «الفئات»: أضف فئة أو أعد تسميتها أو احذفها، واختر أيقونتها ولونها.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad04",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad05",
@@ -42,7 +42,7 @@
         "titre": "تحصيل عملية بيع (المدير)",
         "texte": "1. افتح الصندوق. المس منتجاً أو امسح باركوده بقارئ (أو بالكاميرا 📷): ينضم إلى السلة. 2. عدّل الكميات بالزرين − و+ أو اكتبها. أضف تخفيضاً عند الحاجة. 3. اختر طريقة الدفع: نقداً أو بطاقة أو CCP أو دَين. نقداً: أدخل المبلغ المستلم فيظهر الباقي. 4. اضغط «تحصيل»: ينقص المخزون ويصبح الوصل جاهزاً. «طباعة الوصل» تفتح الطباعة (وصل 80 مم).",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad05",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad06",
@@ -51,7 +51,7 @@
         "titre": "البيع بالوزن وبالدَّين وإلغاء عملية (المدير)",
         "texte": "1. للمنتج المباع بالكيلو أو باللتر، المسه ثم أدخل الكمية (مثلاً 2٫5 كغ). 2. البيع بالدَّين: اختر الزبون (أو أنشئه في الزبائن) ثم الدفع «دَين» وعربوناً إن دفع الزبون شيئاً. 3. يرتفع رصيد الزبون ويُسدَّد لاحقاً من ملفه (الزبائن ← تحصيل دفعة). 4. خطأ؟ المسيّر أو المسؤول: المبيعات ← افتح الوصل ← «إلغاء البيع»: يُعاد المخزون.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad06",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad07",
@@ -60,7 +60,7 @@
         "titre": "تسجيل طلب للتوصيل (المدير)",
         "texte": "1. في الصندوق المس «التوصيل» (أو التوصيل ← «طلب جديد»). 2. أضف المنتجات ثم أدخل اسم الزبون وهاتفه وعنوانه وولايته: تُحسب تكلفة التوصيل حسب تعريفاتك لكل ولاية. 3. افتراضياً يدفع الزبون عند الاستلام. حدّد «مدفوع مسبقاً» إذا سُدِّد الطلب (CCP، بطاقة). 4. «تسجيل الطلب» يحجز المخزون ويرسل الطلب إلى التوصيل.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad07",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad08",
@@ -69,7 +69,7 @@
         "titre": "متابعة التوصيل واسترجاع الأموال (المدير)",
         "texte": "1. يصنّف التوصيل الطلبات: جديدة ← محضّرة ← قيد التوصيل ← منتهية. 2. المس «محضّرة» عندما تصبح الطلبية جاهزة، ثم «إرسال للتوصيل» واختر الموصّل. 3. يؤكد الموصّل «تم التوصيل» (يُحصَّل المبلغ) أو «فشل» مع السبب: وفي هذه الحالة يُعاد المخزون. 4. «تسليم الأموال»: عندما يسلّمك الموصّل المال، المس «تم استلام المال».",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad08",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad09",
@@ -78,7 +78,7 @@
         "titre": "المخزون والتنبيهات والجرد (المدير)",
         "texte": "1. المخزون ← التنبيهات: النفاد والمخزون المنخفض والصلاحيات القريبة. «إعادة التزويد» تضيف إدخالاً للمخزون. 2. الحركات: سجل كل الإدخالات والمبيعات والخسائر وعمليات الجرد. 3. الجرد: أدخل الكمية المعدودة فعلياً؛ تُسجَّل الفروقات فقط. 4. كسر أو منتج منتهي الصلاحية؟ المنتجات ← المنتج ← «تعديل المخزون» ← خسارة.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad09",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad10",
@@ -87,7 +87,7 @@
         "titre": "الشراء من مورد (المدير)",
         "texte": "1. المشتريات ← الموردون ← «+ مورد» لتسجيل مورديك. 2. المشتريات ← «شراء جديد»: اختر المورد وأضف المنتجات مع الكمية وسعر الشراء وتاريخ الصلاحية. 3. أدخل المبلغ المدفوع: يصبح الباقي دَيناً للمورد يمكن تسديده لاحقاً. 4. يزيد الشراء المخزون ويحدّث متوسط سعر الشراء: فتبقى هوامشك صحيحة.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad10",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad11",
@@ -96,7 +96,7 @@
         "titre": "الزبائن بالدَّين (المدير)",
         "texte": "1. الزبائن ← «+ زبون»: الاسم والهاتف والولاية والعنوان. 2. افتح ملفاً: المشتريات والرصيد المستحق والسجل. 3. «تحصيل دفعة»: ينخفض الرصيد وتُسدَّد أقدم المبيعات بالدَّين أولاً. 4. «تذكير واتساب» يجهّز رسالة تذكير لإرسالها إلى الزبون.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad11",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad12",
@@ -105,7 +105,7 @@
         "titre": "المصاريف والتقارير (المدير)",
         "texte": "1. المصاريف: سجّل الإيجار والكهرباء والأجور… تدخل في النتيجة. 2. التقارير: اختر الفترة (اليوم، 7 أيام، هذا الشهر…). 3. رقم الأعمال والربح الإجمالي والمصاريف والنتيجة الصافية؛ مع التفصيل حسب اليوم والفئة والمنتج والبائع وطريقة الدفع. 4. «تصدير CSV» يفتح الأرقام في إكسل.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad12",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad13",
@@ -114,7 +114,7 @@
         "titre": "الفريق والصلاحيات (المدير)",
         "texte": "1. الفريق ← «+ مستخدم»: الاسم والبريد والصفة. تُنشأ كلمة مرور مؤقتة: أبلغها للشخص. 2. المسيّر: كل شيء. المسؤول: المخزون والمشتريات والأرقام. البائع: الصندوق والزبائن ومبيعاته. الموصّل: توصيلاته فقط. 3. لتعطيل حساب أو إعادة تعيين كلمة مرور: افتح المستخدم.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad13",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad14",
@@ -123,7 +123,7 @@
         "titre": "ضبط المتجر (المدير)",
         "texte": "1. الإعدادات ← متجري: الاسم والعنوان والهاتف وNIF — تُطبع على الوصل. 2. نوع التجارة: غيّر النموذج أو فعّل الخيارات (الصلاحية، الوزن، الأنواع، البيع دون مخزون). 3. الوصل والرسم: حدّد الرسم المضمَّن في أسعارك ورسالة آخر الوصل. 4. التوصيل: التعريفة الافتراضية والتوصيل المجاني ابتداءً من مبلغ معيّن وتعريفات كل ولاية.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad14",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag01",
@@ -132,7 +132,7 @@
         "titre": "الخطوات الأولى (البائع)",
         "texte": "1. افتح رابط المتجر وأدخل رمز المؤسسة وبريدك وكلمة المرور ثم «دخول». 2. تعرض الرئيسية مبيعات يومك. تتيح التبويبات أسفل الشاشة الوصول إلى الصندوق والمبيعات والتوصيل والقائمة. 3. أضف بوتيكا إلى الشاشة الرئيسية للهاتف (زر «تثبيت» أو مشاركة ← إضافة إلى الشاشة الرئيسية).",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag02",
@@ -141,7 +141,7 @@
         "titre": "تحصيل عملية بيع (البائع)",
         "texte": "1. المس المنتجات (أو امسح باركودها بـ 📷): تنضم إلى السلة. 2. المس الزر الأخضر أسفل الشاشة لفتح السلة: تحقق من الكميات وأضف تخفيضاً عند الحاجة. 3. اختر نقداً أو بطاقة أو CCP أو دَين؛ نقداً أدخل المبلغ المستلم فيظهر الباقي. 4. «تحصيل» يسجّل البيع ويجهّز الوصل للطباعة.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag03",
@@ -150,7 +150,7 @@
         "titre": "تسجيل طلب للتوصيل (البائع)",
         "texte": "1. في السلة المس «التوصيل». 2. أدخل اسم الزبون وهاتفه وعنوانه وولايته: تُضاف التكلفة تلقائياً. 3. «تسجيل الطلب»: يُحجز المخزون. ويتم التحضير والإرسال من التوصيل.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag03",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag04",
@@ -159,7 +159,7 @@
         "titre": "الزبائن ومبيعات اليوم (البائع)",
         "texte": "1. الزبائن: ابحث عن زبون بالاسم أو الهاتف أو أضف زبوناً. للبيع بالدَّين اخترْه في السلة. 2. المبيعات: قائمة مبيعات يومك؛ افتح وصلاً لمراجعته أو إعادة طباعته. 3. خطأ في عملية بيع؟ اطلب من المسؤول أو المسيّر إلغاءها.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag04",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-li01",
@@ -168,7 +168,7 @@
         "titre": "توصيلاتي (الموزّع)",
         "texte": "1. سجّل الدخول برمز المؤسسة وبريدك وكلمة المرور: لا ترى إلا التوصيلات المسندة إليك. 2. تعرض كل بطاقة الزبون والعنوان والولاية والمبلغ الواجب تحصيله. 3. 📞 يتصل بالزبون بلمسة واحدة؛ «المسار» يفتح الطريق في تطبيق الخرائط.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=li01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-li02",
@@ -177,7 +177,7 @@
         "titre": "التوصيل أو التبليغ عن فشل (الموزّع)",
         "texte": "1. عند الزبون، حصّل المبلغ ثم المس «تم التوصيل» وأكّد: ينتقل الطلب إلى المنتهية. 2. الزبون غائب أو العنوان غير موجود…: المس «فشل» واذكر السبب؛ يعيد المتجر المنتج إلى المخزون. 3. مساءً سلّم المال المحصَّل للمسيّر: يؤكده بـ«تم استلام المال».",
         "url_source": "https://boutika.jawladev.com/#/aide?s=li02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad01",
@@ -186,7 +186,7 @@
         "titre": "Getting started (manager)",
         "texte": "1. Open your shop link, enter the company code you received, your e-mail and your temporary password, then press “Sign in”. 2. Change your password: tap your name at the top right, then “My account”. 3. The home page sums up the day: sales, profit, stock and expiry alerts, deliveries to handle, best-selling products. 4. On a phone, the “Install” button (or Share → Add to Home Screen) adds Boutika like a real app. Language and light / dark theme are changed at the bottom of the screen.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad02",
@@ -195,7 +195,7 @@
         "titre": "Choosing your type of business (manager)",
         "texte": "1. At first sign-in, pick your business: Kiosk, Cosmetics, Food & grocery or General store. 2. Tick “sample products” to try the checkout right away; you can delete them later. 3. The template sets the categories and options: expiry dates, sale by weight, variants (shades, sizes). Everything can be changed later in Settings.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad03",
@@ -204,7 +204,7 @@
         "titre": "Add a product (manager)",
         "texte": "1. Open Products, then “+ Product”. 2. Enter the name, category, purchase price and selling price: the margin is shown. For the barcode, scan it (📷) or generate an internal code (🎲). 3. Set the opening stock, the unit (piece, kg, L…) and the alert threshold. Depending on your business: expiry date and variant (shade, size). 4. Save. To correct stock later, use “Adjust stock”: the log keeps a trace.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad03",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad04",
@@ -213,7 +213,7 @@
         "titre": "Import products and manage categories (manager)",
         "texte": "1. Products → “Import”: choose a CSV file (Excel: Save as → CSV). First download the “CSV template”. 2. Useful columns: nom and prix_vente (required), code, categorie, prix_achat, stock, unite, seuil, peremption, marque, variante. 3. Products whose barcode already exists only get their prices updated; missing categories are created automatically. 4. Products → “Categories”: add, rename or delete a category and pick its icon and colour.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad04",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad05",
@@ -222,7 +222,7 @@
         "titre": "Ring up a sale (manager)",
         "texte": "1. Open Checkout. Tap a product, or scan its barcode with a reader (or the 📷 camera): it joins the basket. 2. Adjust quantities with − and +, or type them. Add a discount if needed. 3. Choose the payment: Cash, Card, CCP or Credit. For cash, enter the amount received: the change is shown. 4. Press “Charge”: stock goes down and the receipt is ready. “Print receipt” opens printing (80 mm receipt).",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad05",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad06",
@@ -231,7 +231,7 @@
         "titre": "Sell by weight, on credit, cancel a sale (manager)",
         "texte": "1. For a product sold by the kilo or litre, tap it and enter the quantity (for example 2.5 kg). 2. Credit sale: pick the customer (or create them in Customers), then the “Credit” payment and, if the customer pays something, a deposit. 3. The customer's balance goes up; it is settled later from their file (Customers → Collect a payment). 4. A mistake? Manager or supervisor: Sales → open the receipt → “Cancel the sale”: stock is restored.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad06",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad07",
@@ -240,7 +240,7 @@
         "titre": "Take an order to deliver (manager)",
         "texte": "1. At the checkout, tap “Delivery” (or Deliveries → “New order”). 2. Add the products, then enter the customer's name, phone, address and wilaya: the delivery fee is computed from your fees per wilaya. 3. By default the customer pays on delivery. Tick “Already paid” if the order is settled (CCP, card). 4. “Save the order” reserves the stock and sends the order to Deliveries.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad07",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad08",
@@ -249,7 +249,7 @@
         "titre": "Track deliveries and collect the cash (manager)",
         "texte": "1. Deliveries sorts the orders: New → Prepared → Out for delivery → Completed. 2. Tap “Prepared” when the parcel is ready, then “Send out for delivery” and pick the driver. 3. The driver confirms “Delivered” (the amount is collected) or “Failed” with the reason: in that case the stock is restored. 4. “Cash handover”: when the driver hands you the money, tap “Cash received”.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad08",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad09",
@@ -258,7 +258,7 @@
         "titre": "Stock, alerts and inventory (manager)",
         "texte": "1. Stock → Alerts: out-of-stock items, low stock and expiries coming up. “Restock” adds a stock entry. 2. Movements: the log of every entry, sale, loss and inventory. 3. Inventory: enter the quantity actually counted; only differences are recorded. 4. Breakage or an expired product? Products → the product → “Adjust stock” → Loss.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad09",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad10",
@@ -267,7 +267,7 @@
         "titre": "Buy from a supplier (manager)",
         "texte": "1. Purchases → Suppliers → “+ Supplier” to record your suppliers. 2. Purchases → “New purchase”: pick the supplier and add products with quantity, purchase price and expiry date. 3. Enter the amount paid: the rest becomes a supplier debt you can settle later. 4. The purchase increases the stock and updates the average purchase price: your margins stay accurate.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad10",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad11",
@@ -276,7 +276,7 @@
         "titre": "Customers on credit (manager)",
         "texte": "1. Customers → “+ Customer”: name, phone, wilaya, address. 2. Open a file: purchases, balance due and history. 3. “Collect a payment”: the balance goes down and the oldest credit sales are settled first. 4. “WhatsApp reminder” prepares a reminder message to send to the customer.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad11",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad12",
@@ -285,7 +285,7 @@
         "titre": "Expenses and reports (manager)",
         "texte": "1. Expenses: record rent, electricity, salaries… They count in the result. 2. Reports: choose the period (today, 7 days, this month…). 3. Revenue, gross profit, expenses and net result; detail by day, category, product, seller and payment method. 4. “Export as CSV” opens the figures in Excel.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad12",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad13",
@@ -294,7 +294,7 @@
         "titre": "Team and permissions (manager)",
         "texte": "1. Team → “+ User”: name, e-mail, role. A temporary password is created: pass it on to the person. 2. Manager: everything. Supervisor: stock, purchases, figures. Seller: checkout, customers, own sales. Driver: only their deliveries. 3. To disable an account or reset a password: open the user.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad13",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad14",
@@ -303,7 +303,7 @@
         "titre": "Set up your shop (manager)",
         "texte": "1. Settings → My shop: name, address, phone, tax ID — they print on the receipt. 2. Type of business: change the template or switch options on (expiry, weight, variants, selling without stock). 3. Receipt and VAT: set the VAT included in your prices and the receipt footer message. 4. Delivery: default fee, free delivery above an amount, and fees per wilaya.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad14",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag01",
@@ -312,7 +312,7 @@
         "titre": "Getting started (seller)",
         "texte": "1. Open the shop link, enter the company code, your e-mail and password, then “Sign in”. 2. The home page shows your sales of the day. The tabs at the bottom give access to checkout, sales, deliveries and the menu. 3. Add Boutika to the phone's home screen (“Install” button or Share → Add to Home Screen).",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag02",
@@ -321,7 +321,7 @@
         "titre": "Ring up a sale (seller)",
         "texte": "1. Tap the products (or scan their barcode with 📷): they join the basket. 2. Tap the green button at the bottom to open the basket: check the quantities and add a discount if needed. 3. Choose Cash, Card, CCP or Credit; for cash, enter the amount received: the change is shown. 4. “Charge” saves the sale and prepares the receipt to print.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag03",
@@ -330,7 +330,7 @@
         "titre": "Take an order to deliver (seller)",
         "texte": "1. In the basket, tap “Delivery”. 2. Enter the customer's name, phone, address and wilaya: the fee is added automatically. 3. “Save the order”: the stock is reserved. Preparing and sending out are done in Deliveries.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag03",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag04",
@@ -339,7 +339,7 @@
         "titre": "Customers and today's sales (seller)",
         "texte": "1. Customers: search a customer by name or phone, or add one. For a credit sale, pick them in the basket. 2. Sales: the list of your sales of the day; open a receipt to review or reprint it. 3. A sale mistake? Ask a supervisor or the manager to cancel it.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag04",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-li01",
@@ -348,7 +348,7 @@
         "titre": "My deliveries (delivery)",
         "texte": "1. Sign in with the company code, your e-mail and password: you only see the deliveries assigned to you. 2. Each card shows the customer, address, wilaya and the amount to collect. 3. 📞 calls the customer in one tap; “Directions” opens the route in your maps app.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=li01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-li02",
@@ -357,7 +357,7 @@
         "titre": "Deliver or report a failure (delivery)",
         "texte": "1. Once at the customer's, collect the amount, tap “Delivered” and confirm: the order moves to Completed. 2. Customer absent, address not found…: tap “Failed” and give the reason; the shop puts the product back in stock. 3. In the evening, hand the collected cash to the manager: they confirm it with “Cash received”.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=li02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad01",
@@ -366,7 +366,7 @@
         "titre": "Premiers pas (gérant)",
         "texte": "1. Ouvrez le lien de votre boutique, saisissez le code entreprise reçu, votre e-mail et votre mot de passe provisoire, puis appuyez sur « Se connecter ». 2. Changez votre mot de passe : touchez votre nom en haut à droite, puis « Mon compte ». 3. L'accueil résume la journée : ventes, bénéfice, alertes de stock et de péremption, livraisons à traiter, meilleurs produits. 4. Sur téléphone, le bouton « Installer » (ou Partager → Sur l'écran d'accueil) ajoute Boutika comme une vraie application. La langue et le thème clair / sombre se changent en bas de l'écran.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad02",
@@ -375,7 +375,7 @@
         "titre": "Choisir son type de commerce (gérant)",
         "texte": "1. À la première connexion, choisissez votre commerce : Kiosque, Cosmétique, Alimentation ou Commerce général. 2. Cochez « produits d'exemple » pour essayer la caisse tout de suite ; vous pourrez les supprimer ensuite. 3. Le modèle règle les catégories et les options : dates de péremption, vente au poids, variantes (teintes, tailles). Tout se modifie ensuite dans Réglages.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad03",
@@ -384,7 +384,7 @@
         "titre": "Ajouter un produit (gérant)",
         "texte": "1. Ouvrez Produits, puis « + Produit ». 2. Saisissez le nom, la catégorie, le prix d'achat et le prix de vente : la marge s'affiche. Pour le code-barres, scannez-le (📷) ou générez un code interne (🎲). 3. Indiquez le stock de départ, l'unité (pièce, kg, L…) et le seuil d'alerte. Selon votre commerce : date de péremption et variante (teinte, taille). 4. Enregistrez. Pour corriger un stock plus tard, utilisez « Ajuster le stock » : le journal garde la trace.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad03",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad04",
@@ -393,7 +393,7 @@
         "titre": "Importer ses produits et gérer les catégories (gérant)",
         "texte": "1. Produits → « Importer » : choisissez un fichier CSV (Excel : Enregistrer sous → CSV). Téléchargez d'abord le « Modèle CSV ». 2. Colonnes utiles : nom et prix_vente (obligatoires), code, categorie, prix_achat, stock, unite, seuil, peremption, marque, variante. 3. Les produits dont le code-barres existe déjà voient seulement leurs prix mis à jour ; les catégories manquantes sont créées automatiquement. 4. Produits → « Catégories » : ajoutez, renommez ou supprimez une catégorie, choisissez son icône et sa couleur.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad04",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad05",
@@ -402,7 +402,7 @@
         "titre": "Encaisser une vente (gérant)",
         "texte": "1. Ouvrez Caisse. Touchez un produit, ou scannez son code-barres avec un lecteur (ou la caméra 📷) : il rejoint le panier. 2. Ajustez les quantités avec − et +, ou saisissez-les. Ajoutez une remise si besoin. 3. Choisissez le paiement : Espèces, Carte, CCP ou Crédit. En espèces, saisissez le montant reçu : le rendu s'affiche. 4. Appuyez sur « Encaisser » : le stock baisse et le ticket est prêt. « Imprimer le ticket » ouvre l'impression (ticket 80 mm).",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad05",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad06",
@@ -411,7 +411,7 @@
         "titre": "Vendre au poids, à crédit, annuler une vente (gérant)",
         "texte": "1. Pour un produit vendu au kilo ou au litre, touchez-le : saisissez la quantité (par exemple 2,5 kg). 2. Vente à crédit : choisissez le client (ou créez-le dans Clients), puis le paiement « Crédit » et, si le client verse quelque chose, un acompte. 3. Le solde du client augmente ; il se règle plus tard depuis sa fiche (Clients → Encaisser un versement). 4. Une erreur ? Gérant ou responsable : Ventes → ouvrez le ticket → « Annuler la vente » : le stock est remis.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad06",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad07",
@@ -420,7 +420,7 @@
         "titre": "Prendre une commande à livrer (gérant)",
         "texte": "1. Dans la caisse, touchez « Livraison » (ou Livraisons → « Nouvelle commande »). 2. Ajoutez les produits, puis saisissez le nom, le téléphone, l'adresse et la wilaya du client : les frais de livraison se calculent selon vos tarifs par wilaya. 3. Par défaut, le client paie à la livraison. Cochez « Déjà payé » si la commande est réglée (CCP, carte). 4. « Enregistrer la commande » réserve le stock et envoie la commande dans Livraisons.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad07",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad08",
@@ -429,7 +429,7 @@
         "titre": "Suivre les livraisons et récupérer l'argent (gérant)",
         "texte": "1. Livraisons classe les commandes : Nouvelles → Préparées → En livraison → Terminées. 2. Touchez « Préparée » quand le colis est prêt, puis « Envoyer en livraison » et choisissez le livreur. 3. Le livreur confirme « Livrée » (le montant est encaissé) ou « Échec » avec la raison : dans ce cas le stock est remis. 4. « Remise des fonds » : quand le livreur vous remet l'argent, touchez « Argent reçu ».",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad08",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad09",
@@ -438,7 +438,7 @@
         "titre": "Stock, alertes et inventaire (gérant)",
         "texte": "1. Stock → Alertes : ruptures, stock bas et péremptions proches. « Réapprovisionner » ajoute une entrée de stock. 2. Mouvements : le journal de toutes les entrées, ventes, pertes et inventaires. 3. Inventaire : saisissez la quantité réellement comptée ; seuls les écarts sont enregistrés. 4. Une casse ou un produit périmé ? Produits → le produit → « Ajuster le stock » → Perte.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad09",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad10",
@@ -447,7 +447,7 @@
         "titre": "Acheter à un fournisseur (gérant)",
         "texte": "1. Achats → Fournisseurs → « + Fournisseur » pour enregistrer vos fournisseurs. 2. Achats → « Nouvel achat » : choisissez le fournisseur, ajoutez les produits avec la quantité, le prix d'achat et la date de péremption. 3. Indiquez le montant payé : le reste devient une dette fournisseur, réglable plus tard. 4. L'achat augmente le stock et met à jour le prix d'achat moyen : vos marges restent justes.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad10",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad11",
@@ -456,7 +456,7 @@
         "titre": "Clients à crédit (gérant)",
         "texte": "1. Clients → « + Client » : nom, téléphone, wilaya, adresse. 2. Ouvrez une fiche : achats, solde dû et historique. 3. « Encaisser un versement » : le solde baisse et les ventes à crédit les plus anciennes sont soldées d'abord. 4. « Rappel WhatsApp » prépare un message de rappel à envoyer au client.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad11",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad12",
@@ -465,7 +465,7 @@
         "titre": "Dépenses et rapports (gérant)",
         "texte": "1. Dépenses : notez le loyer, l'électricité, les salaires… Elles entrent dans le résultat. 2. Rapports : choisissez la période (aujourd'hui, 7 jours, ce mois…). 3. Chiffre d'affaires, bénéfice brut, dépenses et résultat net ; détail par jour, catégorie, produit, vendeur et mode de paiement. 4. « Exporter en CSV » ouvre les chiffres dans Excel.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad12",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad13",
@@ -474,7 +474,7 @@
         "titre": "Équipe et droits (gérant)",
         "texte": "1. Équipe → « + Utilisateur » : nom, e-mail, profil. Un mot de passe provisoire est créé : transmettez-le à la personne. 2. Gérant : tout. Responsable : stock, achats, chiffres. Vendeur : caisse, clients, ses ventes. Livreur : seulement ses livraisons. 3. Pour désactiver un compte ou réinitialiser un mot de passe : ouvrez l'utilisateur.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad13",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ad14",
@@ -483,7 +483,7 @@
         "titre": "Régler sa boutique (gérant)",
         "texte": "1. Réglages → Ma boutique : nom, adresse, téléphone, NIF — ils s'impriment sur le ticket. 2. Type de commerce : changez de modèle ou activez les options (péremption, poids, variantes, vente sans stock). 3. Ticket et TVA : indiquez la TVA incluse dans vos prix et le message de fin de ticket. 4. Livraison : tarif par défaut, livraison gratuite à partir d'un montant, et tarifs par wilaya.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ad14",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag01",
@@ -492,7 +492,7 @@
         "titre": "Premiers pas (vendeur)",
         "texte": "1. Ouvrez le lien de la boutique, saisissez le code entreprise, votre e-mail et votre mot de passe, puis « Se connecter ». 2. L'accueil montre vos ventes du jour. Les onglets en bas donnent accès à la caisse, aux ventes, aux livraisons et au menu. 3. Ajoutez Boutika à l'écran d'accueil du téléphone (bouton « Installer » ou Partager → Sur l'écran d'accueil).",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag02",
@@ -501,7 +501,7 @@
         "titre": "Encaisser une vente (vendeur)",
         "texte": "1. Touchez les produits (ou scannez leur code-barres avec 📷) : ils rejoignent le panier. 2. Touchez le bouton vert du bas pour ouvrir le panier : vérifiez les quantités et ajoutez une remise si besoin. 3. Choisissez Espèces, Carte, CCP ou Crédit ; en espèces, saisissez le montant reçu : le rendu s'affiche. 4. « Encaisser » enregistre la vente et prépare le ticket à imprimer.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag03",
@@ -510,7 +510,7 @@
         "titre": "Prendre une commande à livrer (vendeur)",
         "texte": "1. Dans le panier, touchez « Livraison ». 2. Saisissez le nom, le téléphone, l'adresse et la wilaya du client : les frais s'ajoutent automatiquement. 3. « Enregistrer la commande » : le stock est réservé. La préparation et l'envoi se font dans Livraisons.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag03",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-ag04",
@@ -519,7 +519,7 @@
         "titre": "Clients et ventes du jour (vendeur)",
         "texte": "1. Clients : cherchez un client par nom ou téléphone, ou ajoutez-en un. Pour une vente à crédit, choisissez-le dans le panier. 2. Ventes : la liste de vos ventes du jour ; ouvrez un ticket pour le revoir ou le réimprimer. 3. Une erreur de vente ? Demandez à un responsable ou au gérant de l'annuler.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=ag04",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-li01",
@@ -528,7 +528,7 @@
         "titre": "Mes courses (livreur)",
         "texte": "1. Connectez-vous avec le code entreprise, votre e-mail et votre mot de passe : vous voyez uniquement les livraisons qui vous sont confiées. 2. Chaque carte montre le client, l'adresse, la wilaya et le montant à encaisser. 3. 📞 appelle le client en un toucher ; « Itinéraire » ouvre le trajet dans votre application de cartes.",
         "url_source": "https://boutika.jawladev.com/#/aide?s=li01",
-        "version": "1.2.15"
+        "version": "1.2.16"
     },
     {
         "id": "aide-li02",
@@ -537,6 +537,6 @@
         "titre": "Livrer ou signaler un échec (livreur)",
         "texte": "1. Une fois chez le client, encaissez le montant puis touchez « Livrée » et confirmez : la commande passe en Terminées. 2. Client absent, adresse introuvable… : touchez « Échec » et indiquez la raison ; la boutique remet le produit en stock. 3. Le soir, remettez l'argent encaissé au gérant : il le confirme avec « Argent reçu ».",
         "url_source": "https://boutika.jawladev.com/#/aide?s=li02",
-        "version": "1.2.15"
+        "version": "1.2.16"
     }
 ]
