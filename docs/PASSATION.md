@@ -55,5 +55,6 @@ Rien d'autre : **pas de clé d'API en phase 1**.
 - **Naïm = front-office uniquement** (aide aux clients et visiteurs, lecture seule, `naim-kb.json`, file des questions sans réponse). Pas de mode administrateur : le back-office reste la session JawlaDev et la console.
 - **Applications à venir** (pas encore dans `config/apps.json`, faute d'adresse publiée) : Tamwin (ex-Horeca ; la clé `horeca` reste jusqu'à `tamwin.jawladev.com`, puis changer le nom affiché), Nadi, Lamsa, Sila, Madar, Masar, Jard. Pour chacune : adresse, e-mail d'aide, `version.json` + `naim-kb.json` (contrat `docs/CONTRAT-NAIM-KB.md`).
 - **Domino** : Aide / Règles seulement, jamais en partie : pas de base, renvoi vers le lien.
+- **Jard** (inventaire et stock, pas encore publiée) : ajoutée à `config/apps.json` le 25/12 ; sa base arrivera à la relecture quand `jard.jawladev.com/naim-kb.json` sera publié.
 - **Insaat** : `naim-kb.json` illisible ; **Jana** : à ajouter quand son `naim-kb.json` est publié.
 - Lacunes d'aide transmises : `docs/LACUNES-DOCUMENTATION.md`.

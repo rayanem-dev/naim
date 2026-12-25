@@ -9,7 +9,7 @@ Bouton flottant + panneau de questions pour l'assistant automatique de JawlaDev.
 // Vitrine (jawladev.com) : conseiller commercial
 Naim.monter({ app: 'vitrine' });
 // Application : aide à l'utilisation, base de CETTE application seulement
-Naim.monter({ app: 'sijil' });      // siraj, sijil, darsy, horeca, boutika, pompa, insaat, mahd, domino
+Naim.monter({ app: 'sijil' });      // siraj, sijil, darsy, horeca, boutika, pompa, insaat, mahd, domino, jard
 ```
 La **langue** (`<html lang>`), la **direction** (arabe de droite à gauche) et le **thème** (`<html data-theme>`) sont repris de `basdepage` et suivis en direct (rien à brancher dans `surLangue`). Les couleurs reprennent `--bdp-accent`, `--bdp-card`, `--bdp-ink`… si elles existent (sinon bleu et orange du logo Naïm).
 

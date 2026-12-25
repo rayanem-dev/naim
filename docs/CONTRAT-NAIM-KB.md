@@ -2,7 +2,7 @@
 
 Chaque application publie son **aide publique** (aide intégrée, manuel utilisateur, questions fréquentes) dans un fichier unique, **généré automatiquement à partir de la source de l'aide** (jamais recopié à la main), à l'adresse fixe :
 
-`https://<nom>.jawladev.com/naim-kb.json`   (`<nom>` = `siraj`, `sijil`, `darsy`, `horeca`, `boutika`, `pompa`, `insaat`, `mahd`, `domino`)
+`https://<nom>.jawladev.com/naim-kb.json`   (`<nom>` = `siraj`, `sijil`, `darsy`, `horeca`, `boutika`, `pompa`, `insaat`, `mahd`, `domino`, `jard`)
 
 Naïm relit chaque jour `https://<nom>.jawladev.com/version.json` ; quand `version` change, il relit `naim-kb.json`. Un passage supprimé de la source disparaît de la base de Naïm au passage suivant. Rien à configurer côté Naïm : il suffit de publier le fichier avec la même version que `version.json`.
 

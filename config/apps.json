@@ -9,5 +9,6 @@
   "pompa":   { "nom": "Pompa",   "mode": "application", "email": "pompa@jawladev.com",   "url": "https://pompa.jawladev.com/" },
   "insaat":  { "nom": "Insaat",  "mode": "application", "email": "insaat@jawladev.com",  "url": "https://insaat.jawladev.com/" },
   "mahd":    { "nom": "Mahd",    "mode": "application", "email": "contact@jawladev.com", "url": "https://mahd.jawladev.com/" },
-  "domino":  { "nom": "Domino",  "mode": "application", "email": "domino@jawladev.com",  "url": "https://domino.jawladev.com/" }
+  "domino":  { "nom": "Domino",  "mode": "application", "email": "domino@jawladev.com",  "url": "https://domino.jawladev.com/" },
+  "jard":    { "nom": "Jard",    "mode": "application", "email": "jard@jawladev.com",    "url": "https://jard.jawladev.com/" }
 }

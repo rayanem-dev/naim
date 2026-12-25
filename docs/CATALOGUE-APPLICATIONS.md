@@ -3,7 +3,7 @@
 Généré par `php tools/auditer.php --catalogue=docs/CATALOGUE-APPLICATIONS.md` à partir des bases ingérées (contenu public seulement). Ne pas modifier à la main.
 
 ## Boutika
-Version lue : 1.2.15 · 60 passages (20 par langue) · couverture de l'audit : 100 %
+Version lue : 1.2.16 · 60 passages (20 par langue) · couverture de l'audit : 100 %
 
 - Premiers pas (gérant)
 - Choisir son type de commerce (gérant)
@@ -51,7 +51,7 @@ Version lue : 2026.12.22.1 · 60 passages (20 par langue) · couverture de l'aud
 - Les sessions : l'essentiel
 
 ## Horeca
-Version lue : 2026.12.23.1 · 285 passages (95 par langue) · couverture de l'audit : 99 %
+Version lue : 2026.12.24.3 · 285 passages (95 par langue) · couverture de l'audit : 99 %
 
 - Tableau de bord et menu
 - Achats fournisseurs et bons de commande
@@ -95,7 +95,7 @@ Version lue : 2026.12.23.1 · 285 passages (95 par langue) · couverture de l'au
 - Valider et expédier les commandes des sites
 
 ## Mahd
-Version lue : 2026.12.17.31 · 96 passages (32 par langue) · couverture de l'audit : 100 %
+Version lue : 2026.12.17.33 · 96 passages (32 par langue) · couverture de l'audit : 100 %
 
 - Journal d'activité
 - Présences
@@ -112,7 +112,7 @@ Version lue : 2026.12.17.31 · 96 passages (32 par langue) · couverture de l'au
 - Utilisateurs et droits
 
 ## Pompa
-Version lue : 1.5.9 · 114 passages (38 par langue) · couverture de l'audit : 95 %
+Version lue : 1.5.11 · 114 passages (38 par langue) · couverture de l'audit : 95 %
 
 - Vendre au comptoir (huile, filtre…)
 - Contrôler les cuves (jaugeage)
@@ -135,7 +135,7 @@ Version lue : 1.5.9 · 114 passages (38 par langue) · couverture de l'audit : 9
 - Suivre les postes et les écarts
 
 ## Sijil
-Version lue : 3.84.0 · 183 passages (61 par langue) · couverture de l'audit : 100 %
+Version lue : 3.91.0 · 183 passages (61 par langue) · couverture de l'audit : 100 %
 
 - Accueil : où en suis-je ?
 - Mon pointage
@@ -200,7 +200,7 @@ Version lue : 3.84.0 · 183 passages (61 par langue) · couverture de l'audit : 
 - Sauvegardes, maintenance et échange de pointage
 
 ## Siraj
-Version lue : 2026.12.23.1 · 84 passages (28 par langue) · couverture de l'audit : 100 %
+Version lue : 2026.12.24.1 · 84 passages (28 par langue) · couverture de l'audit : 100 %
 
 - Annonces et messages
 - Faire l'appel
@@ -230,7 +230,7 @@ Version lue : 2026.12.23.1 · 84 passages (28 par langue) · couverture de l'aud
 - Vos revenus
 
 ## JawlaDev
-Version lue : 2026.12.22.13 · 354 passages (118 par langue) · couverture de l'audit : 93 %
+Version lue : 2026.12.24.3 · 354 passages (118 par langue) · couverture de l'audit : 93 %
 
 - Essayer Boutika gratuitement
 - Boutika : Caisse
