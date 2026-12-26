@@ -8,7 +8,7 @@
     },
     "horeca": {
         "id": "horeca",
-        "nom": "Horeca",
+        "nom": "Tamwin",
         "url": "https:\/\/horeca.jawladev.com\/",
         "gratuit": false,
         "nodemo": false
@@ -52,6 +52,13 @@
         "id": "mahd",
         "nom": "Mahd",
         "url": "https:\/\/mahd.jawladev.com\/",
+        "gratuit": false,
+        "nodemo": false
+    },
+    "nadi": {
+        "id": "nadi",
+        "nom": "Nadi",
+        "url": "https:\/\/nadi.jawladev.com\/",
         "gratuit": false,
         "nodemo": false
     },

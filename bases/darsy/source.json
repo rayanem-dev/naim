@@ -1,13 +1,13 @@
 {
     "appli": "darsy",
-    "version": "2026.12.22.1",
-    "ingere_le": "2026-12-23",
+    "version": "2026.12.24.1",
+    "ingere_le": "2026-12-26",
     "nb": 60,
     "par_langue": {
         "ar": 20,
         "en": 20,
         "fr": 20
     },
-    "hash": "045d3247b4e71a6d35469ceb34ca351939b0cfd5",
+    "hash": "cac398269fbd1388efc2ddc35fc422113ecdb01d",
     "rejets": []
 }

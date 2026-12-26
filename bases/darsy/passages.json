@@ -6,7 +6,7 @@
         "titre": "الرئيسية",
         "texte": "تلخّص الرئيسية الأسبوع (يبدأ يوم الأحد): الحصص القادمة والمتبقي للدفع والمدفوعات المنتظرة ومصاريف الشهر.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#accueil",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "accueil-points",
@@ -15,7 +15,7 @@
         "titre": "الرئيسية: أهم النقاط",
         "texte": "شارة حمراء تعني دفعة في الانتظار، وبرتقالية تعني أنها قريبة. يظهر شريط السائق إذا كان أحد الدروس يستعين بسائق. المس بطاقة لفتح تفاصيلها.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#accueil",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "calendrier",
@@ -24,7 +24,7 @@
         "titre": "التقويم والتذكيرات",
         "texte": "يعرض التقويم حصص الشهر. وتجنّبك التذكيرات نسيان أي درس.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#calendrier",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "calendrier-points",
@@ -33,7 +33,7 @@
         "titre": "التقويم والتذكيرات: أهم النقاط",
         "texte": "تذكيرات بالبريد الإلكتروني: في اليوم السابق في الساعة التي تختارها، وصباح اليوم نفسه. تقويم الهاتف: رابط اشتراك يعرض الحصص في تقويم جهازك، مع تنبيهات في اليوم السابق وفي الصباح وقبل ساعة. اضبطها من الإعدادات (أيقونة الترس في الأعلى).",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#calendrier",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "chauffeur",
@@ -42,7 +42,7 @@
         "titre": "السائق",
         "texte": "إذا كان الطفل يُوصَل إلى دروسه، فادعُ السائق: له فضاؤه الخاص، مقتصر على رحلاته، دون أن يرى بقية بياناتك.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#chauffeur",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "chauffeur-points",
@@ -51,7 +51,7 @@
         "titre": "السائق: أهم النقاط",
         "texte": "يرى السائق رحلات الأسبوع وما يستحقه وما تلقّاه. تؤكد أنت الرحلات المنجزة فعلاً، وتحدد سعر الرحلة، وتسجل دفعة السائق. يتلقى السائق تذكيراً بالبريد الإلكتروني في اليوم السابق لرحلاته.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#chauffeur",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "demarrer",
@@ -60,7 +60,7 @@
         "titre": "البداية",
         "texte": "يجمع «درسي+» الدروس الخصوصية لأطفالك في مكان واحد: الحصص ومدفوعات الأساتذة والتذكيرات. يعمل في متصفح الهاتف أو الحاسوب دون تثبيت أي شيء، ويمكن إضافته إلى الشاشة الرئيسية. افتح موقع «درسي+» ثم اختر «إنشاء حساب» لعائلتك، أو «جرّب العرض التجريبي» لاستكشاف كل شيء فوراً ببيانات وهمية (تُمسح كل ليلة).",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#demarrer",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "demarrer-points",
@@ -69,7 +69,7 @@
         "titre": "البداية: أهم النقاط",
         "texte": "تسجيل الدخول بالبريد الإلكتروني وكلمة المرور. فعّل «البقاء متصلاً على هذا الجهاز» لمدة 30 يوماً. نسيت كلمة المرور: يصلك رابط لإعادة التعيين بالبريد الإلكتروني.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#demarrer",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-1",
@@ -78,7 +78,7 @@
         "titre": "هل بياناتي خاصة؟",
         "texte": "نعم. لكل عائلة فضاؤها الخاص غير المرئي للآخرين، ولا يصل إليه إلا من تدعوهم.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-2",
@@ -87,7 +87,7 @@
         "titre": "هل يمكنني استخدام «درسي+» على عدة أجهزة؟",
         "texte": "نعم: سجّل الدخول بالحساب نفسه على الهاتف والحاسوب.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-3",
@@ -96,7 +96,7 @@
         "titre": "ماذا لو لم تُقَم حصة؟",
         "texte": "علّمها «لم تتم»: تُؤجَّل. و«فائتة» تحسبها ضائعة.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-4",
@@ -105,7 +105,7 @@
         "titre": "كيف أحفظ بياناتي؟",
         "texte": "الإعدادات ← النسخ الاحتياطي: يُنزَّل ملف ويمكنك إعادة تحميله لاحقاً.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "paiements",
@@ -114,7 +114,7 @@
         "titre": "المدفوعات (مصاريفكم)",
         "texte": "المدفوعات هي ما تنفقه عائلتك على أساتذتها. سجّل دفعة بنقرة واحدة، ويحسب التطبيق المتبقي للدفع.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#paiements",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "paiements-points",
@@ -123,7 +123,7 @@
         "titre": "المدفوعات (مصاريفكم): أهم النقاط",
         "texte": "جدول شهراً بشهر وطفلاً بطفل، مع التفاصيل حسب الدرس. التعريفة الحرة: للدرس بلا سعر ثابت (هدايا شكر) لا توجد متأخرات ولا تنبيه؛ والهدية تُحسب في المصاريف. «ليس هذه المرة» يسجّل 0 د.ج. يمكن تعديل أي دفعة أو حذفها.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#paiements",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "reglages",
@@ -132,7 +132,7 @@
         "titre": "الإعدادات والعائلة",
         "texte": "تفتح أيقونة الترس في الأعلى الإعدادات: عناوين التذكير، وساعة تذكير اليوم السابق، وسعر السائق، ونسخة احتياطية لبياناتك.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#reglages",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "reglages-points",
@@ -141,7 +141,7 @@
         "titre": "الإعدادات والعائلة: أهم النقاط",
         "texte": "ادعُ عائلتك: حتى 5 أشخاص يتلقون رابطاً بالبريد، ويختارون كلمة مرورهم ويشاركون بياناتك. النسخ الاحتياطي: صدّر بياناتك في أي وقت، وأعد تحميلها عند الحاجة. اللغة: الفرنسية أو العربية (من اليمين إلى اليسار) أو الإنجليزية؛ والمظهر فاتح أو داكن واختيار الألوان.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#reglages",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "seances",
@@ -150,7 +150,7 @@
         "titre": "الحصص",
         "texte": "لكل درس حصصه، وتُنشأ تلقائياً حسب الأيام والتوقيت الذي تختاره. نقرة واحدة تكفي لتخبر التطبيق بما حدث.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#seances",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "seances-points",
@@ -159,7 +159,7 @@
         "titre": "الحصص: أهم النقاط",
         "texte": "تمت: أشّر على الحصة بنقرة. لم تتم: تُؤجَّل الحصة إلى وقت لاحق. فائتة: تُحسب ضائعة. غيّر توقيت حصة؛ والحصة المحذوفة تبقى في السلة مع «استعادة».",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#seances",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "sessions",
@@ -168,7 +168,7 @@
         "titre": "الدورات",
         "texte": "الدورة هي حزمة من عدة حصص تُدفع دفعة واحدة (مثلاً 8 حصص). يعرض قسم الدورات لكل درس الدورة 1 و2 و3…: الحصص المنجزة والقادمة، ومدفوعة أم لا.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#sessions",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "sessions-points",
@@ -177,7 +177,7 @@
         "titre": "الدورات: أهم النقاط",
         "texte": "مؤشر يُظهر تقدّم الحصص وتقدّم الدفع. دورة مجانية: سجّل دفعة بقيمة 0 د.ج. تدارك دورة أولى جزئية، ورسوم التسجيل التي تُطلب مرة واحدة، ودورة واحدة: كل ذلك في بطاقة الدرس.",
         "url_source": "https://darsy.jawladev.com/aide-ar.html#sessions",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "accueil",
@@ -186,7 +186,7 @@
         "titre": "Home",
         "texte": "Home sums up the week (it starts on Sunday): upcoming lessons, what is left to pay, upcoming payments and this month's spending.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#accueil",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "accueil-points",
@@ -195,7 +195,7 @@
         "titre": "Home: key points",
         "texte": "A red badge means a payment is pending, orange means it is coming soon. The Driver banner appears when a course uses a driver. Tap a card to open its details.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#accueil",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "calendrier",
@@ -204,7 +204,7 @@
         "titre": "Calendar and reminders",
         "texte": "The calendar shows the month's lessons. Reminders make sure you never forget a class.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#calendrier",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "calendrier-points",
@@ -213,7 +213,7 @@
         "titre": "Calendar and reminders: key points",
         "texte": "E-mail reminders: the evening before at the time you choose, and the same morning. Phone calendar: a subscription link shows the lessons in your device's calendar, with alerts the evening before, in the morning and one hour before. Set them in Settings (gear icon at the top).",
         "url_source": "https://darsy.jawladev.com/aide-en.html#calendrier",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "chauffeur",
@@ -222,7 +222,7 @@
         "titre": "The driver",
         "texte": "If a child is driven to lessons, invite the driver: they get their own space, limited to their trips, without seeing the rest of your data.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#chauffeur",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "chauffeur-points",
@@ -231,7 +231,7 @@
         "titre": "The driver: key points",
         "texte": "The driver sees the week's trips, what they are owed and what they have already received. You confirm the trips actually made, set the rate per trip and record the driver's payment. The driver gets an e-mail reminder the evening before their trips.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#chauffeur",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "demarrer",
@@ -240,7 +240,7 @@
         "titre": "Getting started",
         "texte": "Darsy+ brings your children's private lessons together in one place: lessons, payments to teachers and reminders. It works in the browser of your phone or computer, with nothing to install, and can be added to the home screen. Open the Darsy+ site then choose “Create an account” for your family, or “Try the demo” to explore right away with fictitious data (reset every night).",
         "url_source": "https://darsy.jawladev.com/aide-en.html#demarrer",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "demarrer-points",
@@ -249,7 +249,7 @@
         "titre": "Getting started: key points",
         "texte": "Sign in with your e-mail and password. Tick “Stay logged in on this device” for 30 days. Forgot your password: a reset link is sent to your e-mail.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#demarrer",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-1",
@@ -258,7 +258,7 @@
         "titre": "Is my data private?",
         "texte": "Yes. Each family has its own space, invisible to others. Only the people you invite can access it.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-2",
@@ -267,7 +267,7 @@
         "titre": "Can I use Darsy+ on several devices?",
         "texte": "Yes: sign in with the same account on your phone and computer.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-3",
@@ -276,7 +276,7 @@
         "titre": "What if a lesson does not take place?",
         "texte": "Mark it “Not done”: it is postponed. “Missed” counts it as lost.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-4",
@@ -285,7 +285,7 @@
         "titre": "How do I back up my data?",
         "texte": "Settings → Backup: a file is downloaded, and you can reload it later.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "paiements",
@@ -294,7 +294,7 @@
         "titre": "Payments (your spending)",
         "texte": "Payments are what your family spends on its teachers. Record a payment in one tap; the app works out what is left to pay.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#paiements",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "paiements-points",
@@ -303,7 +303,7 @@
         "titre": "Payments (your spending): key points",
         "texte": "Table month by month and child by child, with details per course. Free rate: for a course with no fixed price (thank-you gestures) there is never an unpaid alert; a gesture counts in the spending. “Not this time” records 0 DA. Every payment can be edited or deleted.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#paiements",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "reglages",
@@ -312,7 +312,7 @@
         "titre": "Settings and family",
         "texte": "The gear icon at the top opens the settings: reminder addresses, evening reminder time, driver's rate, backup of your data.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#reglages",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "reglages-points",
@@ -321,7 +321,7 @@
         "titre": "Settings and family: key points",
         "texte": "Invite your family: up to 5 people receive a link by e-mail, choose their password and share your data. Backup: export your data at any time, and reload it if needed. Language: French, Arabic (right to left) or English; light or dark theme and colour choice.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#reglages",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "seances",
@@ -330,7 +330,7 @@
         "titre": "Lessons",
         "texte": "Each course has its lessons, created automatically from the days and time you choose. One tap tells the app what happened.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#seances",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "seances-points",
@@ -339,7 +339,7 @@
         "titre": "Lessons: key points",
         "texte": "Done: tick the lesson in one tap. Not done: the lesson is postponed. Missed: it counts as lost. Change a lesson's time; a deleted lesson stays in the bin with “Restore”.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#seances",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "sessions",
@@ -348,7 +348,7 @@
         "titre": "Sessions",
         "texte": "A session is a pack of several lessons paid at once (for example 8 lessons). The Sessions view shows, for each course, session 1, 2, 3…: lessons done, upcoming, paid or not.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#sessions",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "sessions-points",
@@ -357,7 +357,7 @@
         "titre": "Sessions: key points",
         "texte": "A gauge shows the progress of the lessons and of the payment. Free session: record a payment of 0 DA. Catch-up for a partial first session, registration fee asked only once, single session: all set in the course form.",
         "url_source": "https://darsy.jawladev.com/aide-en.html#sessions",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "accueil",
@@ -366,7 +366,7 @@
         "titre": "L'accueil",
         "texte": "L'accueil résume la semaine (elle commence le dimanche) : les séances à venir, ce qui reste à payer, les paiements à prévoir et vos dépenses du mois.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#accueil",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "accueil-points",
@@ -375,7 +375,7 @@
         "titre": "L'accueil : l'essentiel",
         "texte": "Une pastille rouge signale un paiement en attente, orange un paiement proche. Le bandeau Chauffeur apparaît si un cours utilise un chauffeur. Touchez une carte pour ouvrir le détail.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#accueil",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "calendrier",
@@ -384,7 +384,7 @@
         "titre": "Calendrier et rappels",
         "texte": "Le calendrier montre les séances du mois. Les rappels vous évitent d'oublier un cours.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#calendrier",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "calendrier-points",
@@ -393,7 +393,7 @@
         "titre": "Calendrier et rappels : l'essentiel",
         "texte": "Rappels par e-mail : la veille à l'heure de votre choix, et le matin même. Agenda du téléphone : un lien d'abonnement vous permet d'afficher les séances dans l'agenda de votre appareil, avec des alertes la veille, le matin et une heure avant. Réglez-les dans Réglages (engrenage en haut).",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#calendrier",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "chauffeur",
@@ -402,7 +402,7 @@
         "titre": "Le chauffeur",
         "texte": "Si un enfant est conduit à ses cours, invitez le chauffeur : il a son propre espace, limité à ses trajets, sans voir le reste de vos données.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#chauffeur",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "chauffeur-points",
@@ -411,7 +411,7 @@
         "titre": "Le chauffeur : l'essentiel",
         "texte": "Le chauffeur voit les trajets de la semaine, ce qui lui est dû et ce qu'il a déjà reçu. Vous confirmez les trajets réellement faits, fixez le tarif par trajet et enregistrez le paiement du chauffeur. Le chauffeur reçoit un rappel par e-mail la veille de ses trajets.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#chauffeur",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "demarrer",
@@ -420,7 +420,7 @@
         "titre": "Commencer",
         "texte": "Darsy+ réunit au même endroit les cours particuliers de vos enfants : séances, paiements aux professeurs et rappels. Il fonctionne dans le navigateur du téléphone ou de l'ordinateur, sans rien installer, et peut s'ajouter à l'écran d'accueil. Ouvrez le site de Darsy+ puis choisissez : « Créer un compte » pour votre famille, ou « Essayer la démo » pour tout découvrir tout de suite avec des données fictives (remises à zéro chaque nuit).",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#demarrer",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "demarrer-points",
@@ -429,7 +429,7 @@
         "titre": "Commencer : l'essentiel",
         "texte": "Se connecter : e-mail et mot de passe. Cochez « Rester connecté sur cet appareil » pour 30 jours. Mot de passe oublié : un lien de réinitialisation vous est envoyé par e-mail.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#demarrer",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-1",
@@ -438,7 +438,7 @@
         "titre": "Mes données sont-elles privées ?",
         "texte": "Oui. Chaque famille a son propre espace, invisible des autres. Seules les personnes que vous invitez y accèdent.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-2",
@@ -447,7 +447,7 @@
         "titre": "Puis-je utiliser Darsy+ sur plusieurs appareils ?",
         "texte": "Oui : connectez-vous avec le même compte sur le téléphone et l'ordinateur.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-3",
@@ -456,7 +456,7 @@
         "titre": "Que se passe-t-il si une séance n'a pas lieu ?",
         "texte": "Marquez-la « Non faite » : elle est décalée. « Ratée » la compte comme perdue.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "faq-4",
@@ -465,7 +465,7 @@
         "titre": "Comment sauvegarder mes données ?",
         "texte": "Réglages → Sauvegarde : un fichier est téléchargé, et vous pouvez le recharger plus tard.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#faq",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "paiements",
@@ -474,7 +474,7 @@
         "titre": "Les paiements (vos dépenses)",
         "texte": "Les paiements sont ce que votre famille dépense pour ses professeurs. Enregistrez un paiement en un geste ; l'application calcule le reste à payer.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#paiements",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "paiements-points",
@@ -483,7 +483,7 @@
         "titre": "Les paiements (vos dépenses) : l'essentiel",
         "texte": "Tableau mois par mois et enfant par enfant, avec le détail par cours. Tarif libre : pour un cours sans prix fixe (gestes de remerciement), il n'y a jamais d'impayé ni d'alerte ; un geste compte dans les dépenses. « Pas cette fois » enregistre 0 DA. Chaque paiement peut être modifié ou supprimé.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#paiements",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "reglages",
@@ -492,7 +492,7 @@
         "titre": "Réglages et famille",
         "texte": "L'engrenage en haut ouvre les réglages : adresses pour les rappels, heure de la veille, tarif du chauffeur, sauvegarde de vos données.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#reglages",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "reglages-points",
@@ -501,7 +501,7 @@
         "titre": "Réglages et famille : l'essentiel",
         "texte": "Inviter la famille : jusqu'à 5 personnes reçoivent un lien par e-mail, choisissent leur mot de passe et partagent vos données. Sauvegarde : exportez vos données à tout moment, et rechargez-les au besoin. Langue : français, arabe (de droite à gauche) ou anglais ; thème clair ou sombre et choix de couleurs.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#reglages",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "seances",
@@ -510,7 +510,7 @@
         "titre": "Les séances",
         "texte": "Chaque cours a ses séances, créées automatiquement selon les jours et l'horaire choisis. Un geste suffit pour dire ce qui s'est passé.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#seances",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "seances-points",
@@ -519,7 +519,7 @@
         "titre": "Les séances : l'essentiel",
         "texte": "Faite : cochez la séance en un geste. Non faite : la séance est décalée à plus tard. Ratée : elle est comptée comme perdue. Changez l'heure d'une séance ; une séance supprimée reste dans la corbeille avec « Restaurer ».",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#seances",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "sessions",
@@ -528,7 +528,7 @@
         "titre": "Les sessions",
         "texte": "Une session est un paquet de plusieurs cours payé d'un coup (par exemple 8 séances). La vue Sessions montre, pour chaque cours, la session 1, 2, 3… : séances faites, à venir, payée ou non.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#sessions",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     },
     {
         "id": "sessions-points",
@@ -537,6 +537,6 @@
         "titre": "Les sessions : l'essentiel",
         "texte": "Une jauge montre l'avancement des séances et celui du paiement. Session offerte : enregistrez un paiement de 0 DA. Rattrapage d'une première session partielle, frais d'inscription demandés une seule fois, session unique : tout est prévu dans la fiche du cours.",
         "url_source": "https://darsy.jawladev.com/aide-fr.html#sessions",
-        "version": "2026.12.22.1"
+        "version": "2026.12.24.1"
     }
 ]

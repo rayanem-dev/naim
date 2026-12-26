@@ -1,13 +1,13 @@
 {
     "appli": "boutika",
-    "version": "1.2.16",
-    "ingere_le": "2026-12-24",
+    "version": "1.2.18",
+    "ingere_le": "2026-12-26",
     "nb": 60,
     "par_langue": {
         "ar": 20,
         "en": 20,
         "fr": 20
     },
-    "hash": "8b236616c8ea0a1b9a920f9f894e0b6804032bcb",
+    "hash": "a86d0ae79a1d5a4d3c13fe9251ddf8fc390364ad",
     "rejets": []
 }

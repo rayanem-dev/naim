@@ -1,13 +1,13 @@
 {
     "appli": "pompa",
-    "version": "1.5.11",
-    "ingere_le": "2026-12-24",
+    "version": "1.5.12",
+    "ingere_le": "2026-12-26",
     "nb": 114,
     "par_langue": {
         "ar": 38,
         "en": 38,
         "fr": 38
     },
-    "hash": "ef36cc68cf1f2b4507bbbaec1edee3e931164e15",
+    "hash": "935724d1e8af688738c61658511b874d78b697dd",
     "rejets": []
 }
